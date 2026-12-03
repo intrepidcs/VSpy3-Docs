@@ -142,12 +142,26 @@ Each door is a group that holds its line, drawn from the door's hinge outward:
 <g class="door-open" data-vspy-in="door_left"><line x1="578" y1="44" x2="338" y2="-82"/></g>
 ```
 
-To try it:
+**A ready-made setup.** To see the car work without a vehicle, download the setup [svg-graphic-car.vs3](../../../../.gitbook/assets/svg-graphic-car.vs3). Figure 2 shows it running. It has three Application Signals: Driverdoor, Passengerdoor and Locked. The panel has the car with its **In:** rows bound to Driverdoor and Passengerdoor and **Out: lock** bound to Locked, and three groups beside it:
+
+* **Doors:** two On/Off Buttons of the Toggle type, one for each door signal. Each shows its door as open or closed.
+* **Lock:** an LED bound to Locked. It glows red when the car is locked and dark red when it is unlocked. The LOCK and UNLOCK buttons on the car set Locked to 1 and 0.
+* **Signals:** a Grid that lists the three signals.
+
+The group frames are Text Display controls with the GroupBox border style.
+
+Open the setup and start the measurement. It runs in simulation, with no hardware. Lock the panel with the lock button at the bottom right of the panel: while the panel is unlocked, a click selects a control instead of using it. Then click the door buttons and the LOCK and UNLOCK buttons.
+
+![Figure 2: The car setup running: the driver door is open and the car is locked.](../../../../.gitbook/assets/svg-graphic-car-panel.png)
+
+To build it yourself:
 
 1. Add an SVG Graphic and choose `car.svg`. The rows **In: door_left**, **In: door_right** and **Out: lock** appear.
 2. Double-click each **In:** row and choose a signal that is 0 when the door is closed and 1 when it is open. For a test without a vehicle, create an Application Signal for each door and change its value. A signal that is not 0 or 1 does not match the rule: use an expression that gives 0 or 1. The rule also does not match when **Evaluate as text** is checked for the row, because the SVG then receives the formatted text.
 3. Start the measurement and change a signal. The red line appears and goes away.
 4. Double-click **Out: lock** and choose the signal that the buttons set. A click on LOCK sets it to 1 and a click on UNLOCK sets it to 0. Both buttons use the same output: the value they set is in their `data-vspy-click` attribute.
+5. To open and close the doors by hand, add an On/Off Button to the panel for each door signal.
+6. To show the lock state, add an LED and bind it to the signal that **Out: lock** sets.
 
 Each button is a group like this one:
 
@@ -165,7 +179,7 @@ Download [dashboard.svg](../../../../.gitbook/assets/svg-graphic-dashboard.svg).
 
 The file draws four gauges and two bar graphs. A script in the file draws the needles and fills the bars, because an attribute alone cannot move a needle.
 
-![Figure 2: The dashboard with sample values.](../../../../.gitbook/assets/svg-graphic-dashboard.png)
+![Figure 3: The dashboard with sample values.](../../../../.gitbook/assets/svg-graphic-dashboard.png)
 
 **Table 4: Names in dashboard.svg**
 
