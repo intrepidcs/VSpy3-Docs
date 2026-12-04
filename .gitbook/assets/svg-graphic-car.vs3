@@ -1,0 +1,1643 @@
+<?xml version="1.0"?>
+<VSpy3>
+<!--Created on: 11/10/2026 6:44:59 pm-->
+<VersionCreatedWith>3.27.1.0</VersionCreatedWith>
+<VersionHash>20f8bd6dd7</VersionHash>
+<SimulationEnabled>True</SimulationEnabled>
+<SimulationPath></SimulationPath>
+<NumberJ1850HeaderBytes>3</NumberJ1850HeaderBytes>
+<AutoDetectHardwareSupport>True</AutoDetectHardwareSupport>
+<DatabasePlatform>1</DatabasePlatform>
+<NetworkMappings></NetworkMappings>
+<JoystickEnabled>False</JoystickEnabled>
+<GenerateVScapeDecodingsOnStart>False</GenerateVScapeDecodingsOnStart>
+<LoopTime>3</LoopTime>
+<LINVersion>0</LINVersion>
+<TextAPITCPIPEnabled>True</TextAPITCPIPEnabled>
+<TextAPITCPIPPort>8000</TextAPITCPIPPort>
+<TextAPICommPortServer1Enabled>False</TextAPICommPortServer1Enabled>
+<TextAPICommPortServer2Enabled>False</TextAPICommPortServer2Enabled>
+<TextAPICommPortServer3Enabled>False</TextAPICommPortServer3Enabled>
+<TextAPICommPortServer1Port>34</TextAPICommPortServer1Port>
+<TextAPICommPortServer2Port>10</TextAPICommPortServer2Port>
+<TextAPICommPortServer3Port>14</TextAPICommPortServer3Port>
+<CANTerminal>
+	<NetworkKey>net0</NetworkKey>
+	<LogFilePath>CAN Terminal LogFile</LogFilePath>
+</CANTerminal>
+<EthernetNetworks>
+	<EthernetNetwork>
+		<Key>0</Key>
+	</EthernetNetwork>
+</EthernetNetworks>
+<ScreenWidgets>
+	<ScreenWidget>
+		<Key>0</Key>
+	</ScreenWidget>
+	<ScreenWidget>
+		<Key>1</Key>
+	</ScreenWidget>
+	<ScreenWidget>
+		<Key>2</Key>
+	</ScreenWidget>
+	<ScreenWidget>
+		<Key>3</Key>
+	</ScreenWidget>
+	<ScreenWidget>
+		<Key>4</Key>
+	</ScreenWidget>
+	<ScreenWidget>
+		<Key>5</Key>
+	</ScreenWidget>
+	<ScreenWidget>
+		<Key>6</Key>
+	</ScreenWidget>
+	<ScreenWidget>
+		<Key>7</Key>
+	</ScreenWidget>
+	<ScreenWidget>
+		<Key>8</Key>
+	</ScreenWidget>
+	<ScreenWidget>
+		<Key>9</Key>
+	</ScreenWidget>
+	<ScreenWidget>
+		<Key>10</Key>
+	</ScreenWidget>
+	<ScreenWidget>
+		<Key>11</Key>
+	</ScreenWidget>
+	<ScreenWidget>
+		<Key>12</Key>
+	</ScreenWidget>
+	<ScreenWidget>
+		<Key>13</Key>
+	</ScreenWidget>
+	<ScreenWidget>
+		<Key>14</Key>
+	</ScreenWidget>
+	<ScreenWidget>
+		<Key>15</Key>
+	</ScreenWidget>
+	<ScreenWidget>
+		<Key>16</Key>
+	</ScreenWidget>
+	<ScreenWidget>
+		<Key>17</Key>
+	</ScreenWidget>
+</ScreenWidgets>
+<AppSignals>
+	<Signal>
+		<Description>Driverdoor</Description>
+		<Key>sig0</Key>
+		<ValueType>1</ValueType>
+		<Equation>{Raw Value}|0,1,0,0</Equation>
+		<UpperRange>0</UpperRange>
+		<LowerRange>0</LowerRange>
+		<SetValueDouble>0</SetValueDouble>
+		<SaveLastValue>True</SaveLastValue>
+	</Signal>
+	<Signal>
+		<Description>Passengerdoor</Description>
+		<Key>sig1</Key>
+		<ValueType>1</ValueType>
+		<Equation>{Raw Value}|0,1,0,0</Equation>
+		<UpperRange>0</UpperRange>
+		<LowerRange>0</LowerRange>
+		<SetValueDouble>0</SetValueDouble>
+		<SaveLastValue>True</SaveLastValue>
+	</Signal>
+	<Signal>
+		<Description>Locked</Description>
+		<Key>sig2</Key>
+		<ValueType>1</ValueType>
+		<Equation>{Raw Value}|0,1,0,0</Equation>
+		<UpperRange>0</UpperRange>
+		<LowerRange>0</LowerRange>
+		<SetValueDouble>0</SetValueDouble>
+		<SaveLastValue>True</SaveLastValue>
+	</Signal>
+</AppSignals>
+<DAQSetups>
+	<DAQSetup>
+		<Key>dq0</Key>
+		<Description>DAQ 1</Description>
+		<AutoStartDiag>True</AutoStartDiag>
+		<VScapeStandaloneLoggerOptions>
+			<Collection>
+				<ColKey>1</ColKey>
+				<Filename>Collection 1</Filename>
+			</Collection>
+			<TriggerEvents>107</TriggerEvents>
+			<ReportTypes>0</ReportTypes>
+			<neoMoteBuzzerIndex>0</neoMoteBuzzerIndex>
+			<SleepType>3</SleepType>
+			<SignalGroup>
+				<LogAllData>False</LogAllData>
+				<LogRateMs>10</LogRateMs>
+				<LogPath>icsSpyLogFile</LogPath>
+				<LogPathExpression>icsSpyLogFile</LogPathExpression>
+				<EvaluatedLogPath></EvaluatedLogPath>
+				<StartMode>0</StartMode>
+				<LogPathSpec>
+					<Equation>icsSpyLogFile</Equation>
+					<EvaluateAsText>True</EvaluateAsText>
+				</LogPathSpec>
+			</SignalGroup>
+			<GWMode>1</GWMode>
+			<AcceleratedPolling>True</AcceleratedPolling>
+			<VScapeDiagWatch>
+				<TimeoutValue>60</TimeoutValue>
+			</VScapeDiagWatch>
+		</VScapeStandaloneLoggerOptions>
+		<SignalGroup>
+			<Description>DAQ 1</Description>
+			<LogAllData>True</LogAllData>
+			<LoggingEnabled>True</LoggingEnabled>
+			<LogRateMs>10</LogRateMs>
+			<LogPath>DAQ 1 Log File</LogPath>
+			<LogPathExpression>DAQ 1 Log File</LogPathExpression>
+			<EvaluatedLogPath>C:\IntrepidCS\Vehicle Spy 3\Data Directory\Default\DAQ 1 Log File 2026-11-10 18-31-12-897000.csv</EvaluatedLogPath>
+			<LogPathSpec>
+				<Equation>DAQ 1 Log File</Equation>
+				<EvaluateAsText>True</EvaluateAsText>
+			</LogPathSpec>
+		</SignalGroup>
+	</DAQSetup>
+</DAQSetups>
+<NetworkHardwares>
+	<MultipleHardwareSelectType>1</MultipleHardwareSelectType>
+</NetworkHardwares>
+<Networks>
+	<Network>
+		<Description>DW CAN 01</Description>
+		<Key>net0</Key>
+		<NetworkName>HS CAN</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+		<IsOBDNetwork>1</IsOBDNetwork>
+	</Network>
+	<Network>
+		<Description>DW CAN 08</Description>
+		<Key>net1</Key>
+		<NetworkName>MS CAN</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+	</Network>
+	<Network>
+		<Description>SW CAN 01</Description>
+		<Key>net2</Key>
+		<NetworkName>SW CAN</NetworkName>
+		<BaudRate>33333</BaudRate>
+		<Protocol>1</Protocol>
+		<IsSWCAN>1</IsSWCAN>
+	</Network>
+	<Network>
+		<Description>J1850 VPW 01</Description>
+		<Key>net3</Key>
+		<NetworkName>J1850 VPW</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>3</Protocol>
+	</Network>
+	<Network>
+		<Description>ISO9141/KW2K 01</Description>
+		<Key>net4</Key>
+		<NetworkName>ISO9141/KW2K</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>6</Protocol>
+	</Network>
+	<Network>
+		<Description>LSFT CAN 01</Description>
+		<Key>net5</Key>
+		<NetworkName>LSFT CAN</NetworkName>
+		<BaudRate>125000</BaudRate>
+		<Protocol>1</Protocol>
+	</Network>
+	<Network>
+		<Description>J1850 PWM 01</Description>
+		<Key>net6</Key>
+		<NetworkName>J1850 PWM</NetworkName>
+		<BaudRate>41600</BaudRate>
+		<Protocol>4</Protocol>
+	</Network>
+	<Network>
+		<Description>J1708 01</Description>
+		<Key>net7</Key>
+		<NetworkName>J1708</NetworkName>
+		<BaudRate>9600</BaudRate>
+		<Protocol>13</Protocol>
+	</Network>
+	<Network>
+		<Description>neoVI</Description>
+		<Key>net8</Key>
+		<NetworkName>neoVI</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+	</Network>
+	<Network>
+		<Description>DW CAN 02</Description>
+		<Key>net9</Key>
+		<NetworkName>HS CAN2 (neoVI 3G)</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+	</Network>
+	<Network>
+		<Description>DW CAN 03</Description>
+		<Key>net10</Key>
+		<NetworkName>HS CAN3 (neoVI 3G)</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+	</Network>
+	<Network>
+		<Description>LIN 02</Description>
+		<Key>net11</Key>
+		<NetworkName>LIN2 (neoVI 3G)</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>12</Protocol>
+	</Network>
+	<Network>
+		<Description>LIN 03</Description>
+		<Key>net12</Key>
+		<NetworkName>LIN3 (neoVI 3G)</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>12</Protocol>
+	</Network>
+	<Network>
+		<Description>LIN 04</Description>
+		<Key>net13</Key>
+		<NetworkName>LIN4 (neoVI 3G)</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>12</Protocol>
+	</Network>
+	<Network>
+		<Description>CGI 01</Description>
+		<Key>net14</Key>
+		<NetworkName>CGI (neoVI 3G)</NetworkName>
+		<BaudRate>625000</BaudRate>
+		<Protocol>18</Protocol>
+	</Network>
+	<Network>
+		<Description>LIN 01</Description>
+		<Key>net15</Key>
+		<NetworkName>LIN</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>12</Protocol>
+	</Network>
+	<Network>
+		<Description>ISO9141/KW2K 02</Description>
+		<Key>net16</Key>
+		<NetworkName>ISO9141/KW2K 2</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>6</Protocol>
+	</Network>
+	<Network>
+		<Description>ISO9141/KW2K 03</Description>
+		<Key>net17</Key>
+		<NetworkName>ISO9141/KW2K 3</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>6</Protocol>
+	</Network>
+	<Network>
+		<Description>ISO9141/KW2K 04</Description>
+		<Key>net18</Key>
+		<NetworkName>ISO9141/KW2K 4</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>6</Protocol>
+	</Network>
+	<Network>
+		<Description>DW CAN 04</Description>
+		<Key>net19</Key>
+		<NetworkName>HS CAN4</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+	</Network>
+	<Network>
+		<Description>DW CAN 05</Description>
+		<Key>net20</Key>
+		<NetworkName>HS CAN5</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+	</Network>
+	<Network>
+		<Description>UART 01</Description>
+		<Key>net21</Key>
+		<NetworkName>UART (neoVI 3G)</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>28</Protocol>
+	</Network>
+	<Network>
+		<Description>UART 02</Description>
+		<Key>net22</Key>
+		<NetworkName>UART2 (neoVI 3G)</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>28</Protocol>
+	</Network>
+	<Network>
+		<Description>LIN 05</Description>
+		<Key>net23</Key>
+		<NetworkName>LIN5 (neoVI 3G)</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>12</Protocol>
+	</Network>
+	<Network>
+		<Description>MOST25 (EXP 1)</Description>
+		<Key>net24</Key>
+		<NetworkName>MOST (VNET A)</NetworkName>
+		<BaudRate>1000000</BaudRate>
+		<Protocol>17</Protocol>
+	</Network>
+	<Network>
+		<Description>FlexRay1A (EXP 1)</Description>
+		<Key>net25</Key>
+		<NetworkName>FlexRay1A (VNET A)</NetworkName>
+		<BaudRate>5000000</BaudRate>
+		<Protocol>16</Protocol>
+	</Network>
+	<Network>
+		<Description>FlexRay1B (EXP 1)</Description>
+		<Key>net26</Key>
+		<NetworkName>FlexRay1B (VNET A)</NetworkName>
+		<BaudRate>5000000</BaudRate>
+		<Protocol>16</Protocol>
+	</Network>
+	<Network>
+		<Description>FlexRay2A (EXP 1)</Description>
+		<Key>net27</Key>
+		<NetworkName>FlexRay2A (VNET A)</NetworkName>
+		<BaudRate>5000000</BaudRate>
+		<Protocol>16</Protocol>
+	</Network>
+	<Network>
+		<Description>FlexRay2B (EXP 1)</Description>
+		<Key>net28</Key>
+		<NetworkName>FlexRay2B (VNET A)</NetworkName>
+		<BaudRate>5000000</BaudRate>
+		<Protocol>16</Protocol>
+	</Network>
+	<Network>
+		<Description>DW CAN 01 (EXP 1)</Description>
+		<Key>net29</Key>
+		<NetworkName>HS CAN (VNET A)</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+	</Network>
+	<Network>
+		<Description>DW CAN 08 (EXP 1)</Description>
+		<Key>net30</Key>
+		<NetworkName>MS CAN (VNET A)</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+	</Network>
+	<Network>
+		<Description>SW CAN 01 (EXP 1)</Description>
+		<Key>net31</Key>
+		<NetworkName>SW CAN (VNET A)</NetworkName>
+		<BaudRate>33333</BaudRate>
+		<Protocol>1</Protocol>
+	</Network>
+	<Network>
+		<Description>J1850 VPW 01 (EXP 1)</Description>
+		<Key>net32</Key>
+		<NetworkName>J1850 VPW (VNET A)</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>3</Protocol>
+	</Network>
+	<Network>
+		<Description>LSFT CAN 01 (EXP 1)</Description>
+		<Key>net33</Key>
+		<NetworkName>LSFT CAN (VNET A)</NetworkName>
+		<BaudRate>125000</BaudRate>
+		<Protocol>1</Protocol>
+	</Network>
+	<Network>
+		<Description>J1708 01 (EXP 1)</Description>
+		<Key>net34</Key>
+		<NetworkName>J1708 (VNET A)</NetworkName>
+		<BaudRate>9600</BaudRate>
+		<Protocol>13</Protocol>
+	</Network>
+	<Network>
+		<Description>neoVI (EXP 1)</Description>
+		<Key>net35</Key>
+		<NetworkName>neoVI (VNET A)</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+	</Network>
+	<Network>
+		<Description>DW CAN 02 (EXP 1)</Description>
+		<Key>net36</Key>
+		<NetworkName>HS CAN2 (VNET A)</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+	</Network>
+	<Network>
+		<Description>DW CAN 03 (EXP 1)</Description>
+		<Key>net37</Key>
+		<NetworkName>HS CAN3 (VNET A)</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+	</Network>
+	<Network>
+		<Description>LIN 01 (EXP 1)</Description>
+		<Key>net38</Key>
+		<NetworkName>LIN (VNET A)</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>12</Protocol>
+	</Network>
+	<Network>
+		<Description>LIN 02 (EXP 1)</Description>
+		<Key>net39</Key>
+		<NetworkName>LIN2 (VNET A)</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>12</Protocol>
+	</Network>
+	<Network>
+		<Description>LIN 03 (EXP 1)</Description>
+		<Key>net40</Key>
+		<NetworkName>LIN3 (VNET A)</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>12</Protocol>
+	</Network>
+	<Network>
+		<Description>LIN 04 (EXP 1)</Description>
+		<Key>net41</Key>
+		<NetworkName>LIN4 (VNET A)</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>12</Protocol>
+	</Network>
+	<Network>
+		<Description>CGI 01 (EXP 1)</Description>
+		<Key>net42</Key>
+		<NetworkName>CGI (VNET A)</NetworkName>
+		<BaudRate>625000</BaudRate>
+		<Protocol>18</Protocol>
+	</Network>
+	<Network>
+		<Description>ISO9141/KW2K 01 (EXP 1)</Description>
+		<Key>net43</Key>
+		<NetworkName>ISO9141/KW2K (VNET A)</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>6</Protocol>
+	</Network>
+	<Network>
+		<Description>ISO9141/KW2K 02 (EXP 1)</Description>
+		<Key>net44</Key>
+		<NetworkName>ISO9141/KW2K 2 (VNET A)</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>6</Protocol>
+	</Network>
+	<Network>
+		<Description>ISO9141/KW2K 03 (EXP 1)</Description>
+		<Key>net45</Key>
+		<NetworkName>ISO9141/KW2K 3 (VNET A)</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>6</Protocol>
+	</Network>
+	<Network>
+		<Description>ISO9141/KW2K 04 (EXP 1)</Description>
+		<Key>net46</Key>
+		<NetworkName>ISO9141/KW2K 4 (VNET A)</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>6</Protocol>
+	</Network>
+	<Network>
+		<Description>DW CAN 01 (EXP 2)</Description>
+		<Key>net47</Key>
+		<NetworkName>HS CAN (VNET B)</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+	</Network>
+	<Network>
+		<Description>DW CAN 08 (EXP 2)</Description>
+		<Key>net48</Key>
+		<NetworkName>MS CAN (VNET B)</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+	</Network>
+	<Network>
+		<Description>SW CAN 01 (EXP 2)</Description>
+		<Key>net49</Key>
+		<NetworkName>SW CAN (VNET B)</NetworkName>
+		<BaudRate>33333</BaudRate>
+		<Protocol>1</Protocol>
+	</Network>
+	<Network>
+		<Description>J1850 VPW 01 (EXP 2)</Description>
+		<Key>net50</Key>
+		<NetworkName>J1850 VPW (VNET B)</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>3</Protocol>
+	</Network>
+	<Network>
+		<Description>LSFT CAN 01 (EXP 2)</Description>
+		<Key>net51</Key>
+		<NetworkName>LSFT CAN (VNET B)</NetworkName>
+		<BaudRate>125000</BaudRate>
+		<Protocol>1</Protocol>
+	</Network>
+	<Network>
+		<Description>J1708 01 (EXP 2)</Description>
+		<Key>net52</Key>
+		<NetworkName>J1708 (VNET B)</NetworkName>
+		<BaudRate>9600</BaudRate>
+		<Protocol>13</Protocol>
+	</Network>
+	<Network>
+		<Description>neoVI (EXP 2)</Description>
+		<Key>net53</Key>
+		<NetworkName>neoVI (VNET B)</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+	</Network>
+	<Network>
+		<Description>DW CAN 02 (EXP 2)</Description>
+		<Key>net54</Key>
+		<NetworkName>HS CAN2 (VNET B)</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+	</Network>
+	<Network>
+		<Description>DW CAN 03 (EXP 2)</Description>
+		<Key>net55</Key>
+		<NetworkName>HS CAN3 (VNET B)</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+	</Network>
+	<Network>
+		<Description>LIN 01 (EXP 2)</Description>
+		<Key>net56</Key>
+		<NetworkName>LIN (VNET B)</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>12</Protocol>
+	</Network>
+	<Network>
+		<Description>LIN 02 (EXP 2)</Description>
+		<Key>net57</Key>
+		<NetworkName>LIN2 (VNET B)</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>12</Protocol>
+	</Network>
+	<Network>
+		<Description>LIN 03 (EXP 2)</Description>
+		<Key>net58</Key>
+		<NetworkName>LIN3 (VNET B)</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>12</Protocol>
+	</Network>
+	<Network>
+		<Description>LIN 04 (EXP 2)</Description>
+		<Key>net59</Key>
+		<NetworkName>LIN4 (VNET B)</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>12</Protocol>
+	</Network>
+	<Network>
+		<Description>CGI 01 (EXP 2)</Description>
+		<Key>net60</Key>
+		<NetworkName>CGI (VNET B)</NetworkName>
+		<BaudRate>625000</BaudRate>
+		<Protocol>18</Protocol>
+	</Network>
+	<Network>
+		<Description>ISO9141/KW2K 01 (EXP 2)</Description>
+		<Key>net61</Key>
+		<NetworkName>ISO9141/KW2K (VNET B)</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>6</Protocol>
+	</Network>
+	<Network>
+		<Description>ISO9141/KW2K 02 (EXP 2)</Description>
+		<Key>net62</Key>
+		<NetworkName>ISO9141/KW2K 2 (VNET B)</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>6</Protocol>
+	</Network>
+	<Network>
+		<Description>ISO9141/KW2K 03 (EXP 2)</Description>
+		<Key>net63</Key>
+		<NetworkName>ISO9141/KW2K 3 (VNET B)</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>6</Protocol>
+	</Network>
+	<Network>
+		<Description>ISO9141/KW2K 04 (EXP 2)</Description>
+		<Key>net64</Key>
+		<NetworkName>ISO9141/KW2K 4 (VNET B)</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>6</Protocol>
+	</Network>
+	<Network>
+		<Description>DW CAN 04 (EXP 1)</Description>
+		<Key>net65</Key>
+		<NetworkName>HS CAN4 (VNET A)</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+	</Network>
+	<Network>
+		<Description>DW CAN 05 (EXP 1)</Description>
+		<Key>net66</Key>
+		<NetworkName>HS CAN5 (VNET A)</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+	</Network>
+	<Network>
+		<Description>LIN 05 (EXP 1)</Description>
+		<Key>net67</Key>
+		<NetworkName>LIN5 (VNET A)</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>12</Protocol>
+	</Network>
+	<Network>
+		<Description>DW CAN 04 (EXP 2)</Description>
+		<Key>net68</Key>
+		<NetworkName>HS CAN4 (VNET B)</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+	</Network>
+	<Network>
+		<Description>DW CAN 05 (EXP 2)</Description>
+		<Key>net69</Key>
+		<NetworkName>HS CAN5 (VNET B)</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+	</Network>
+	<Network>
+		<Description>LIN 05 (EXP 2)</Description>
+		<Key>net70</Key>
+		<NetworkName>LIN5 (VNET B)</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>12</Protocol>
+	</Network>
+	<Network>
+		<Description>Ethernet (DAQ)</Description>
+		<Key>net71</Key>
+		<NetworkName>Ethernet DAQ (neoVI 3G)</NetworkName>
+		<BaudRate>0</BaudRate>
+		<Protocol>29</Protocol>
+	</Network>
+	<Network>
+		<Description>Ethernet</Description>
+		<Key>net72</Key>
+		<NetworkName>2nd MB Bot 2.5G Intel I225-V : Intel(R) Ethernet Controller (3) I225-V #2</NetworkName>
+		<Protocol>29</Protocol>
+		<IsIntrepidIOHardware>True</IsIntrepidIOHardware>
+		<IsInternalIntrepidIOHardware>True</IsInternalIntrepidIOHardware>
+		<IntrepidIODescription>Ethernet PCAP</IntrepidIODescription>
+		<IntrepidIODLLName>icsenet.dll</IntrepidIODLLName>
+	</Network>
+	<Network>
+		<Description>MOST25 (EXP 2)</Description>
+		<Key>net73</Key>
+		<NetworkName>MOST (VNET B)</NetworkName>
+		<BaudRate>1000000</BaudRate>
+		<Protocol>17</Protocol>
+	</Network>
+	<Network>
+		<Description>FlexRay1A (EXP 2)</Description>
+		<Key>net74</Key>
+		<NetworkName>FlexRay1A (VNET B)</NetworkName>
+		<BaudRate>5000000</BaudRate>
+		<Protocol>16</Protocol>
+	</Network>
+	<Network>
+		<Description>FlexRay1B (EXP 2)</Description>
+		<Key>net75</Key>
+		<NetworkName>FlexRay1B (VNET B)</NetworkName>
+		<BaudRate>5000000</BaudRate>
+		<Protocol>16</Protocol>
+	</Network>
+	<Network>
+		<Description>FlexRay2A (EXP 2)</Description>
+		<Key>net76</Key>
+		<NetworkName>FlexRay2A (VNET B)</NetworkName>
+		<BaudRate>5000000</BaudRate>
+		<Protocol>16</Protocol>
+	</Network>
+	<Network>
+		<Description>FlexRay2B (EXP 2)</Description>
+		<Key>net77</Key>
+		<NetworkName>FlexRay2B (VNET B)</NetworkName>
+		<BaudRate>5000000</BaudRate>
+		<Protocol>16</Protocol>
+	</Network>
+	<Network>
+		<Description>SW CAN 02</Description>
+		<Key>net78</Key>
+		<NetworkName>SW CAN2 (neoVI 3G)</NetworkName>
+		<BaudRate>33333</BaudRate>
+		<Protocol>1</Protocol>
+	</Network>
+	<Network>
+		<Description>SW CAN 02 (EXP 1)</Description>
+		<Key>net79</Key>
+		<NetworkName>SW CAN2 (VNET A)</NetworkName>
+		<BaudRate>33333</BaudRate>
+		<Protocol>1</Protocol>
+	</Network>
+	<Network>
+		<Description>SW CAN 02 (EXP 2)</Description>
+		<Key>net80</Key>
+		<NetworkName>SW CAN2 (VNET B)</NetworkName>
+		<BaudRate>33333</BaudRate>
+		<Protocol>1</Protocol>
+	</Network>
+	<Network>
+		<Description>FSA</Description>
+		<Key>net81</Key>
+		<NetworkName>(FSA Virtual)</NetworkName>
+		<Protocol>31</Protocol>
+	</Network>
+	<Network>
+		<Description>TCP</Description>
+		<Key>net82</Key>
+		<NetworkName>(TCP Virtual)</NetworkName>
+		<Protocol>32</Protocol>
+	</Network>
+	<Network>
+		<Description>DW CAN 06</Description>
+		<Key>net83</Key>
+		<NetworkName>HS CAN6</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+	</Network>
+	<Network>
+		<Description>DW CAN 07</Description>
+		<Key>net84</Key>
+		<NetworkName>HS CAN7</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+	</Network>
+	<Network>
+		<Description>LIN 06</Description>
+		<Key>net85</Key>
+		<NetworkName>LIN6</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>12</Protocol>
+	</Network>
+	<Network>
+		<Description>LSFT CAN 02</Description>
+		<Key>net86</Key>
+		<NetworkName>LSFT CAN2</NetworkName>
+		<BaudRate>125000</BaudRate>
+		<Protocol>1</Protocol>
+	</Network>
+	<Network>
+		<Description>AE 01</Description>
+		<Key>net87</Key>
+		<NetworkName>OP (BR) ETH1</NetworkName>
+		<BaudRate>100</BaudRate>
+		<Protocol>29</Protocol>
+	</Network>
+	<Network>
+		<Description>AE 02</Description>
+		<Key>net88</Key>
+		<NetworkName>OP (BR) ETH2</NetworkName>
+		<BaudRate>100</BaudRate>
+		<Protocol>29</Protocol>
+	</Network>
+	<Network>
+		<Description>AE 03</Description>
+		<Key>net89</Key>
+		<NetworkName>OP (BR) ETH3</NetworkName>
+		<BaudRate>100</BaudRate>
+		<Protocol>29</Protocol>
+	</Network>
+	<Network>
+		<Description>AE 04</Description>
+		<Key>net90</Key>
+		<NetworkName>OP (BR) ETH4</NetworkName>
+		<BaudRate>100</BaudRate>
+		<Protocol>29</Protocol>
+	</Network>
+	<Network>
+		<Description>AE 05</Description>
+		<Key>net91</Key>
+		<NetworkName>OP (BR) ETH5</NetworkName>
+		<BaudRate>100</BaudRate>
+		<Protocol>29</Protocol>
+	</Network>
+	<Network>
+		<Description>AE 06</Description>
+		<Key>net92</Key>
+		<NetworkName>OP (BR) ETH6</NetworkName>
+		<BaudRate>100</BaudRate>
+		<Protocol>29</Protocol>
+	</Network>
+	<Network>
+		<Description>AE 07</Description>
+		<Key>net93</Key>
+		<NetworkName>OP (BR) ETH7</NetworkName>
+		<BaudRate>100</BaudRate>
+		<Protocol>29</Protocol>
+	</Network>
+	<Network>
+		<Description>AE 08</Description>
+		<Key>net94</Key>
+		<NetworkName>OP (BR) ETH8</NetworkName>
+		<BaudRate>100</BaudRate>
+		<Protocol>29</Protocol>
+	</Network>
+	<Network>
+		<Description>AE 09</Description>
+		<Key>net95</Key>
+		<NetworkName>OP (BR) ETH9</NetworkName>
+		<BaudRate>100</BaudRate>
+		<Protocol>29</Protocol>
+	</Network>
+	<Network>
+		<Description>AE 10</Description>
+		<Key>net96</Key>
+		<NetworkName>OP (BR) ETH10</NetworkName>
+		<BaudRate>100</BaudRate>
+		<Protocol>29</Protocol>
+	</Network>
+	<Network>
+		<Description>AE 11</Description>
+		<Key>net97</Key>
+		<NetworkName>OP (BR) ETH11</NetworkName>
+		<BaudRate>100</BaudRate>
+		<Protocol>29</Protocol>
+	</Network>
+	<Network>
+		<Description>AE 12</Description>
+		<Key>net98</Key>
+		<NetworkName>OP (BR) ETH12</NetworkName>
+		<BaudRate>100</BaudRate>
+		<Protocol>29</Protocol>
+	</Network>
+	<Network>
+		<Description>FlexRay 01</Description>
+		<Key>net99</Key>
+		<NetworkName>FlexRay</NetworkName>
+		<BaudRate>10000000</BaudRate>
+		<Protocol>16</Protocol>
+	</Network>
+	<Network>
+		<Description>FlexRay 02</Description>
+		<Key>net100</Key>
+		<NetworkName>FlexRay2</NetworkName>
+		<BaudRate>10000000</BaudRate>
+		<Protocol>16</Protocol>
+	</Network>
+	<Network>
+		<Description>LIN 06 (EXP 1)</Description>
+		<Key>net101</Key>
+		<NetworkName>LIN6 (VNET A)</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>12</Protocol>
+	</Network>
+	<Network>
+		<Description>LIN 06 (EXP 2)</Description>
+		<Key>net102</Key>
+		<NetworkName>LIN6 (VNET B)</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>12</Protocol>
+	</Network>
+	<Network>
+		<Description>DW CAN 06 (EXP 1)</Description>
+		<Key>net103</Key>
+		<NetworkName>HS CAN6 (VNET A)</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+	</Network>
+	<Network>
+		<Description>DW CAN 06 (EXP 2)</Description>
+		<Key>net104</Key>
+		<NetworkName>HS CAN6 (VNET B)</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+	</Network>
+	<Network>
+		<Description>DW CAN 07 (EXP 1)</Description>
+		<Key>net105</Key>
+		<NetworkName>HS CAN7 (VNET A)</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+	</Network>
+	<Network>
+		<Description>DW CAN 07 (EXP 2)</Description>
+		<Key>net106</Key>
+		<NetworkName>HS CAN7 (VNET B)</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+	</Network>
+	<Network>
+		<Description>LSFT CAN 02 (EXP 1)</Description>
+		<Key>net107</Key>
+		<NetworkName>LSFT CAN2 (VNET A)</NetworkName>
+		<BaudRate>125000</BaudRate>
+		<Protocol>1</Protocol>
+	</Network>
+	<Network>
+		<Description>LSFT CAN 02 (EXP 2)</Description>
+		<Key>net108</Key>
+		<NetworkName>LSFT CAN2 (VNET B)</NetworkName>
+		<BaudRate>125000</BaudRate>
+		<Protocol>1</Protocol>
+	</Network>
+	<Network>
+		<Description>Ethernet (EXP 1)</Description>
+		<Key>net109</Key>
+		<NetworkName>Ethernet (VNET A)</NetworkName>
+		<BaudRate>0</BaudRate>
+		<Protocol>29</Protocol>
+	</Network>
+	<Network>
+		<Description>Ethernet (EXP 2)</Description>
+		<Key>net110</Key>
+		<NetworkName>Ethernet (VNET B)</NetworkName>
+		<BaudRate>0</BaudRate>
+		<Protocol>29</Protocol>
+	</Network>
+	<Network>
+		<Description>UDP</Description>
+		<Key>net111</Key>
+		<NetworkName>(UDP Virtual)</NetworkName>
+		<Protocol>33</Protocol>
+	</Network>
+	<Network>
+		<Description>AUTOSAR</Description>
+		<Key>net112</Key>
+		<NetworkName>(AUTOSAR Virtual)</NetworkName>
+		<Protocol>34</Protocol>
+	</Network>
+	<Network>
+		<Description>I2C 01</Description>
+		<Key>net113</Key>
+		<NetworkName>I2C1</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>21</Protocol>
+	</Network>
+	<Network>
+		<Description>I2C 02</Description>
+		<Key>net114</Key>
+		<NetworkName>I2C2</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>21</Protocol>
+	</Network>
+	<Network>
+		<Description>I2C 03</Description>
+		<Key>net115</Key>
+		<NetworkName>I2C3</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>21</Protocol>
+	</Network>
+	<Network>
+		<Description>I2C 04</Description>
+		<Key>net116</Key>
+		<NetworkName>I2C4</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>21</Protocol>
+	</Network>
+	<Network>
+		<Description>Ethernet 02</Description>
+		<Key>net117</Key>
+		<NetworkName>Ethernet2</NetworkName>
+		<BaudRate>0</BaudRate>
+		<Protocol>29</Protocol>
+	</Network>
+	<Network>
+		<Description>A2B 01</Description>
+		<Key>net118</Key>
+		<NetworkName>A2B 01</NetworkName>
+		<BaudRate>0</BaudRate>
+		<Protocol>35</Protocol>
+	</Network>
+	<Network>
+		<Description>A2B 02</Description>
+		<Key>net119</Key>
+		<NetworkName>A2B 02</NetworkName>
+		<BaudRate>0</BaudRate>
+		<Protocol>35</Protocol>
+	</Network>
+	<Network>
+		<Description>Ethernet 03</Description>
+		<Key>net120</Key>
+		<NetworkName>Ethernet3</NetworkName>
+		<BaudRate>0</BaudRate>
+		<Protocol>29</Protocol>
+	</Network>
+	<Network>
+		<Description>wBMS 01</Description>
+		<Key>net121</Key>
+		<NetworkName>wBMS</NetworkName>
+		<BaudRate>0</BaudRate>
+		<Protocol>36</Protocol>
+	</Network>
+	<Network>
+		<Description>DW CAN 09</Description>
+		<Key>net122</Key>
+		<NetworkName>DW CAN 09</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+	</Network>
+	<Network>
+		<Description>DW CAN 10</Description>
+		<Key>net123</Key>
+		<NetworkName>DW CAN 10</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+	</Network>
+	<Network>
+		<Description>DW CAN 11</Description>
+		<Key>net124</Key>
+		<NetworkName>DW CAN 11</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+	</Network>
+	<Network>
+		<Description>DW CAN 12</Description>
+		<Key>net125</Key>
+		<NetworkName>DW CAN 12</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+	</Network>
+	<Network>
+		<Description>DW CAN 13</Description>
+		<Key>net126</Key>
+		<NetworkName>DW CAN 13</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+	</Network>
+	<Network>
+		<Description>DW CAN 14</Description>
+		<Key>net127</Key>
+		<NetworkName>DW CAN 14</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+	</Network>
+	<Network>
+		<Description>DW CAN 15</Description>
+		<Key>net128</Key>
+		<NetworkName>DW CAN 15</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+	</Network>
+	<Network>
+		<Description>DW CAN 16</Description>
+		<Key>net129</Key>
+		<NetworkName>DW CAN 16</NetworkName>
+		<BaudRate>500000</BaudRate>
+		<Protocol>1</Protocol>
+		<BaudRateSecondary>2000000</BaudRateSecondary>
+	</Network>
+	<Network>
+		<Description>LIN 07</Description>
+		<Key>net130</Key>
+		<NetworkName>LIN 07</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>12</Protocol>
+	</Network>
+	<Network>
+		<Description>LIN 08</Description>
+		<Key>net131</Key>
+		<NetworkName>LIN 08</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>12</Protocol>
+	</Network>
+	<Network>
+		<Description>wBMS 02</Description>
+		<Key>net132</Key>
+		<NetworkName>wBMS 02</NetworkName>
+		<BaudRate>0</BaudRate>
+		<Protocol>36</Protocol>
+	</Network>
+	<Network>
+		<Description>MDIO 01</Description>
+		<Key>net133</Key>
+		<NetworkName>MDIO 01</NetworkName>
+		<BaudRate>0</BaudRate>
+		<Protocol>37</Protocol>
+	</Network>
+	<Network>
+		<Description>MDIO 02</Description>
+		<Key>net134</Key>
+		<NetworkName>MDIO 02</NetworkName>
+		<BaudRate>0</BaudRate>
+		<Protocol>37</Protocol>
+	</Network>
+	<Network>
+		<Description>MDIO 03</Description>
+		<Key>net135</Key>
+		<NetworkName>MDIO 03</NetworkName>
+		<BaudRate>0</BaudRate>
+		<Protocol>37</Protocol>
+	</Network>
+	<Network>
+		<Description>MDIO 04</Description>
+		<Key>net136</Key>
+		<NetworkName>MDIO 04</NetworkName>
+		<BaudRate>0</BaudRate>
+		<Protocol>37</Protocol>
+	</Network>
+	<Network>
+		<Description>MDIO 05</Description>
+		<Key>net137</Key>
+		<NetworkName>MDIO 05</NetworkName>
+		<BaudRate>0</BaudRate>
+		<Protocol>37</Protocol>
+	</Network>
+	<Network>
+		<Description>MDIO 06</Description>
+		<Key>net138</Key>
+		<NetworkName>MDIO 06</NetworkName>
+		<BaudRate>0</BaudRate>
+		<Protocol>37</Protocol>
+	</Network>
+	<Network>
+		<Description>MDIO 07</Description>
+		<Key>net139</Key>
+		<NetworkName>MDIO 07</NetworkName>
+		<BaudRate>0</BaudRate>
+		<Protocol>37</Protocol>
+	</Network>
+	<Network>
+		<Description>MDIO 08</Description>
+		<Key>net140</Key>
+		<NetworkName>MDIO 08</NetworkName>
+		<BaudRate>0</BaudRate>
+		<Protocol>37</Protocol>
+	</Network>
+	<Network>
+		<Description>SPI 01</Description>
+		<Key>net141</Key>
+		<NetworkName>SPI1</NetworkName>
+		<BaudRate>0</BaudRate>
+		<Protocol>20</Protocol>
+	</Network>
+	<Network>
+		<Description>SPI 02</Description>
+		<Key>net142</Key>
+		<NetworkName>SPI2</NetworkName>
+		<BaudRate>0</BaudRate>
+		<Protocol>20</Protocol>
+	</Network>
+	<Network>
+		<Description>AE 13</Description>
+		<Key>net143</Key>
+		<NetworkName>OP (BR) ETH13</NetworkName>
+		<BaudRate>100</BaudRate>
+		<Protocol>29</Protocol>
+	</Network>
+	<Network>
+		<Description>AE 14</Description>
+		<Key>net144</Key>
+		<NetworkName>OP (BR) ETH14</NetworkName>
+		<BaudRate>100</BaudRate>
+		<Protocol>29</Protocol>
+	</Network>
+	<Network>
+		<Description>AE 15</Description>
+		<Key>net145</Key>
+		<NetworkName>OP (BR) ETH15</NetworkName>
+		<BaudRate>100</BaudRate>
+		<Protocol>29</Protocol>
+	</Network>
+	<Network>
+		<Description>AE 16</Description>
+		<Key>net146</Key>
+		<NetworkName>OP (BR) ETH16</NetworkName>
+		<BaudRate>100</BaudRate>
+		<Protocol>29</Protocol>
+	</Network>
+	<Network>
+		<Description>SPI 03</Description>
+		<Key>net147</Key>
+		<NetworkName>SPI3</NetworkName>
+		<BaudRate>0</BaudRate>
+		<Protocol>20</Protocol>
+	</Network>
+	<Network>
+		<Description>SPI 04</Description>
+		<Key>net148</Key>
+		<NetworkName>SPI4</NetworkName>
+		<BaudRate>0</BaudRate>
+		<Protocol>20</Protocol>
+	</Network>
+	<Network>
+		<Description>SPI 05</Description>
+		<Key>net149</Key>
+		<NetworkName>SPI5</NetworkName>
+		<BaudRate>0</BaudRate>
+		<Protocol>20</Protocol>
+	</Network>
+	<Network>
+		<Description>SPI 06</Description>
+		<Key>net150</Key>
+		<NetworkName>SPI6</NetworkName>
+		<BaudRate>0</BaudRate>
+		<Protocol>20</Protocol>
+	</Network>
+	<Network>
+		<Description>SPI 07</Description>
+		<Key>net151</Key>
+		<NetworkName>SPI7</NetworkName>
+		<BaudRate>0</BaudRate>
+		<Protocol>20</Protocol>
+	</Network>
+	<Network>
+		<Description>SPI 08</Description>
+		<Key>net152</Key>
+		<NetworkName>SPI8</NetworkName>
+		<BaudRate>0</BaudRate>
+		<Protocol>20</Protocol>
+	</Network>
+	<Network>
+		<Description>LIN 09</Description>
+		<Key>net153</Key>
+		<NetworkName>LIN 09</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>12</Protocol>
+	</Network>
+	<Network>
+		<Description>LIN 10</Description>
+		<Key>net154</Key>
+		<NetworkName>LIN 10</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>12</Protocol>
+	</Network>
+	<Network>
+		<Description>LIN 11</Description>
+		<Key>net155</Key>
+		<NetworkName>LIN 11</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>12</Protocol>
+	</Network>
+	<Network>
+		<Description>LIN 12</Description>
+		<Key>net156</Key>
+		<NetworkName>LIN 12</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>12</Protocol>
+	</Network>
+	<Network>
+		<Description>LIN 13</Description>
+		<Key>net157</Key>
+		<NetworkName>LIN 13</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>12</Protocol>
+	</Network>
+	<Network>
+		<Description>LIN 14</Description>
+		<Key>net158</Key>
+		<NetworkName>LIN 14</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>12</Protocol>
+	</Network>
+	<Network>
+		<Description>LIN 15</Description>
+		<Key>net159</Key>
+		<NetworkName>LIN 15</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>12</Protocol>
+	</Network>
+	<Network>
+		<Description>LIN 16</Description>
+		<Key>net160</Key>
+		<NetworkName>LIN 16</NetworkName>
+		<BaudRate>10417</BaudRate>
+		<Protocol>12</Protocol>
+	</Network>
+</Networks>
+<RemoteServers>
+	<RemoteServer>
+		<Key>tas0</Key>
+		<Description>Test</Description>
+	</RemoteServer>
+	<RemoteServer>
+		<Key>tas1</Key>
+		<Description>Test1</Description>
+	</RemoteServer>
+</RemoteServers>
+<SignalGroups>
+	<SignalGroup>
+		<Description>Default</Description>
+		<Key>sgr0</Key>
+		<LogAllData>False</LogAllData>
+		<LogRateMs>10</LogRateMs>
+		<LogPath>icsSpyLogFile</LogPath>
+		<LogPathExpression>icsSpyLogFile</LogPathExpression>
+		<EvaluatedLogPath></EvaluatedLogPath>
+		<StartMode>0</StartMode>
+		<LogPathSpec>
+			<Equation>icsSpyLogFile</Equation>
+			<EvaluateAsText>True</EvaluateAsText>
+		</LogPathSpec>
+	</SignalGroup>
+</SignalGroups>
+<Dialogs>
+	<Dialog>
+		<Caption>Car Doors</Caption>
+		<Key>dia0</Key>
+		<BackColor>16118254</BackColor>
+		<PanelSvg>
+			<Key>svg0</Key>
+			<Width>600</Width>
+			<Height>506</Height>
+			<Top>20</Top>
+			<Left>20</Left>
+			<BackColor>12632256</BackColor>
+			<Transparent>1</Transparent>
+			<BorderStyle>0</BorderStyle>
+			<FontName>Arial</FontName>
+			<SvgSource>car.svg</SvgSource>
+			<SvgData>PHN2ZyB4bWxuczpzdmc9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIwIC0xNDAgOTYwIDgxMCI+CiAgPCEtLSBWZWhpY2xlIFNweSBTVkcgR3JhcGhpYyBleGFtcGxlOiBhIHR3by1kb29yIGNhciBzZWVuIGZyb20gYWJvdmUsIGZyb250IHRvIHRoZSByaWdodC4gQSByZWQgbGluZSBhcHBlYXJzIGF0IGEKICAgICAgIGRvb3Igd2hlbiBpdHMgaW5wdXQgaXMgMSAob3BlbikgYW5kIGdvZXMgYXdheSB3aGVuIGl0IGlzIDAgKGNsb3NlZCkuIE5vIHNjcmlwdCBpcyBuZWVkZWQ6IFZlaGljbGUgU3B5IHB1dHMgdGhlCiAgICAgICB2YWx1ZSBvZiBhbiBpbnB1dCBpbiB0aGUgZGF0YS12c3B5LXZhbHVlIGF0dHJpYnV0ZSBvZiB0aGUgZWxlbWVudCB0aGF0IGRlY2xhcmVzIGl0LCBhbmQgdGhlIHN0eWxlIHNoZWV0IGJlbG93CiAgICAgICBzaG93cyB0aGUgbGluZSB3aGVuIHRoYXQgdmFsdWUgaXMgMS4KCiAgICAgICBJbnB1dHMgIChkYXRhLXZzcHktaW4pOiAgZG9vcl9sZWZ0LCBkb29yX3JpZ2h0ICAgIDAgPSBjbG9zZWQsIDEgPSBvcGVuCiAgICAgICBPdXRwdXRzIChkYXRhLXZzcHktb3V0KTogbG9jayAgICAgICAgICAgICAgICAgICAgIHRoZSBMT0NLIGJ1dHRvbiBzZXRzIGl0IHRvIDEsIHRoZSBVTkxPQ0sgYnV0dG9uIHNldHMgaXQgdG8gMAoKICAgICAgIFRoZSBjYXIgZHJhd2luZyBpcyAiUmVkIENhciAodG9wLWRvd24pIiBieSBzaGVpa2hfdHVoaW4gKGEgcXVib2R1cCByZW1peCksIHJlbGVhc2VkIHVuZGVyIENDMCAocHVibGljIGRvbWFpbik6CiAgICAgICBodHRwczovL29wZW5nYW1lYXJ0Lm9yZy9jb250ZW50L3JlZC1jYXItdG9wLWRvd24gLS0+CiAgPHN0eWxlPgogICAgc3ZnIHsgdXNlci1zZWxlY3Q6IG5vbmU7IC13ZWJraXQtdXNlci1zZWxlY3Q6IG5vbmU7IGZvbnQtZmFtaWx5OiAiU2Vnb2UgVUkiLCBBcmlhbCwgc2Fucy1zZXJpZjsgfQogICAgLmRvb3Itb3BlbiB7IG9wYWNpdHk6IDA7IHRyYW5zaXRpb246IG9wYWNpdHkgMC4yNXM7IH0KICAgIC5kb29yLW9wZW5bZGF0YS12c3B5LXZhbHVlPSIxIl0geyBvcGFjaXR5OiAxOyB9CiAgICAuZG9vci1vcGVuIGxpbmUgeyBzdHJva2U6ICNlMTFkMWQ7IHN0cm9rZS13aWR0aDogMTI7IHN0cm9rZS1saW5lY2FwOiByb3VuZDsgfQogICAgLmxhYmVsIHsgZmlsbDogIzQ3NTU2OTsgZm9udC1zaXplOiAyNnB4OyB0ZXh0LWFuY2hvcjogbWlkZGxlOyBwb2ludGVyLWV2ZW50czogbm9uZTsgfQogICAgLmJ0biB7IGN1cnNvcjogcG9pbnRlcjsgfQogICAgLmJ0biByZWN0IHsgZmlsbDogIzQ3NTU2OTsgfQogICAgLmJ0bjpob3ZlciByZWN0IHsgZmlsbDogIzY0NzQ4YjsgfQogICAgLmJ0biB0ZXh0IHsgZmlsbDogI2ZmZjsgZm9udC1zaXplOiAyOHB4OyBmb250LXdlaWdodDogNjAwOyB0ZXh0LWFuY2hvcjogbWlkZGxlOyBwb2ludGVyLWV2ZW50czogbm9uZTsgfQogIDwvc3R5bGU+CgogIDxyZWN0IHg9IjAiIHk9Ii0xNDAiIHdpZHRoPSI5NjAiIGhlaWdodD0iODEwIiBmaWxsPSIjZWVmMWY1Ii8+CiAgPGcgaWQ9ImNhci1kcmF3aW5nIj4KICA8ZGVmcwogICAgIGlkPSJkZWZzNCI+CiAgICA8bGluZWFyR3JhZGllbnQKICAgICAgIGlkPSJsaW5lYXJHcmFkaWVudDM4NzYiPgogICAgICA8c3RvcAogICAgICAgICBpZD0ic3RvcDM4NzgiCiAgICAgICAgIHN0eWxlPSJzdG9wLWNvbG9yOiMwMDAwMDA7c3RvcC1vcGFjaXR5OjEiCiAgICAgICAgIG9mZnNldD0iMCIgLz4KICAgICAgPHN0b3AKICAgICAgICAgaWQ9InN0b3AzODgwIgogICAgICAgICBzdHlsZT0ic3RvcC1jb2xvcjojYjNiM2IzO3N0b3Atb3BhY2l0eTowIgogICAgICAgICBvZmZzZXQ9IjEiIC8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50CiAgICAgICBpZD0ibGluZWFyR3JhZGllbnQzODY2Ij4KICAgICAgPHN0b3AKICAgICAgICAgaWQ9InN0b3AzODY4IgogICAgICAgICBzdHlsZT0ic3RvcC1jb2xvcjojMDAwMDAwO3N0b3Atb3BhY2l0eToxIgogICAgICAgICBvZmZzZXQ9IjAiIC8+CiAgICAgIDxzdG9wCiAgICAgICAgIGlkPSJzdG9wMzg3MCIKICAgICAgICAgc3R5bGU9InN0b3AtY29sb3I6I2NjY2NjYztzdG9wLW9wYWNpdHk6MCIKICAgICAgICAgb2Zmc2V0PSIxIiAvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudAogICAgICAgaWQ9ImxpbmVhckdyYWRpZW50Mzc2NyI+CiAgICAgIDxzdG9wCiAgICAgICAgIGlkPSJzdG9wMzc2OSIKICAgICAgICAgc3R5bGU9InN0b3AtY29sb3I6IzMzMzMzMztzdG9wLW9wYWNpdHk6MSIKICAgICAgICAgb2Zmc2V0PSIwIiAvPgogICAgICA8c3RvcAogICAgICAgICBpZD0ic3RvcDM3NzEiCiAgICAgICAgIHN0eWxlPSJzdG9wLWNvbG9yOiM4MDgwODA7c3RvcC1vcGFjaXR5OjAiCiAgICAgICAgIG9mZnNldD0iMSIgLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQKICAgICAgIGlkPSJsaW5lYXJHcmFkaWVudDM3NTkiPgogICAgICA8c3RvcAogICAgICAgICBpZD0ic3RvcDM3NjEiCiAgICAgICAgIHN0eWxlPSJzdG9wLWNvbG9yOiMxYTFhMWE7c3RvcC1vcGFjaXR5OjEiCiAgICAgICAgIG9mZnNldD0iMCIgLz4KICAgICAgPHN0b3AKICAgICAgICAgaWQ9InN0b3AzNzYzIgogICAgICAgICBzdHlsZT0ic3RvcC1jb2xvcjojZjMwMDAwO3N0b3Atb3BhY2l0eTowIgogICAgICAgICBvZmZzZXQ9IjEiIC8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50CiAgICAgICB4MT0iODk3LjIyMTg2IgogICAgICAgeTE9IjU0Mi4zOTc0IgogICAgICAgeDI9Ijg4My43NTg0MiIKICAgICAgIHkyPSI1MzUuMzcwOTciCiAgICAgICBpZD0ibGluZWFyR3JhZGllbnQzNzY1IgogICAgICAgeGxpbms6aHJlZj0iI2xpbmVhckdyYWRpZW50Mzc1OSIKICAgICAgIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIiAvPgogICAgPGxpbmVhckdyYWRpZW50CiAgICAgICB4MT0iODc5Ljg5NjQyIgogICAgICAgeTE9IjUzNy41IgogICAgICAgeDI9Ijg3NC44Njc0OSIKICAgICAgIHkyPSI1MzMuNSIKICAgICAgIGlkPSJsaW5lYXJHcmFkaWVudDM3NzMiCiAgICAgICB4bGluazpocmVmPSIjbGluZWFyR3JhZGllbnQzNzY3IgogICAgICAgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIC8+CiAgICA8bGluZWFyR3JhZGllbnQKICAgICAgIHgxPSI4ODAuNzEwMTQiCiAgICAgICB5MT0iNTUyLjA1MDQyIgogICAgICAgeDI9Ijg3Ni42NDU2OSIKICAgICAgIHkyPSI1MzUuMzcwOTciCiAgICAgICBpZD0ibGluZWFyR3JhZGllbnQzNzg1IgogICAgICAgeGxpbms6aHJlZj0iI2xpbmVhckdyYWRpZW50Mzc1OSIKICAgICAgIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIiAvPgogICAgPGxpbmVhckdyYWRpZW50CiAgICAgICB4MT0iODg3Ljg5NjQyIgogICAgICAgeTE9IjUyOC4zNTUwNCIKICAgICAgIHgyPSI4NzYuMTM3NjMiCiAgICAgICB5Mj0iNTI4LjQxOTQ5IgogICAgICAgaWQ9ImxpbmVhckdyYWRpZW50Mzc4OSIKICAgICAgIHhsaW5rOmhyZWY9IiNsaW5lYXJHcmFkaWVudDM3NjciCiAgICAgICBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgLz4KICAgIDxsaW5lYXJHcmFkaWVudAogICAgICAgeDE9Ijg4Ny44OTY0MiIKICAgICAgIHkxPSI1MjguMzU1MDQiCiAgICAgICB4Mj0iODc2LjEzNzYzIgogICAgICAgeTI9IjUyOC40MTk0OSIKICAgICAgIGlkPSJsaW5lYXJHcmFkaWVudDM4MTEiCiAgICAgICB4bGluazpocmVmPSIjbGluZWFyR3JhZGllbnQzNzY3IgogICAgICAgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiCiAgICAgICBncmFkaWVudFRyYW5zZm9ybT0idHJhbnNsYXRlKC0yMiwzMTYuMjY3NykiIC8+CiAgICA8bGluZWFyR3JhZGllbnQKICAgICAgIHgxPSI4NzkuODk2NDIiCiAgICAgICB5MT0iNTM3LjUiCiAgICAgICB4Mj0iODc0Ljg2NzQ5IgogICAgICAgeTI9IjUzMy41IgogICAgICAgaWQ9ImxpbmVhckdyYWRpZW50MzgxMyIKICAgICAgIHhsaW5rOmhyZWY9IiNsaW5lYXJHcmFkaWVudDM3NjciCiAgICAgICBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIKICAgICAgIGdyYWRpZW50VHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTI0LDMyMC4yNjc3KSIgLz4KICAgIDxsaW5lYXJHcmFkaWVudAogICAgICAgeDE9Ijg4Ny44OTY0MiIKICAgICAgIHkxPSI1MjguMzU1MDQiCiAgICAgICB4Mj0iODc2LjEzNzYzIgogICAgICAgeTI9IjUyOC40MTk0OSIKICAgICAgIGlkPSJsaW5lYXJHcmFkaWVudDM4NDMiCiAgICAgICB4bGluazpocmVmPSIjbGluZWFyR3JhZGllbnQzNzY3IgogICAgICAgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIC8+CiAgICA8bGluZWFyR3JhZGllbnQKICAgICAgIHgxPSI4NzkuODk2NDIiCiAgICAgICB5MT0iNTM3LjUiCiAgICAgICB4Mj0iODc0Ljg2NzQ5IgogICAgICAgeTI9IjUzMy41IgogICAgICAgaWQ9ImxpbmVhckdyYWRpZW50Mzg0NSIKICAgICAgIHhsaW5rOmhyZWY9IiNsaW5lYXJHcmFkaWVudDM3NjciCiAgICAgICBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgLz4KICAgIDxsaW5lYXJHcmFkaWVudAogICAgICAgeDE9Ijg5Ny4yMjE4NiIKICAgICAgIHkxPSI1NDIuMzk3NCIKICAgICAgIHgyPSI4ODMuNzU4NDIiCiAgICAgICB5Mj0iNTM1LjM3MDk3IgogICAgICAgaWQ9ImxpbmVhckdyYWRpZW50Mzg0NyIKICAgICAgIHhsaW5rOmhyZWY9IiNsaW5lYXJHcmFkaWVudDM3NTkiCiAgICAgICBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgLz4KICAgIDxsaW5lYXJHcmFkaWVudAogICAgICAgeDE9Ijg4MC43MTAxNCIKICAgICAgIHkxPSI1NTIuMDUwNDIiCiAgICAgICB4Mj0iODc2LjY0NTY5IgogICAgICAgeTI9IjUzNS4zNzA5NyIKICAgICAgIGlkPSJsaW5lYXJHcmFkaWVudDM4NDkiCiAgICAgICB4bGluazpocmVmPSIjbGluZWFyR3JhZGllbnQzNzU5IgogICAgICAgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIC8+CiAgICA8bGluZWFyR3JhZGllbnQKICAgICAgIHgxPSI4ODcuODk2NDIiCiAgICAgICB5MT0iNTI4LjM1NTA0IgogICAgICAgeDI9Ijg3Ni4xMzc2MyIKICAgICAgIHkyPSI1MjguNDE5NDkiCiAgICAgICBpZD0ibGluZWFyR3JhZGllbnQzODUxIgogICAgICAgeGxpbms6aHJlZj0iI2xpbmVhckdyYWRpZW50Mzc2NyIKICAgICAgIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIgogICAgICAgZ3JhZGllbnRUcmFuc2Zvcm09InRyYW5zbGF0ZSgtMjIsMzE2LjI2NzcpIiAvPgogICAgPGxpbmVhckdyYWRpZW50CiAgICAgICB4MT0iODc5Ljg5NjQyIgogICAgICAgeTE9IjUzNy41IgogICAgICAgeDI9Ijg3NC44Njc0OSIKICAgICAgIHkyPSI1MzMuNSIKICAgICAgIGlkPSJsaW5lYXJHcmFkaWVudDM4NTMiCiAgICAgICB4bGluazpocmVmPSIjbGluZWFyR3JhZGllbnQzNzY3IgogICAgICAgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiCiAgICAgICBncmFkaWVudFRyYW5zZm9ybT0idHJhbnNsYXRlKC0yNCwzMjAuMjY3NykiIC8+CiAgICA8bGluZWFyR3JhZGllbnQKICAgICAgIHgxPSIyNjMuODkxNjYiCiAgICAgICB5MT0iODY1LjE5NDA5IgogICAgICAgeDI9IjI0Mi42MjUwNSIKICAgICAgIHkyPSI4NjMuOTM2NzciCiAgICAgICBpZD0ibGluZWFyR3JhZGllbnQzODcyIgogICAgICAgeGxpbms6aHJlZj0iI2xpbmVhckdyYWRpZW50Mzg2NiIKICAgICAgIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIgogICAgICAgZ3JhZGllbnRUcmFuc2Zvcm09Im1hdHJpeCgwLjk5MDQzNDA2LDAuMTM3OTg2ODUsLTAuMTM3OTg2ODUsMC45OTA0MzQwNiwxMzAuNjIxMjksLTI5LjA2OTc2OCkiIC8+CiAgICA8bGluZWFyR3JhZGllbnQKICAgICAgIHgxPSIyNTIuMTQzNzEiCiAgICAgICB5MT0iODY0LjI3MTc5IgogICAgICAgeDI9IjIzMi40MzMzMyIKICAgICAgIHkyPSI4NjMuOTM2NzciCiAgICAgICBpZD0ibGluZWFyR3JhZGllbnQzODc0IgogICAgICAgeGxpbms6aHJlZj0iI2xpbmVhckdyYWRpZW50Mzg3NiIKICAgICAgIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIgogICAgICAgZ3JhZGllbnRUcmFuc2Zvcm09Im1hdHJpeCgwLjk5MDQzNDA2LDAuMTM3OTg2ODUsLTAuMTM3OTg2ODUsMC45OTA0MzQwNiwxMjAuNjA5MDEsLTMwLjEwMTk1OCkiIC8+CiAgICA8bGluZWFyR3JhZGllbnQKICAgICAgIHgxPSIyNTIuMTQzNzEiCiAgICAgICB5MT0iODY0LjI3MTc5IgogICAgICAgeDI9IjIzMi40MzMzMyIKICAgICAgIHkyPSI4NjMuOTM2NzciCiAgICAgICBpZD0ibGluZWFyR3JhZGllbnQzODg2IgogICAgICAgeGxpbms6aHJlZj0iI2xpbmVhckdyYWRpZW50Mzg3NiIKICAgICAgIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIgogICAgICAgZ3JhZGllbnRUcmFuc2Zvcm09Im1hdHJpeCgwLjk5MDQzNDA2LC0wLjEzNzk4Njg1LC0wLjEzNzk4Njg1LC0wLjk5MDQzNDA2LDEyMC42MDkwMSwxNDYzLjI1MjEpIiAvPgogICAgPGxpbmVhckdyYWRpZW50CiAgICAgICB4MT0iMjYzLjg5MTY2IgogICAgICAgeTE9Ijg2NS4xOTQwOSIKICAgICAgIHgyPSIyNDIuNjI1MDUiCiAgICAgICB5Mj0iODYzLjkzNjc3IgogICAgICAgaWQ9ImxpbmVhckdyYWRpZW50Mzg4OCIKICAgICAgIHhsaW5rOmhyZWY9IiNsaW5lYXJHcmFkaWVudDM4NjYiCiAgICAgICBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIKICAgICAgIGdyYWRpZW50VHJhbnNmb3JtPSJtYXRyaXgoMC45OTA0MzQwNiwtMC4xMzc5ODY4NSwtMC4xMzc5ODY4NSwtMC45OTA0MzQwNiwxMzAuNjIxMjksMTQ2Mi4yMTk5KSIgLz4KICAgIDxsaW5lYXJHcmFkaWVudAogICAgICAgeDE9IjI1NC4yNTc0NiIKICAgICAgIHkxPSI4NjUuMDc0ODkiCiAgICAgICB4Mj0iMjMyLjQzMzMzIgogICAgICAgeTI9Ijg2My45MzY3NyIKICAgICAgIGlkPSJsaW5lYXJHcmFkaWVudDM5NjAiCiAgICAgICB4bGluazpocmVmPSIjbGluZWFyR3JhZGllbnQzNzU5IgogICAgICAgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiCiAgICAgICBncmFkaWVudFRyYW5zZm9ybT0ibWF0cml4KDAuOTkwNDM0MDYsMC4xMzc5ODY4NSwtMC4xMzc5ODY4NSwwLjk5MDQzNDA2LDE0Ni4wNDY1NSwtMzMuODg0NjE4KSIgLz4KICAgIDxsaW5lYXJHcmFkaWVudAogICAgICAgeDE9IjI2My44OTE2NiIKICAgICAgIHkxPSI4NjUuMTk0MDkiCiAgICAgICB4Mj0iMjQyLjYyNTA1IgogICAgICAgeTI9Ijg2My45MzY3NyIKICAgICAgIGlkPSJsaW5lYXJHcmFkaWVudDM5NjIiCiAgICAgICB4bGluazpocmVmPSIjbGluZWFyR3JhZGllbnQzNzU5IgogICAgICAgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiCiAgICAgICBncmFkaWVudFRyYW5zZm9ybT0ibWF0cml4KDAuOTkwNDM0MDYsMC4xMzc5ODY4NSwtMC4xMzc5ODY4NSwwLjk5MDQzNDA2LDE1Ni4zMDg4MywtMzIuNjAyNDI4KSIgLz4KICAgIDxsaW5lYXJHcmFkaWVudAogICAgICAgeDE9Ijg4MC43MTAxNCIKICAgICAgIHkxPSI1NTIuMDUwNDIiCiAgICAgICB4Mj0iODc2LjY0NTY5IgogICAgICAgeTI9IjUzNS4zNzA5NyIKICAgICAgIGlkPSJsaW5lYXJHcmFkaWVudDM5OTEiCiAgICAgICB4bGluazpocmVmPSIjbGluZWFyR3JhZGllbnQzNzU5IgogICAgICAgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiCiAgICAgICBncmFkaWVudFRyYW5zZm9ybT0idHJhbnNsYXRlKDIxLjQzNzU0LDI5Ny45MDY2NikiIC8+CiAgICA8bGluZWFyR3JhZGllbnQKICAgICAgIHgxPSI4OTcuMjIxODYiCiAgICAgICB5MT0iNTQyLjM5NzQiCiAgICAgICB4Mj0iODgzLjc1ODQyIgogICAgICAgeTI9IjUzNS4zNzA5NyIKICAgICAgIGlkPSJsaW5lYXJHcmFkaWVudDM5OTQiCiAgICAgICB4bGluazpocmVmPSIjbGluZWFyR3JhZGllbnQzNzU5IgogICAgICAgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiCiAgICAgICBncmFkaWVudFRyYW5zZm9ybT0idHJhbnNsYXRlKDIxLjQzNzU0LDI5Ny45MDY2NikiIC8+CiAgICA8bGluZWFyR3JhZGllbnQKICAgICAgIHgxPSI4NzkuODk2NDIiCiAgICAgICB5MT0iNTM3LjUiCiAgICAgICB4Mj0iODc0Ljg2NzQ5IgogICAgICAgeTI9IjUzMy41IgogICAgICAgaWQ9ImxpbmVhckdyYWRpZW50Mzk5NyIKICAgICAgIHhsaW5rOmhyZWY9IiNsaW5lYXJHcmFkaWVudDM3NTkiCiAgICAgICBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIKICAgICAgIGdyYWRpZW50VHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjEuNDM3NTQsMjk3LjkwNjY2KSIgLz4KICAgIDxsaW5lYXJHcmFkaWVudAogICAgICAgeDE9Ijg4Ny44OTY0MiIKICAgICAgIHkxPSI1MjguMzU1MDQiCiAgICAgICB4Mj0iODc2LjEzNzYzIgogICAgICAgeTI9IjUyOC40MTk0OSIKICAgICAgIGlkPSJsaW5lYXJHcmFkaWVudDQwMDAiCiAgICAgICB4bGluazpocmVmPSIjbGluZWFyR3JhZGllbnQzNzU5IgogICAgICAgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiCiAgICAgICBncmFkaWVudFRyYW5zZm9ybT0idHJhbnNsYXRlKDIxLjQzNzU0LDI5Ny45MDY2NikiIC8+CiAgICA8bGluZWFyR3JhZGllbnQKICAgICAgIHgxPSI4NzkuODk2NDIiCiAgICAgICB5MT0iNTM3LjUiCiAgICAgICB4Mj0iODc0Ljg2NzQ5IgogICAgICAgeTI9IjUzMy41IgogICAgICAgaWQ9ImxpbmVhckdyYWRpZW50NDAwOCIKICAgICAgIHhsaW5rOmhyZWY9IiNsaW5lYXJHcmFkaWVudDM3NTkiCiAgICAgICBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIKICAgICAgIGdyYWRpZW50VHJhbnNmb3JtPSJtYXRyaXgoMC44OTMzMjIxNywwLDAsMC44OTMzMjIxNyw5Mi4zNjk3NTcsMzY1LjE0NjE5KSIgLz4KICAgIDxsaW5lYXJHcmFkaWVudAogICAgICAgeDE9Ijg4Ny44OTY0MiIKICAgICAgIHkxPSI1MjguMzU1MDQiCiAgICAgICB4Mj0iODc2LjEzNzYzIgogICAgICAgeTI9IjUyOC40MTk0OSIKICAgICAgIGlkPSJsaW5lYXJHcmFkaWVudDQwMTEiCiAgICAgICB4bGluazpocmVmPSIjbGluZWFyR3JhZGllbnQzNzU5IgogICAgICAgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiCiAgICAgICBncmFkaWVudFRyYW5zZm9ybT0ibWF0cml4KDAuODkzMzIyMTcsMCwwLDAuODkzMzIyMTcsOTQuMTU2NDAxLDM2MS41NzI5KSIgLz4KICAgIDxsaW5lYXJHcmFkaWVudAogICAgICAgeDE9Ijg4MC43MTAxNCIKICAgICAgIHkxPSI1NTIuMDUwNDIiCiAgICAgICB4Mj0iODM1Ljk4NzA2IgogICAgICAgeTI9IjUwMS4wNzYyOSIKICAgICAgIGlkPSJsaW5lYXJHcmFkaWVudDQxMzEiCiAgICAgICB4bGluazpocmVmPSIjbGluZWFyR3JhZGllbnQzNzU5IgogICAgICAgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiCiAgICAgICBncmFkaWVudFRyYW5zZm9ybT0idHJhbnNsYXRlKDIxLjQzNzU0LDI5Ny45MDY2NikiIC8+CiAgICA8bGluZWFyR3JhZGllbnQKICAgICAgIHgxPSI4NzkuODk2NDIiCiAgICAgICB5MT0iNTM3LjUiCiAgICAgICB4Mj0iODE1LjgyNDEiCiAgICAgICB5Mj0iNTMxLjkwOSIKICAgICAgIGlkPSJsaW5lYXJHcmFkaWVudDQxMzMiCiAgICAgICB4bGluazpocmVmPSIjbGluZWFyR3JhZGllbnQzNzU5IgogICAgICAgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiCiAgICAgICBncmFkaWVudFRyYW5zZm9ybT0idHJhbnNsYXRlKDIxLjQzNzU0LDI5Ny45MDY2NikiIC8+CiAgICA8bGluZWFyR3JhZGllbnQKICAgICAgIHgxPSI4NzkuODk2NDIiCiAgICAgICB5MT0iNTM3LjUiCiAgICAgICB4Mj0iODEyLjEzNzM5IgogICAgICAgeTI9IjUzMy41IgogICAgICAgaWQ9ImxpbmVhckdyYWRpZW50NDEzNSIKICAgICAgIHhsaW5rOmhyZWY9IiNsaW5lYXJHcmFkaWVudDM3NTkiCiAgICAgICBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIKICAgICAgIGdyYWRpZW50VHJhbnNmb3JtPSJtYXRyaXgoMC44OTMzMjIxNywwLDAsMC44OTMzMjIxNyw5Mi4zNjk3NTcsMzY1LjE0NjE5KSIgLz4KICAgIDxsaW5lYXJHcmFkaWVudAogICAgICAgeDE9Ijg4Ny44OTY0MiIKICAgICAgIHkxPSI1MjguMzU1MDQiCiAgICAgICB4Mj0iODA1LjI5NDEzIgogICAgICAgeTI9IjUyOS42MDY4MSIKICAgICAgIGlkPSJsaW5lYXJHcmFkaWVudDQxMzciCiAgICAgICB4bGluazpocmVmPSIjbGluZWFyR3JhZGllbnQzNzU5IgogICAgICAgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiCiAgICAgICBncmFkaWVudFRyYW5zZm9ybT0ibWF0cml4KDAuODkzMzIyMTcsMCwwLDAuODkzMzIyMTcsOTQuMTU2NDAxLDM2MS41NzI5KSIgLz4KICAgIDxsaW5lYXJHcmFkaWVudAogICAgICAgeDE9IjIyOS42OTc0NiIKICAgICAgIHkxPSI4NzMuMTM3MTUiCiAgICAgICB4Mj0iMjA1LjU5NDM2IgogICAgICAgeTI9Ijg2Ny42NzU5NiIKICAgICAgIGlkPSJsaW5lYXJHcmFkaWVudDQxMzkiCiAgICAgICB4bGluazpocmVmPSIjbGluZWFyR3JhZGllbnQzNzU5IgogICAgICAgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiCiAgICAgICBncmFkaWVudFRyYW5zZm9ybT0ibWF0cml4KDAuOTkwNDM0MDYsMC4xMzc5ODY4NSwtMC4xMzc5ODY4NSwwLjk5MDQzNDA2LDE0Ni4wNDY1NSwtMzMuODg0NjE4KSIgLz4KICAgIDxsaW5lYXJHcmFkaWVudAogICAgICAgeDE9IjIzOC44MzM0NCIKICAgICAgIHkxPSI4NzMuMDU4MDQiCiAgICAgICB4Mj0iMjE2LjU1OTY1IgogICAgICAgeTI9Ijg3Mi42NDgxMyIKICAgICAgIGlkPSJsaW5lYXJHcmFkaWVudDQxNDEiCiAgICAgICB4bGluazpocmVmPSIjbGluZWFyR3JhZGllbnQzNzU5IgogICAgICAgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiCiAgICAgICBncmFkaWVudFRyYW5zZm9ybT0ibWF0cml4KDAuOTkwNDM0MDYsMC4xMzc5ODY4NSwtMC4xMzc5ODY4NSwwLjk5MDQzNDA2LDE1Ni4zMDg4MywtMzIuNjAyNDI4KSIgLz4KICAgIDxsaW5lYXJHcmFkaWVudAogICAgICAgeDE9Ijg3MS4zMjU5OSIKICAgICAgIHkxPSI4NDIuMzAyMDYiCiAgICAgICB4Mj0iODQ4LjE2NDg2IgogICAgICAgeTI9IjgzNC42NzcwNiIKICAgICAgIGlkPSJsaW5lYXJHcmFkaWVudDQxNDkiCiAgICAgICB4bGluazpocmVmPSIjbGluZWFyR3JhZGllbnQzNzU5IgogICAgICAgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiCiAgICAgICBncmFkaWVudFRyYW5zZm9ybT0idHJhbnNsYXRlKDguMzA4NTExNywtMi42NTE3NzMpIiAvPgogICAgPGxpbmVhckdyYWRpZW50CiAgICAgICB4MT0iODc5Ljg5NjQyIgogICAgICAgeTE9IjUzNy41IgogICAgICAgeDI9IjgxMi4xMzczOSIKICAgICAgIHkyPSI1MzMuNSIKICAgICAgIGlkPSJsaW5lYXJHcmFkaWVudDQxNTMiCiAgICAgICB4bGluazpocmVmPSIjbGluZWFyR3JhZGllbnQzNzU5IgogICAgICAgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiCiAgICAgICBncmFkaWVudFRyYW5zZm9ybT0ibWF0cml4KDAuODkzMzIyMTcsMCwwLDAuODkzMzIyMTcsODAuMzQ4OTQ5LDM2NS4xNDYwNykiIC8+CiAgICA8bGluZWFyR3JhZGllbnQKICAgICAgIHgxPSI4NzkuODk2NDIiCiAgICAgICB5MT0iNTM3LjUiCiAgICAgICB4Mj0iODE1LjgyNDEiCiAgICAgICB5Mj0iNTMxLjkwOSIKICAgICAgIGlkPSJsaW5lYXJHcmFkaWVudDQxNTUiCiAgICAgICB4bGluazpocmVmPSIjbGluZWFyR3JhZGllbnQzNzU5IgogICAgICAgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiCiAgICAgICBncmFkaWVudFRyYW5zZm9ybT0idHJhbnNsYXRlKDI3LjYyNDczMSwyOTYuNDkyMzMpIiAvPgogICAgPGxpbmVhckdyYWRpZW50CiAgICAgICB4MT0iODcxLjMyNTk5IgogICAgICAgeTE9Ijg0Mi4zMDIwNiIKICAgICAgIHgyPSI4NDguMTY0ODYiCiAgICAgICB5Mj0iODM0LjY3NzA2IgogICAgICAgaWQ9ImxpbmVhckdyYWRpZW50NDE4NSIKICAgICAgIHhsaW5rOmhyZWY9IiNsaW5lYXJHcmFkaWVudDM3NTkiCiAgICAgICBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIKICAgICAgIGdyYWRpZW50VHJhbnNmb3JtPSJtYXRyaXgoMSwwLDAsLTEsOC4zMDg1MTE3LDE0NTIuMDM3OSkiIC8+CiAgICA8bGluZWFyR3JhZGllbnQKICAgICAgIHgxPSI4ODcuODk2NDIiCiAgICAgICB5MT0iNTI4LjM1NTA0IgogICAgICAgeDI9Ijg3Ni4xMzc2MyIKICAgICAgIHkyPSI1MjguNDE5NDkiCiAgICAgICBpZD0ibGluZWFyR3JhZGllbnQ0MTg3IgogICAgICAgeGxpbms6aHJlZj0iI2xpbmVhckdyYWRpZW50Mzc1OSIKICAgICAgIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIgogICAgICAgZ3JhZGllbnRUcmFuc2Zvcm09Im1hdHJpeCgxLDAsMCwtMSwyMS40Mzc1NDcsMTE1MS40Nzk2KSIgLz4KICAgIDxsaW5lYXJHcmFkaWVudAogICAgICAgeDE9Ijg3OS44OTY0MiIKICAgICAgIHkxPSI1MzcuNSIKICAgICAgIHgyPSI4MTUuODI0MSIKICAgICAgIHkyPSI1MzEuOTA5IgogICAgICAgaWQ9ImxpbmVhckdyYWRpZW50NDE4OSIKICAgICAgIHhsaW5rOmhyZWY9IiNsaW5lYXJHcmFkaWVudDM3NTkiCiAgICAgICBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIKICAgICAgIGdyYWRpZW50VHJhbnNmb3JtPSJtYXRyaXgoMSwwLDAsLTEsMjcuNjI0NzMxLDExNTIuODkzOCkiIC8+CiAgICA8bGluZWFyR3JhZGllbnQKICAgICAgIHgxPSI4OTcuMjIxODYiCiAgICAgICB5MT0iNTQyLjM5NzQiCiAgICAgICB4Mj0iODgzLjc1ODQyIgogICAgICAgeTI9IjUzNS4zNzA5NyIKICAgICAgIGlkPSJsaW5lYXJHcmFkaWVudDQxOTEiCiAgICAgICB4bGluazpocmVmPSIjbGluZWFyR3JhZGllbnQzNzU5IgogICAgICAgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiCiAgICAgICBncmFkaWVudFRyYW5zZm9ybT0ibWF0cml4KDEsMCwwLC0xLDIxLjQzNzU0NywxMTUxLjQ3OTYpIiAvPgogICAgPGxpbmVhckdyYWRpZW50CiAgICAgICB4MT0iODgwLjcxMDE0IgogICAgICAgeTE9IjU1Mi4wNTA0MiIKICAgICAgIHgyPSI4MzUuOTg3MDYiCiAgICAgICB5Mj0iNTAxLjA3NjI5IgogICAgICAgaWQ9ImxpbmVhckdyYWRpZW50NDE5MyIKICAgICAgIHhsaW5rOmhyZWY9IiNsaW5lYXJHcmFkaWVudDM3NTkiCiAgICAgICBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIKICAgICAgIGdyYWRpZW50VHJhbnNmb3JtPSJtYXRyaXgoMSwwLDAsLTEsMjEuNDM3NTQ3LDExNTEuNDc5NikiIC8+CiAgICA8bGluZWFyR3JhZGllbnQKICAgICAgIHgxPSI4ODcuODk2NDIiCiAgICAgICB5MT0iNTI4LjM1NTA0IgogICAgICAgeDI9IjgwNS4yOTQxMyIKICAgICAgIHkyPSI1MjkuNjA2ODEiCiAgICAgICBpZD0ibGluZWFyR3JhZGllbnQ0MTk1IgogICAgICAgeGxpbms6aHJlZj0iI2xpbmVhckdyYWRpZW50Mzc1OSIKICAgICAgIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIgogICAgICAgZ3JhZGllbnRUcmFuc2Zvcm09Im1hdHJpeCgwLjg5MzMyMjE3LDAsMCwtMC44OTMzMjIxNyw5NC4xNTY0MDgsMTA4Ny44MTMzKSIgLz4KICAgIDxsaW5lYXJHcmFkaWVudAogICAgICAgeDE9Ijg3OS44OTY0MiIKICAgICAgIHkxPSI1MzcuNSIKICAgICAgIHgyPSI4MTIuMTM3MzkiCiAgICAgICB5Mj0iNTMzLjUiCiAgICAgICBpZD0ibGluZWFyR3JhZGllbnQ0MTk3IgogICAgICAgeGxpbms6aHJlZj0iI2xpbmVhckdyYWRpZW50Mzc1OSIKICAgICAgIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIgogICAgICAgZ3JhZGllbnRUcmFuc2Zvcm09Im1hdHJpeCgwLjg5MzMyMjE3LDAsMCwtMC44OTMzMjIxNyw4MC4zNDg5NDksMTA4NC4yNCkiIC8+CiAgICA8bGluZWFyR3JhZGllbnQKICAgICAgIHgxPSIyMjkuNjk3NDYiCiAgICAgICB5MT0iODczLjEzNzE1IgogICAgICAgeDI9IjIwNS41OTQzNiIKICAgICAgIHkyPSI4NjcuNjc1OTYiCiAgICAgICBpZD0ibGluZWFyR3JhZGllbnQ0MTk5IgogICAgICAgeGxpbms6aHJlZj0iI2xpbmVhckdyYWRpZW50Mzc1OSIKICAgICAgIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIgogICAgICAgZ3JhZGllbnRUcmFuc2Zvcm09Im1hdHJpeCgwLjk5MDQzNDA2LC0wLjEzNzk4Njg1LC0wLjEzNzk4Njg1LC0wLjk5MDQzNDA2LDE0Ni4wNDY1NiwxNDgzLjI3MDgpIiAvPgogICAgPGxpbmVhckdyYWRpZW50CiAgICAgICB4MT0iMjM4LjgzMzQ0IgogICAgICAgeTE9Ijg3My4wNTgwNCIKICAgICAgIHgyPSIyMTYuNTU5NjUiCiAgICAgICB5Mj0iODcyLjY0ODEzIgogICAgICAgaWQ9ImxpbmVhckdyYWRpZW50NDIwMSIKICAgICAgIHhsaW5rOmhyZWY9IiNsaW5lYXJHcmFkaWVudDM3NTkiCiAgICAgICBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIKICAgICAgIGdyYWRpZW50VHJhbnNmb3JtPSJtYXRyaXgoMC45OTA0MzQwNiwtMC4xMzc5ODY4NSwtMC4xMzc5ODY4NSwtMC45OTA0MzQwNiwxNTYuMzA4ODQsMTQ4MS45ODg3KSIgLz4KICAgIDxsaW5lYXJHcmFkaWVudAogICAgICAgeDE9Ijg4Ny44OTY0MiIKICAgICAgIHkxPSI1MjguMzU1MDQiCiAgICAgICB4Mj0iODc2LjEzNzYzIgogICAgICAgeTI9IjUyOC40MTk0OSIKICAgICAgIGlkPSJsaW5lYXJHcmFkaWVudDQyMDMiCiAgICAgICB4bGluazpocmVmPSIjbGluZWFyR3JhZGllbnQzNzU5IgogICAgICAgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiCiAgICAgICBncmFkaWVudFRyYW5zZm9ybT0idHJhbnNsYXRlKDIxLjQzNzU0NywyOTcuOTA2NTQpIiAvPgogICAgPGxpbmVhckdyYWRpZW50CiAgICAgICB4MT0iODk3LjIyMTg2IgogICAgICAgeTE9IjU0Mi4zOTc0IgogICAgICAgeDI9Ijg4My43NTg0MiIKICAgICAgIHkyPSI1MzUuMzcwOTciCiAgICAgICBpZD0ibGluZWFyR3JhZGllbnQ0MjA1IgogICAgICAgeGxpbms6aHJlZj0iI2xpbmVhckdyYWRpZW50Mzc1OSIKICAgICAgIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIgogICAgICAgZ3JhZGllbnRUcmFuc2Zvcm09InRyYW5zbGF0ZSgyMS40Mzc1NDcsMjk3LjkwNjU0KSIgLz4KICAgIDxsaW5lYXJHcmFkaWVudAogICAgICAgeDE9Ijg4MC43MTAxNCIKICAgICAgIHkxPSI1NTIuMDUwNDIiCiAgICAgICB4Mj0iODM1Ljk4NzA2IgogICAgICAgeTI9IjUwMS4wNzYyOSIKICAgICAgIGlkPSJsaW5lYXJHcmFkaWVudDQyMDciCiAgICAgICB4bGluazpocmVmPSIjbGluZWFyR3JhZGllbnQzNzU5IgogICAgICAgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiCiAgICAgICBncmFkaWVudFRyYW5zZm9ybT0idHJhbnNsYXRlKDIxLjQzNzU0NywyOTcuOTA2NTQpIiAvPgogICAgPGxpbmVhckdyYWRpZW50CiAgICAgICB4MT0iODg3Ljg5NjQyIgogICAgICAgeTE9IjUyOC4zNTUwNCIKICAgICAgIHgyPSI4MDUuMjk0MTMiCiAgICAgICB5Mj0iNTI5LjYwNjgxIgogICAgICAgaWQ9ImxpbmVhckdyYWRpZW50NDIwOSIKICAgICAgIHhsaW5rOmhyZWY9IiNsaW5lYXJHcmFkaWVudDM3NTkiCiAgICAgICBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIKICAgICAgIGdyYWRpZW50VHJhbnNmb3JtPSJtYXRyaXgoMC44OTMzMjIxNywwLDAsMC44OTMzMjIxNyw5NC4xNTY0MDgsMzYxLjU3Mjc4KSIgLz4KICAgIDxsaW5lYXJHcmFkaWVudAogICAgICAgeDE9IjIyOS42OTc0NiIKICAgICAgIHkxPSI4NzMuMTM3MTUiCiAgICAgICB4Mj0iMjA1LjU5NDM2IgogICAgICAgeTI9Ijg2Ny42NzU5NiIKICAgICAgIGlkPSJsaW5lYXJHcmFkaWVudDQyMTEiCiAgICAgICB4bGluazpocmVmPSIjbGluZWFyR3JhZGllbnQzNzU5IgogICAgICAgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiCiAgICAgICBncmFkaWVudFRyYW5zZm9ybT0ibWF0cml4KDAuOTkwNDM0MDYsMC4xMzc5ODY4NSwtMC4xMzc5ODY4NSwwLjk5MDQzNDA2LDE0Ni4wNDY1NiwtMzMuODg0NzQxKSIgLz4KICAgIDxsaW5lYXJHcmFkaWVudAogICAgICAgeDE9IjIzOC44MzM0NCIKICAgICAgIHkxPSI4NzMuMDU4MDQiCiAgICAgICB4Mj0iMjE2LjU1OTY1IgogICAgICAgeTI9Ijg3Mi42NDgxMyIKICAgICAgIGlkPSJsaW5lYXJHcmFkaWVudDQyMTMiCiAgICAgICB4bGluazpocmVmPSIjbGluZWFyR3JhZGllbnQzNzU5IgogICAgICAgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiCiAgICAgICBncmFkaWVudFRyYW5zZm9ybT0ibWF0cml4KDAuOTkwNDM0MDYsMC4xMzc5ODY4NSwtMC4xMzc5ODY4NSwwLjk5MDQzNDA2LDE1Ni4zMDg4NCwtMzIuNjAyNTUxKSIgLz4KICA8L2RlZnM+CiAgPGcKICAgICB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtNTIuOTM3MTE3LC00ODYuNjkzMSkiCiAgICAgaWQ9ImxheWVyMSIKICAgICBzdHlsZT0iZGlzcGxheTppbmxpbmUiPgogICAgPGcKICAgICAgIGlkPSJnMzg5MCI+CiAgICAgIDxwYXRoCiAgICAgICAgIGQ9Im0gNjEwLjUyNDg4LDQ5My42OTMyMiBjIC0xLjUwODYyLDAuMDA5IC00LjcyMTA5LDAuMzA0OTEgLTYuNDY4NjgsMC45Mzc1IGwgLTMuNDk5OTYsMS41IDguNjU2MTUsMzUuOTM3NSAtMTI0LjgxMTE1LDAuMjgxMjUgYyAtMi40MzYzNCwwLjAwNSAtNC44ODc2NCwtMC4wMTQgLTcuMzQzNjcsLTAuMDMxMiAtNC45MTIwMSwtMC4wMzQzIC05Ljg2NDkyLC0wLjEwNDU1IC0xNC44NDM1OSwtMC4yMTg3NSAtNy4yOTI2MiwtMC4xNjcyOCAtMTQuNjY4ODQsLTAuNDEyODggLTIyLjA2MjI2LC0wLjcxODc1IC0wLjM5NTkxLC0wLjAxNjQgLTAuNzkxMzcsLTAuMDQ1NyAtMS4xODc0OSwtMC4wNjI1IC0xNC45MzIzOSwtMC42MzAxOCAtMzAuMDA3MjIsLTEuNDkxNzIgLTQ1LjAzMDc2LC0yLjQzNzUgLTIwLjMyNjIzLC0xLjI4Mjc0IC00MC41MjAwNCwtMi43MDczNyAtNjAuMTI0MzYsLTMuODc1IC0xNC41MjgwMywtMC44NjUzIC0yOC43MzIwOSwtMS41Nzk1NyAtNDIuMzc0NTQsLTIgLTkuMzY5MTgsLTAuMjg4NzMgLTE4LjQ2MzgzLC0wLjQ1NjU1IC0yNy4yNDk3LC0wLjQwNjI1IC00LjMxNTgsMC4wMjQ3IC04LjU2Nzg0LDAuMDkzMyAtMTIuNzE4NjIsMC4yMTg3NSAtNC4xNTA3NywwLjEyNTQ2IC04LjM4MDEzLDAuMzU1MyAtMTIuNjU2MTEsMC42NTYyNSAtMi4xMzgsMC4xNTA0NyAtNC4yNzc3NSwwLjMxMDI0IC02LjQzNzQzLDAuNSAtNi40Njg5MSwwLjU2ODQgLTEzLjA0NDk4LDEuMzIxMzkgLTE5LjU5MzU0LDIuMTg3NSAtMC4wMTAxLDEwZS00IC0wLjAyMTEsLTEwZS00IC0wLjAzMTIsMCAtNC4zNzI1MiwwLjU3ODU4IC04LjcxODQ4LDEuMjI1NTIgLTEzLjA2MjM2LDEuOTA2MjUgLTQuMzQzODgsMC42ODA3MyAtOC42NzM0LDEuMzk3ODIgLTEyLjkzNzM2LDIuMTU2MjUgLTQuMjUzNzIsMC43NTY2MiAtOC40NzA0MSwxLjU2NTM1IC0xMi41OTM2MSwyLjM3NSAtMC4wMSwwLjAwMiAtMC4wMjEyLC0wLjAwMiAtMC4wMzEyLDAgLTIuMDY2MzcsMC40MDU4NiAtNC4wNjk3NCwwLjgwNDE3IC02LjA5MzY5LDEuMjE4NzUgLTYuMDYxNCwxLjI0MTYyIC0xMS45MzM3MiwyLjUxNjA1IC0xNy40OTk4MSwzLjc4MTI1IC0wLjAxMDEsMC4wMDIgLTAuMDIxMSwtMC4wMDIgLTAuMDMxMiwwIC0zLjcxNjQ2LDAuODQ0OSAtNy4yODcyNCwxLjY3NTE2IC0xMC43MTg2MywyLjUgLTYuODYzODIsMS42NDg0IC0xMy4xMTUzMiwzLjIzNDU5IC0xOC41MzEwNSw0LjY1NjI1IC04LjEyMzU5LDIuMTMyNDggLTE0LjM4MjQzLDMuOTI3MiAtMTguMDkzNTYsNSAtMi40NzM2MywwLjcxNTc4IC0zLjgxMjQ1NiwxLjEyNSAtMy44MTI0NTYsMS4xMjUgbCAtMTMuNjg3MzUyLDMuNzUgYyAtMC45MDI0LDAuMjQ4NzMgLTEuNzc4MTE2LDAuNjkyOSAtMi42MjQ5NzIsMS4zMTI1IC0wLjI4NzcxNCwwLjIxMDUgLTAuNTYyMzM3LDAuNDM1OTMgLTAuODQzNzQxLDAuNjg3NSAtMS4wOTk1ODcsMC45Nzk2IC0yLjE1MTAwMywyLjI3MDY3IC0zLjE1NjIxNiwzLjg0Mzc1IC0wLjAwNDYsMC4wMDcgMC4wMDQ2LDAuMDI0MyAwLDAuMDMxMiAtMC41MDAzNjQsMC43ODQ3MyAtMS4wMjI0NTUsMS42NDA0NiAtMS40OTk5ODMsMi41NjI1IC0wLjAwNDIsMC4wMDggMC4wMDQyLDAuMDIzMiAwLDAuMDMxMiAtMC40Nzc1NzIsMC45MjM3IC0wLjk1MTE0MiwxLjkxNDE4IC0xLjQwNjIzNSwyLjk2ODc1IC0wLjAwMzcsMC4wMDkgMC4wMDM3LDAuMDIyMiAwLDAuMDMxMiAtMy42NjcwMzUsOC41MDk0OSAtNi42MjAwMDgsMjEuMTMxMzMgLTguOTM3NDA0LDM2LjIxODc1IC0wLjAwMTUsMC4wMSAwLjAwMTUsMC4wMjEyIDAsMC4wMzEyIC0wLjAzNTk1LDAuMjM0MTYgLTAuMDU4MSwwLjQ4MzQyIC0wLjA5Mzc1LDAuNzE4NzUgLTAuNTA0NjE1LDMuMzMxNDcgLTAuOTkyMDM4LDYuNzk4MTkgLTEuNDM3NDg0LDEwLjM0Mzc1IC0wLjAzMDQ4LDAuMjQyNjUgLTAuMDYzNTUsMC40NzUxOSAtMC4wOTM3NSwwLjcxODc1IC0wLjUwMTU2OCw0LjA0MzE1IC0wLjk0NjcyMSw4LjIwMjQ3IC0xLjM3NDk4NSwxMi40Njg3NSAtMC4wMDEsMC4wMSA5Ljk5ZS00LDAuMDIxMSAwLDAuMDMxMiAtMC4yMTM1NDQsMi4xMjg0IC0wLjQyOTExNyw0LjI5NDc5IC0wLjYyNDk5NCw2LjQ2ODc1IC05LjIxZS00LDAuMDEgOS4yMWUtNCwwLjAyMDkgMCwwLjAzMTIgLTAuMTk1ODA5LDIuMTc0MzQgLTAuMzgzOTcxLDQuMzQ5MjIgLTAuNTYyNDk0LDYuNTYyNSAtOC4yNmUtNCwwLjAxIDguMjVlLTQsMC4wMjA5IDAsMC4wMzEyIC0wLjM1Nzc0OCw0LjQzNzYzIC0wLjY3ODE2OCw4Ljk0NTggLTAuOTY4NzM5LDEzLjUgLTYuNTZlLTQsMC4wMTAxIDYuNTVlLTQsMC4wMjA5IDAsMC4wMzEyIC0wLjg3MjU5NiwxMy42ODQwOSAtMS40NTk1ODEsMjcuNzg4NzEgLTEuNzgxMjMxLDQxLjU2MjUgLTIuNDVlLTQsMC4wMTA0IDIuNDRlLTQsMC4wMjA3IDAsMC4wMzEyIC0wLjIxNDQyOCw5LjE4OTQgLTAuMzEyNTk3LDE4LjIxMzM0IC0wLjMxMjU5NywyNi45MDY1NSAwLDAuOTY3NjMgMC4wMjc1NSwxLjk2Mjg4IDAuMDMxMjUsMi45Mzc1IC0wLjAwMzcsMC45NzQ2MiAtMC4wMzEyNSwxLjk2OTg3IC0wLjAzMTI1LDIuOTM3NSAwLDguNjkzMjEgMC4wOTgxNiwxNy43MTcxNSAwLjMxMjQ5NywyNi45MDYyNSAyLjQ0ZS00LDAuMDEwNSAtMi40NWUtNCwwLjAyMDggMCwwLjAzMTIgMC4zMjE2NSwxMy43NzM3OSAwLjkwODYzNSwyNy44Nzg0MSAxLjc4MTIzMSw0MS41NjI1IDYuNTVlLTQsMC4wMTAzIC02LjU2ZS00LDAuMDIxMSAwLDAuMDMxMiAwLjI5MDU3MSw0LjU1NDIgMC42MTA5OTEsOS4wNjIzNyAwLjk2ODczOSwxMy41IDguMjVlLTQsMC4wMTAzIC04LjI2ZS00LDAuMDIxMSAwLDAuMDMxMiAwLjE3ODUyMywyLjIxMzI4IDAuMzY2Njg1LDQuMzg4MTYgMC41NjI0OTQsNi41NjI1IDkuMjFlLTQsMC4wMTAzIC05LjIxZS00LDAuMDIxMSAwLDAuMDMxMiAwLjE5NTg3NywyLjE3Mzk2IDAuNDExNDUsNC4zNDAzNSAwLjYyNDk5NCw2LjQ2ODc1IDkuOTllLTQsMC4wMTAyIC0wLjAwMSwwLjAyMTEgMCwwLjAzMTIgMC40MjgyNjQsNC4yNjYyOCAwLjg3MzQxNyw4LjQyNTYgMS4zNzQ5ODUsMTIuNDY4NzUgMC4wMzAyLDAuMjQzNTYgMC4wNjMyNywwLjQ3NjEgMC4wOTM3NSwwLjcxODc1IDAuNDQ1NDQ2LDMuNTQ1NTYgMC45MzI4NjksNy4wMTIyOCAxLjQzNzQ4NCwxMC4zNDM3NSAwLjAzNTY1LDAuMjM1MzMgMC4wNTc4LDAuNDg0NTkgMC4wOTM3NSwwLjcxODc1IDAuMDAxNSwwLjAxIC0wLjAwMTUsMC4wMjE1IDAsMC4wMzEyIDIuMzE3Mzk2LDE1LjA4NzQyIDUuMjcwMzY5LDI3LjcwOTI2IDguOTM3NDA0LDM2LjIxODc1IDAuMDAzNywwLjAwOSAtMC4wMDM3LDAuMDIyNiAwLDAuMDMxMiAwLjQ1NTA5MywxLjA1NDU3IDAuOTI4NjYzLDIuMDQ1MDUgMS40MDYyMzUsMi45Njg3NSAwLjAwNDIsMC4wMDggLTAuMDA0MiwwLjAyMzEgMCwwLjAzMTIgMC40Nzc1MjgsMC45MjIwNCAwLjk5OTYxOSwxLjc3Nzc3IDEuNDk5OTgzLDIuNTYyNSAwLjAwNDYsMC4wMDcgLTAuMDA0NiwwLjAyNDIgMCwwLjAzMTIgMS4wMDUyMTMsMS41NzMwOCAyLjA1NjYyOSwyLjg2NDE1IDMuMTU2MjE2LDMuODQzNzUgMC4yODE0MDQsMC4yNTE1NyAwLjU1NjAyNywwLjQ3NyAwLjg0Mzc0MSwwLjY4NzUgMC44NDY4NTYsMC42MTk2IDEuNzIyNTcyLDEuMDYzNzcgMi42MjQ5NzIsMS4zMTI1IGwgMTMuNjg3MzUyLDMuNzUgYyAwLDAgMS4zMzg4MjYsMC40MDkyMiAzLjgxMjQ1NiwxLjEyNSAzLjcxMTEzLDEuMDcyOCA5Ljk2OTk3LDIuODY3NTIgMTguMDkzNTYsNSA1LjQxNTczLDEuNDIxNjYgMTEuNjY3MjMsMy4wMDc4NSAxOC41MzEwNSw0LjY1NjI1IDMuNDMxMzksMC44MjQ4NCA3LjAwMjE3LDEuNjU1MSAxMC43MTg2MywyLjUgMC4wMTAyLDAuMDAyIDAuMDIxMSwtMC4wMDIgMC4wMzEyLDAgNS41NjYwOSwxLjI2NTIgMTEuNDM4NDEsMi41Mzk2MyAxNy40OTk4MSwzLjc4MTI1IDIuMDIzOTUsMC40MTQ1OCA0LjAyNzMyLDAuODEyODkgNi4wOTM2OSwxLjIxODc1IDAuMDEwMSwwLjAwMiAwLjAyMTIsLTAuMDAyIDAuMDMxMiwwIDQuMTIzMiwwLjgwOTY1IDguMzM5ODksMS42MTgzOCAxMi41OTM2MSwyLjM3NSA0LjI2Mzk2LDAuNzU4NDMgOC41OTM0OCwxLjQ3NTUyIDEyLjkzNzM2LDIuMTU2MjUgNC4zNDM4OCwwLjY4MDczIDguNjg5ODQsMS4zMjc2NyAxMy4wNjIzNiwxLjkwNjI1IDAuMDEwMiwxMGUtNCAwLjAyMTEsLTEwZS00IDAuMDMxMiwwIDYuNTQ4NTYsMC44NjYxMSAxMy4xMjQ2MywxLjYxOTEgMTkuNTkzNTQsMi4xODc1IDIuMTU5NjgsMC4xODk3NiA0LjI5OTQzLDAuMzQ5NTMgNi40Mzc0MywwLjUgNC4yNzU5OCwwLjMwMDk1IDguNTA1MzQsMC41MzA3OSAxMi42NTYxMSwwLjY1NjI1IDQuMTUwNzgsMC4xMjU0NiA4LjQwMjgyLDAuMTk0MDMgMTIuNzE4NjIsMC4yMTg3NSA4Ljc4NTg3LDAuMDUwMyAxNy44ODA1MiwtMC4xMTc1MiAyNy4yNDk3LC0wLjQwNjI1IDEzLjY0MjQ1LC0wLjQyMDQzIDI3Ljg0NjUxLC0xLjEzNDcgNDIuMzc0NTQsLTIgMTkuNjA0MzIsLTEuMTY3NjMgMzkuNzk4MTMsLTIuNTkyMjYgNjAuMTI0MzYsLTMuODc1IDE1LjAyMzU0LC0wLjk0NTc4IDMwLjA5ODM3LC0xLjgwNzMyIDQ1LjAzMDc2LC0yLjQzNzUgMC4zOTYxMiwtMC4wMTY4IDAuNzkxNTgsLTAuMDQ2MSAxLjE4NzQ5LC0wLjA2MjUgNy4zOTM0MiwtMC4zMDU4NyAxNC43Njk2NCwtMC41NTE0NyAyMi4wNjIyNiwtMC43MTg3NSA0Ljk3ODY3LC0wLjExNDIgOS45MzE1OCwtMC4xODQ0NyAxNC44NDM1OSwtMC4yMTg3NSAyLjQ1NjAzLC0wLjAxNzIgNC45MDczMywtMC4wMzY1IDcuMzQzNjcsLTAuMDMxMiBsIDEyNC44MTExNSwwLjI4MTI1IC04LjY1NjE1LDM1LjkzNzUgMy40OTk5NiwxLjUgYyAxLjc0NzU5LDAuNjMyNTkgNC45NjAwNiwwLjkyODUxIDYuNDY4NjgsMC45Mzc1IDAuODQ4NiwwLjAwNSAxLjc1NTA3LC0wLjA3NDEgMi42ODc0NywtMC4yNSAwLjMxMDY5LC0wLjA1ODUgMC42MjM1MiwtMC4xNDEwNSAwLjkzNzQ5LC0wLjIxODc1IDAuMzA0NTksLTAuMDc1NiAwLjYzMjU4LC0wLjE1NjY4IDAuOTM3NDksLTAuMjUgMC42Mjg0NCwtMC4xOTMwNiAxLjI2MzUyLC0wLjQyMTU2IDEuODc0OTgsLTAuNjg3NSAxLjgyMTUzLC0wLjc5MzUxIDMuNTM0MjMsLTEuOTMxNDMgNC43ODEyLC0zLjMxMjUgMC4wMSwtMC4wMTA3IDAuMDIxNywtMC4wMjA2IDAuMDMxMiwtMC4wMzEyIDAuNjI0OCwtMC42OTc5IDEuMTEyMjksLTEuNDUxMjUgMS40Njg3MywtMi4yODEyNSBsIDEyLjE1NjEyLC0zMS4zMTI1IDEwOS45MzYzMSwwLjI1IGMgMC43NDY5LDAuMzczOSAxLjQ3NjA2LDAuNzQ1MTEgMi4yMTg3MywxLjA5Mzc1IDIuOTc5MTcsMS4zOTk1MyA1LjkxMDk1LDIuNTk3MDUgOC44NDM2NSwzLjYyNSAxLjQ2MjI4LDAuNTEyNTkgMi45MTc3NywwLjk3NTQ5IDQuMzc0OTYsMS40MDYyNSA1LjEsMS41MDc0NyAxMC4xODc5NCwyLjU1MTUxIDE1LjM0MzU4LDMuMjUgMi45NDYyLDAuMzk5MzIgNS45MjU4OCwwLjY5Mzg4IDguOTM3NDEsMC45MDYyNSAxLjUwNTcsMC4xMDYxIDMuMDMzOTYsMC4xODAxMSA0LjU2MjQ1LDAuMjUgMy4wNTcwNCwwLjEzOTk0IDYuMTM4NTcsMC4yMTI4MyA5LjMxMjQsMC4yNSA2LjM0NzQ2LDAuMDc0MSAxMi45NzkzNSwwIDE5Ljk5OTc4LDAgMTAuNDEwMDYsMCAyMC4zMjIyMiwtMC41MzEyMiAyOS43ODA5MywtMS41NjI1IDMuNzgzNDksLTAuNDEyNTEgNy40OTEwNywtMC44OTc0OSAxMS4xMjQ4OCwtMS40Njg3NSA3LjI2NzYzLC0xLjE0MjUyIDE0LjIyODMzLC0yLjYxODkgMjAuOTA2MDIsLTQuMzc1IDEuNjY5NDIsLTAuNDM5MDMgMy4zMzU3LC0wLjg5ODc0IDQuOTY4NywtMS4zNzUgNC44OTkwMiwtMS40Mjg3NiA5LjYxMjc5LC0zLjAyNTQyIDE0LjE4NzM1LC00Ljc4MTI1IDEuNTI0ODUsLTAuNTg1MjcgMy4wNDIwMywtMS4xNjA1NCA0LjUzMTIsLTEuNzgxMjUgMi45NzgzMiwtMS4yNDE0NCA1Ljg4MTk5LC0yLjU1Njk1IDguNzE4NjUsLTMuOTM3NSAxLjQxODM0LC0wLjY5MDI3IDIuODM1NTIsLTEuNDAwNjEgNC4yMTg3MSwtMi4xMjUgMi43NjYzOCwtMS40NDg3NiA1LjQ2Njc2LC0yLjk4IDguMDkzNjYsLTQuNTYyNSAxLjMxMzQ2LC0wLjc5MTI1IDIuNTk2MSwtMS42MTM0OCAzLjg3NDk2LC0yLjQzNzUgNi4zOTQyOSwtNC4xMjAxIDEyLjM2MzAyLC04LjYyNTQ5IDE3LjkwNjA2LC0xMy41MzEyNSA0LjQyODYyLC0zLjkxOTQ3IDguNjAxNTQsLTguMDc5ODEgMTIuNDk5ODYsLTEyLjQ2ODc1IDAuMDA1LC0wLjAwNiAtMC4wMDUsLTAuMDI1NCAwLC0wLjAzMTIgMC45NzA0NCwtMS4wOTI5MSAxLjkzNjk2LC0yLjE5MTU4IDIuODc0OTcsLTMuMzEyNSAwLjAwNSwtMC4wMDYgLTAuMDA1LC0wLjAyNTEgMCwtMC4wMzEyIDAuOTM3NzMsLTEuMTIwOTMgMS44NzU3MywtMi4yNTc3NyAyLjc4MTIyLC0zLjQwNjI1IDAuMDA1LC0wLjAwNiAtMC4wMDUsLTAuMDI0OSAwLC0wLjAzMTIgMi43MjU2MSwtMy40NTgxNyA1LjMxMzI0LC03LjAxODg3IDcuNzQ5OTIsLTEwLjcxODc1IDAuMDA1LC0wLjAwNyAtMC4wMDUsLTAuMDI0IDAsLTAuMDMxMiAwLjgwODgyLC0xLjIyODU2IDEuNjI4ODksLTIuNDY0NDEgMi40MDYyMiwtMy43MTg3NSAwLjAwNSwtMC4wMDggLTAuMDA1LC0wLjAyMzggMCwtMC4wMzEyIDIuMzQwNSwtMy43NzgwOSA0LjU2Njc4LC03LjY1MjQ5IDYuNjI0OTMsLTExLjY1NjI1IDAuMDA0LC0wLjAwOCAtMC4wMDQsLTAuMDIzMSAwLC0wLjAzMTIgMC42ODI5OSwtMS4zMjkxOCAxLjM0Nzc0LC0yLjY3ODA5IDEuOTk5OTgsLTQuMDMxMjUgMC4wMDQsLTAuMDA4IC0wLjAwNCwtMC4wMjI5IDAsLTAuMDMxMiAwLjY1MjA0LC0xLjM1MzI4IDEuMzE2LC0yLjcxNjkyIDEuOTM3NDgsLTQuMDkzNzUgMC4wMDQsLTAuMDA5IC0wLjAwNCwtMC4wMjI3IDAsLTAuMDMxMiAxLjI0NjQsLTIuNzYyNDggMi40MzgwMSwtNS41NTE3IDMuNTYyNDYsLTguNDA2MjUgMC4wMDQsLTAuMDA5IC0wLjAwNCwtMC4wMjI0IDAsLTAuMDMxMiAwLjU2MDIzLC0xLjQyMjg2IDEuMDk0NzcsLTIuODY3NDIgMS42MjQ5OCwtNC4zMTI1IDAuMDAzLC0wLjAwOSAtMC4wMDMsLTAuMDIyMiAwLC0wLjAzMTIgMC41MzAwMiwtMS40NDUyNCAxLjA2MjMxLC0yLjkwNzk5IDEuNTYyNDgsLTQuMzc1IDAuNDk5OTksLTEuNDY3MTMgMC45OTg0MiwtMi45NDkwNCAxLjQ2ODc0LC00LjQzNzUgMC4wMDMsLTAuMDA5IC0wLjAwMywtMC4wMjIgMCwtMC4wMzEyIDAuNDcwMTMsLTEuNDg4NTggMC45MzQzNSwtMi45OTA1MiAxLjM3NDk4LC00LjUgMC4wMDMsLTAuMDEgLTAuMDAzLC0wLjAyMTcgMCwtMC4wMzEyIDAuNDQwNDUsLTEuNTA5NjEgMC44NzAwOSwtMy4wMzI0NCAxLjI4MTI0LC00LjU2MjUgMC4wMDMsLTAuMDEgLTAuMDAzLC0wLjAyMTcgMCwtMC4wMzEyIDEuMjM4MTMsLTQuNjEwMTMgMi4zNjgzNiwtOS4zMDYgMy4zNDM2OSwtMTQuMDkzNzUgbCAwLC0wLjAzMTIgYyAwLjMyMzYsLTEuNTg5MzkgMC42MTEyLC0zLjIwNDQgMC45MDYzLC00LjgxMjUgbCAwLC0wLjAzMTIgYyAyLjA3NDcsLTExLjMxODM2IDMuNDYyMSwtMjMuMDYyMDQgNC4xNTYyLC0zNS4yMTg3NSA1ZS00LC0wLjAxMDMgLTZlLTQsLTAuMDIxMSAwLC0wLjAzMTIgMC4wOTgsLTEuNzI3OTIgMC4xNzg3LC0zLjQ3NTY2IDAuMjUsLTUuMjE4NzUgNGUtNCwtMC4wMTAzIC00ZS00LC0wLjAyMTEgMCwtMC4wMzEyIDAuMTQyNiwtMy40OTY5NCAwLjI0NjcsLTcuMDA3MTggMC4yODEyLC0xMC41NjI1IDAsLTAuMDEwMyAtMTBlLTUsLTAuMDIxMSAwLC0wLjAzMTIgMC4wMTcsLTEuNzgyOTcgMC4wMSwtMy41NzgwMyAwLC01LjM3NSAwLC0wLjYzNTggLTAuMDIyLC0xLjI3MTQgLTAuMDMxLC0xLjkwNjI1IDAuMDEsLTAuNjM0ODUgMC4wMzEsLTEuMjcwNDUgMC4wMzEsLTEuOTA2MjUgMC4wMSwtMS43OTY5NyAwLjAxNywtMy41OTIwMyAwLC01LjM3NSAtMTBlLTUsLTAuMDEwMiAwLC0wLjAyMDkgMCwtMC4wMzEyIC0wLjAzNCwtMy41NTUzMiAtMC4xMzg2LC03LjA2NTU2IC0wLjI4MTIsLTEwLjU2MjUgLTRlLTQsLTAuMDEwMiA0ZS00LC0wLjAyMDkgMCwtMC4wMzEyIC0wLjA3MSwtMS43NDMwOSAtMC4xNTIsLTMuNDkwODMgLTAuMjUsLTUuMjE4NzUgLTZlLTQsLTAuMDEwMiA1ZS00LC0wLjAyMDkgMCwtMC4wMzEyIC0wLjY5NDEsLTEyLjE1NjcxIC0yLjA4MTUsLTIzLjkwMDM5IC00LjE1NjIsLTM1LjIxODc1IGwgMCwtMC4wMzEyIGMgLTAuMjk1MSwtMS42MDgxIC0wLjU4MjcsLTMuMjIzMTEgLTAuOTA2MywtNC44MTI1IGwgMCwtMC4wMzEyIGMgLTAuOTc1MzcsLTQuNzg3NzUgLTIuMTA1NTYsLTkuNDgzNjIgLTMuMzQzNjksLTE0LjA5Mzc1IC0wLjAwMywtMC4wMSAwLjAwMywtMC4wMjEzIDAsLTAuMDMxMiAtMC40MTExNSwtMS41MzAwNiAtMC44NDA3OSwtMy4wNTI4OSAtMS4yODEyNCwtNC41NjI1IC0wLjAwMywtMC4wMSAwLjAwMywtMC4wMjEzIDAsLTAuMDMxMiAtMC40NDA2MywtMS41MDk0OCAtMC45MDQ4NSwtMy4wMTE0MiAtMS4zNzQ5OCwtNC41IC0wLjAwMywtMC4wMDkgMC4wMDMsLTAuMDIyMyAwLC0wLjAzMTIgLTAuNDcwMzIsLTEuNDg4NDYgLTAuOTY4NzUsLTIuOTcwMzcgLTEuNDY4NzQsLTQuNDM3NSAtMC41MDAxNywtMS40NjcwMSAtMS4wMzI0NiwtMi45Mjk3NiAtMS41NjI0OCwtNC4zNzUgLTAuMDAzLC0wLjAwOSAwLjAwMywtMC4wMjIzIDAsLTAuMDMxMiAtMC41MzAyMSwtMS40NDUwOCAtMS4wNjQ3NSwtMi44ODk2NCAtMS42MjQ5OCwtNC4zMTI1IC0wLjAwNCwtMC4wMDkgMC4wMDQsLTAuMDIyMyAwLC0wLjAzMTIgLTEuMTI0NDUsLTIuODU0NTUgLTIuMzE2MDYsLTUuNjQzNzcgLTMuNTYyNDYsLTguNDA2MjUgLTAuMDA0LC0wLjAwOCAwLjAwNCwtMC4wMjIzIDAsLTAuMDMxMiAtMC42MjE0OCwtMS4zNzY4MyAtMS4yODU0NCwtMi43NDA0NyAtMS45Mzc0OCwtNC4wOTM3NSAtMC4wMDQsLTAuMDA4IDAuMDA0LC0wLjAyMzMgMCwtMC4wMzEyIC0wLjY1MjI0LC0xLjM1MzE2IC0xLjMxNjk5LC0yLjcwMjA3IC0xLjk5OTk4LC00LjAzMTI1IC0wLjAwNCwtMC4wMDggMC4wMDQsLTAuMDIzMyAwLC0wLjAzMTIgLTIuMDU4MTUsLTQuMDAzNzYgLTQuMjg0NDMsLTcuODc4MTYgLTYuNjI0OTMsLTExLjY1NjI1IC0wLjAwNSwtMC4wMDcgMC4wMDUsLTAuMDIzMyAwLC0wLjAzMTIgLTAuNzc3MzMsLTEuMjU0MzQgLTEuNTk3NCwtMi40OTAxOSAtMi40MDYyMiwtMy43MTg3NSAtMC4wMDUsLTAuMDA3IDAuMDA1LC0wLjAyNDIgMCwtMC4wMzEyIC0yLjQzNjY4LC0zLjY5OTg4IC01LjAyNDMxLC03LjI2MDU4IC03Ljc0OTkyLC0xMC43MTg3NSAtMC4wMDUsLTAuMDA2IDAuMDA1LC0wLjAyNTMgMCwtMC4wMzEyIC0wLjkwNTQ5LC0xLjE0ODQ4IC0xLjg0MzQ5LC0yLjI4NTMyIC0yLjc4MTIyLC0zLjQwNjI1IC0wLjAwNSwtMC4wMDYgMC4wMDUsLTAuMDI1MyAwLC0wLjAzMTIgLTAuOTM4MDEsLTEuMTIwOTIgLTEuOTA0NTMsLTIuMjE5NTkgLTIuODc0OTcsLTMuMzEyNSAtMC4wMDUsLTAuMDA2IDAuMDA1LC0wLjAyNTMgMCwtMC4wMzEyIC0zLjg5ODMyLC00LjM4ODk0IC04LjA3MTI0LC04LjU0OTI4IC0xMi40OTk4NiwtMTIuNDY4NzUgLTUuNTQzMDQsLTQuOTA1NzYgLTExLjUxMTc3LC05LjQxMTE1IC0xNy45MDYwNiwtMTMuNTMxMjUgLTEuMjc4ODYsLTAuODI0MDIgLTIuNTYxNSwtMS42NDYyNSAtMy44NzQ5NiwtMi40Mzc1IC0yLjYyNjksLTEuNTgyNSAtNS4zMjcyOCwtMy4xMTM3NCAtOC4wOTM2NiwtNC41NjI1IC0xLjM4MzE5LC0wLjcyNDM5IC0yLjgwMDM3LC0xLjQzNDczIC00LjIxODcxLC0yLjEyNSAtMi44MzY2NiwtMS4zODA1NSAtNS43NDAzMywtMi42OTYwNiAtOC43MTg2NSwtMy45Mzc1IC0xLjQ4OTE3LC0wLjYyMDcxIC0zLjAwNjM1LC0xLjE5NTk4IC00LjUzMTIsLTEuNzgxMjUgLTQuNTc0NTYsLTEuNzU1ODMgLTkuMjg4MzMsLTMuMzUyNDkgLTE0LjE4NzM1LC00Ljc4MTI1IC0xLjYzMywtMC40NzYyNiAtMy4yOTkyOCwtMC45MzU5NyAtNC45Njg3LC0xLjM3NSAtNi42Nzc2OSwtMS43NTYxIC0xMy42MzgzOSwtMy4yMzI0OCAtMjAuOTA2MDIsLTQuMzc1IC0zLjYzMzgxLC0wLjU3MTI2IC03LjM0MTM5LC0xLjA1NjI0IC0xMS4xMjQ4OCwtMS40Njg3NSAtOS40NTg1NiwtMS4wMzI1OCAtMTkuMzcwNzIsLTEuNTYzOCAtMjkuNzgwNzgsLTEuNTYzOCAtNy4wMjA0MywwIC0xMy42NTIzMiwtMC4wNzQxIC0xOS45OTk3OCwwIC0zLjE3MzgzLDAuMDM3MiAtNi4yNTUzNiwwLjExMDA2IC05LjMxMjQsMC4yNSAtMS41Mjg0OSwwLjA2OTkgLTMuMDU2NzUsMC4xNDM5IC00LjU2MjQ1LDAuMjUgLTMuMDExNTMsMC4yMTIzNyAtNS45OTEyMSwwLjUwNjkzIC04LjkzNzQxLDAuOTA2MjUgLTUuMTU1NjQsMC42OTg0OSAtMTAuMjQzNTgsMS43NDI1MyAtMTUuMzQzNTgsMy4yNSAtMS40NTcxOSwwLjQzMDc2IC0yLjkxMjY4LDAuODkzNjYgLTQuMzc0OTYsMS40MDYyNSAtMi45MzI3LDEuMDI3OTUgLTUuODY0NDgsMi4yMjU0NyAtOC44NDM2NSwzLjYyNSAtMC43NDI2NywwLjM0ODY0IC0xLjQ3MTgzLDAuNzE5ODUgLTIuMjE4NzMsMS4wOTM3NSBsIC0xMDkuOTM2MzEsMC4yNSAtMTIuMTU2MTIsLTMxLjMxMjUgYyAtMC4zNTY0NCwtMC44MyAtMC44NDM5MywtMS41ODMzNSAtMS40Njg3MywtMi4yODEyNSAtMC4wMSwtMC4wMTA1IC0wLjAyMTMsLTAuMDIwNiAtMC4wMzEyLC0wLjAzMTIgLTEuMjQ2OTcsLTEuMzgxMDcgLTIuOTU5NjcsLTIuNTE4OTkgLTQuNzgxMiwtMy4zMTI1IC0wLjYxMTQ2LC0wLjI2NTk0IC0xLjI0NjU0LC0wLjQ5NDQ0IC0xLjg3NDk4LC0wLjY4NzUgLTAuMzA0OTEsLTAuMDkzMyAtMC42MzI5LC0wLjE3NDQgLTAuOTM3NDksLTAuMjUgLTAuMzE0MDIsLTAuMDc3NyAtMC42MjY4NSwtMC4xNjAyNSAtMC45Mzc1NCwtMC4yMTg3NSAtMC45MzI0LC0wLjE3NTkgLTEuODM4ODcsLTAuMjU1IC0yLjY4NzQ3LC0wLjI1IHoiCiAgICAgICAgIGlkPSJwYXRoMzg1NSIKICAgICAgICAgc3R5bGU9ImZpbGw6IzAwMDAwMDtmaWxsLW9wYWNpdHk6MC45OTYwNzg0MztzdHJva2U6IzE5MTkxOTtzdHJva2Utd2lkdGg6MTQ7c3Ryb2tlLW1pdGVybGltaXQ6NDtzdHJva2Utb3BhY2l0eToxO3N0cm9rZS1kYXNoYXJyYXk6bm9uZSIgLz4KICAgICAgPHBhdGgKICAgICAgICAgZD0ibSA2MTAuNTI0ODgsNDkzLjY5MzIyIGMgLTEuNTA4NjMsMC4wMDkgLTQuNzIxMDksMC4zMDYxMSAtNi40Njg2OCwwLjkzNzUgbCAtMy40OTk5NiwxLjUgOC42NTYxNSwzNS44NDM3NSAtMTI0LjgxMTE1LDAuMjgxMjUgYyAtNzcuOTYyOTQsMC4xNjU0IC0xNjYuNTIyNTcsLTExLjUwMzY3IC0yMzIuOTM0OTksLTkuNSAtNjYuNDEyNDEsMi4wMDM2NiAtMTUyLjEyMzM1NSwyOCAtMTUyLjEyMzM1NSwyOCBsIC0xMy42ODczNTMsMy43ODEyNSBjIC0xOS4yNTEyMDcsNS4yOTYyNyAtMjUuNzE4NDcyLDk3LjM2NzA1IC0yNS43MTg0NzIsMTY2Ljc4MTI1IDAsMS4xMTMwMyAwLjAyNjY1LDIuMjUzMTMgMC4wMzEyNSwzLjM3NSAtMC4wMDQ2LDEuMTIxODcgLTAuMDMxMjUsMi4yNjE5NyAtMC4wMzEyNSwzLjM3NSAwLDY5LjQxNDIgNi40NjcyNjUsMTYxLjQ4NDk4IDI1LjcxODQ3MiwxNjYuNzgxMjUgbCAxMy42ODczNTMsMy43ODEyNSBjIDAsMCA4NS43MTA5NDUsMjUuOTk2MzQgMTUyLjEyMzM1NSwyOCA2Ni40MTI0MiwyLjAwMzY3IDE1NC45NzIwNSwtOS42NjU0IDIzMi45MzQ5OSwtOS41IGwgMTI0LjgxMTE1LDAuMjgxMjUgLTguNjU2MTUsMzUuODQzNzUgMy40OTk5NiwxLjUgYyAxLjc0NzU5LDAuNjMxMzkgNC45NjAwNSwwLjkyODU0IDYuNDY4NjgsMC45Mzc1IDAuODQ4NTksMC4wMDUgMS43NTUwOCwtMC4wNzQ0IDIuNjg3NDcsLTAuMjUgMC4zMTA3LC0wLjA1ODQgMC42MjM1MiwtMC4xNDExOSAwLjkzNzQ5LC0wLjIxODc1IDAuMzA0NTksLTAuMDc1NCAwLjYzMjU5LC0wLjE1Njg2IDAuOTM3NDksLTAuMjUgMC42Mjg0NCwtMC4xOTI2OSAxLjI2MzUsLTAuNDIyMDYgMS44NzQ5OCwtMC42ODc1IDEuODIxNTMsLTAuNzkyMDEgMy41MzQyMywtMS45MDI3NiA0Ljc4MTIsLTMuMjgxMjUgMC4wMSwtMC4wMTA3IDAuMDIxNywtMC4wMjA4IDAuMDMxMiwtMC4wMzEyIDAuNjI0OCwtMC42OTY1OCAxLjExMjI4LC0xLjQ1MjgxIDEuNDY4NzMsLTIuMjgxMjUgbCAxMi4xNTYxMiwtMzEuMjUgMTA5LjkzNjMxLDAuMjUgYyAyMy45MDAzNiwxMS45NDIzOCA0NS41MTEyNCwxMC43MTg3NSA3My41OTI5NiwxMC43MTg3NSAxMzMuMjQ4ODMsMCAxODcuNjI2MjcsLTg2LjU4NjMzIDE4Ni45OTgwNywtMjAxLjM3NSAwLC0wLjc4MDIgLTAuMDE5LC0xLjU2NTY0IC0wLjAzMSwtMi4zNDM3NSAwLjAxMiwtMC43NzgxMSAwLjAzMSwtMS41NjM1NSAwLjAzMSwtMi4zNDM3NSAwLjYyODIsLTExNC43ODg2NyAtNTMuNzQ5MjQsLTIwMS4zNzUgLTE4Ni45OTgwNywtMjAxLjM3NSAtMjguMDgxNzIsMCAtNDkuNjkyNiwtMS4yMjM2MyAtNzMuNTkyOTYsMTAuNzE4NzUgbCAtMTA5LjkzNjMxLDAuMjUgLTEyLjE1NjEyLC0zMS4yNSBjIC0wLjM1NjQ1LC0wLjgyODQ0IC0wLjg0MzkzLC0xLjU4NDY3IC0xLjQ2ODczLC0yLjI4MTI1IC0wLjAxLC0wLjAxMDQgLTAuMDIxMywtMC4wMjA2IC0wLjAzMTIsLTAuMDMxMiAtMS4yNDY5NywtMS4zNzg0OSAtMi45NTk2NywtMi40ODkyNCAtNC43ODEyLC0zLjI4MTI1IC0wLjYxMTQ4LC0wLjI2NTQ0IC0xLjI0NjU0LC0wLjQ5NDgxIC0xLjg3NDk4LC0wLjY4NzUgLTAuMzA0OSwtMC4wOTMxIC0wLjYzMjksLTAuMTc0NiAtMC45Mzc0OSwtMC4yNSAtMC4zMTM5NywtMC4wNzc2IC0wLjYyNjc5LC0wLjE2MDM1IC0wLjkzNzQ5LC0wLjIxODc1IC0wLjkzMjM5LC0wLjE3NTYgLTEuODM4ODgsLTAuMjU1IC0yLjY4NzQ3LC0wLjI1IHoiCiAgICAgICAgIGlkPSJwYXRoMjg1MyIKICAgICAgICAgc3R5bGU9ImZpbGw6I2NhMDAwMDtmaWxsLW9wYWNpdHk6MC45OTYwNzg0MztzdHJva2U6bm9uZSIgLz4KICAgICAgPHBhdGgKICAgICAgICAgZD0ibSA0MDAuMzQwMDQsODU1LjIzNjQ1IGMgLTMzLjM2NDA3LDAgLTY1LjMwNjkzLDEuOCAtOTQuODExNDgsNS4wNjI1IDI1LjY2MDIyLDQ4LjcxMzY2IDk3Ljk4NTAyLDMwLjI2NTMxIDIwNS41NjAyOCwzMS41MzEyNSA0OS42ODYzNiwwLjU4NDcxIDg5LjU0MzEzLDEuODc5MjkgMTIxLjUyOTk0LDIuMzc1IC00Ny4xNTk3LC0yMy4zMzQxNyAtMTMzLjUyNjY5LC0zOC45Njg3NSAtMjMyLjI3ODc0LC0zOC45Njg3NSB6IgogICAgICAgICBpZD0icGF0aDM2NDMiCiAgICAgICAgIHN0eWxlPSJvcGFjaXR5OjAuOTtmaWxsOiMyNjI2MjY7ZmlsbC1vcGFjaXR5OjAuOTk2MDc4NDM7c3Ryb2tlOm5vbmUiIC8+CiAgICAgIDxwYXRoCiAgICAgICAgIGQ9Im0gNDAwLjM0MDA0LDg1NS4yMzY0NSBjIC0zLjIwNjQ1LDAgLTYuMzgzMSwwLjAyOTUgLTkuNTYyNCwwLjA2MjUgMC44MTgyNSwxNi4xNzEwMSA2LjQyODA2LDMwLjI1NjUyIDE0LjU5MzU5LDM4Ljg0Mzc1IDQuNjcxNDEsLTAuMDc1NiA5LjQ5NTA5LC0wLjE5NjU1IDE0LjQzNzM1LC0wLjM0Mzc1IC04LjU2NTY5LC04LjE5MjMgLTE0LjU5MjY0LC0yMi4yMjgwMyAtMTUuNzE4NTgsLTM4LjU2MjUgLTEuMjUxMjUsLTAuMDA1IC0yLjQ5NDY2LDAgLTMuNzQ5OTYsMCB6IgogICAgICAgICBpZD0icGF0aDM2NTgiCiAgICAgICAgIHN0eWxlPSJvcGFjaXR5OjAuNTtmaWxsOiMwMDAwMDA7ZmlsbC1vcGFjaXR5OjAuOTk2MDc4NDM7c3Ryb2tlOm5vbmUiIC8+CiAgICAgIDxwYXRoCiAgICAgICAgIGQ9Im0gOTg5LjAyMTE5LDgyNy41IC01LjA5MzcsMC41OTM3NSBjIC0yMS41NDQ3NSwyLjUxMjcyIC0zNy42ODgyNSwyNS45Nzg1OCAtMzkuMjgwODMsNTQuNTMxMjUgbCAtMC4zNzQ5OSw3LjEyNSA1LjI0OTk0LC00Ljg0Mzc1IGMgMTUuODg5MTgsLTE0LjY4MDQyIDI4LjMwMzE1LC0zMi41MDczNyAzNy40MDU4NSwtNTIuNzUgTCA5ODkuMDIxMTksODI3LjUgeiIKICAgICAgICAgaWQ9InBhdGgzNzA3IgogICAgICAgICBzdHlsZT0iZm9udC1zaXplOm1lZGl1bTtmb250LXN0eWxlOm5vcm1hbDtmb250LXZhcmlhbnQ6bm9ybWFsO2ZvbnQtd2VpZ2h0Om5vcm1hbDtmb250LXN0cmV0Y2g6bm9ybWFsO3RleHQtaW5kZW50OjA7dGV4dC1hbGlnbjpzdGFydDt0ZXh0LWRlY29yYXRpb246bm9uZTtsaW5lLWhlaWdodDpub3JtYWw7bGV0dGVyLXNwYWNpbmc6bm9ybWFsO3dvcmQtc3BhY2luZzpub3JtYWw7dGV4dC10cmFuc2Zvcm06bm9uZTtkaXJlY3Rpb246bHRyO2Jsb2NrLXByb2dyZXNzaW9uOnRiO3dyaXRpbmctbW9kZTpsci10Yjt0ZXh0LWFuY2hvcjpzdGFydDtjb2xvcjojMDAwMDAwO2ZpbGw6IzIxMjEyMTtmaWxsLW9wYWNpdHk6MTtmaWxsLXJ1bGU6bm9uemVybztzdHJva2U6IzE5MTkxOTtzdHJva2Utd2lkdGg6NTtzdHJva2UtbWl0ZXJsaW1pdDo0O3N0cm9rZS1vcGFjaXR5OjE7c3Ryb2tlLWRhc2hhcnJheTpub25lO21hcmtlcjpub25lO3Zpc2liaWxpdHk6dmlzaWJsZTtkaXNwbGF5OmlubGluZTtvdmVyZmxvdzp2aXNpYmxlO2VuYWJsZS1iYWNrZ3JvdW5kOmFjY3VtdWxhdGU7Zm9udC1mYW1pbHk6Qml0c3RyZWFtIFZlcmEgU2FuczstaW5rc2NhcGUtZm9udC1zcGVjaWZpY2F0aW9uOkJpdHN0cmVhbSBWZXJhIFNhbnMiIC8+CiAgICAgIDxwYXRoCiAgICAgICAgIGQ9Im0gNzgzLjQ3NDUzLDgzOC40OTgxMiBjIDAsMCA3OS42NzcyMywtMjIuNTk2NDMgMTA1LjM3NjMxLC0zMS45ODE4MSAyNi44MzkzNiwtOS44MDE4MyA5OC44NTg4NSwtMzkuMTQ1NjMgOTguODU4ODUsLTM5LjE0NTYzIDAsMCAtOC43NDA5NCw0Mi40Njk2OSAtMzAuNDgyODYsNTcuOTE4MDYgQyA4ODAuMDAzNTgsODgwLjE1ODQ3IDcyNC41NDEsODc5LjE0MjM3IDcyNC41NDEsODc5LjE0MjM3IgogICAgICAgICBpZD0icGF0aDM3MTUiCiAgICAgICAgIHN0eWxlPSJvcGFjaXR5OjAuNTtmaWxsOm5vbmU7c3Ryb2tlOiMyOTI5Mjk7c3Ryb2tlLXdpZHRoOjY7c3Ryb2tlLWxpbmVjYXA6cm91bmQ7c3Ryb2tlLWxpbmVqb2luOnJvdW5kO3N0cm9rZS1taXRlcmxpbWl0OjQ7c3Ryb2tlLW9wYWNpdHk6MTtzdHJva2UtZGFzaGFycmF5Om5vbmUiIC8+CiAgICAgIDxwYXRoCiAgICAgICAgIGQ9Im0gODY5Ljk2OTQ2LDgxNy44Mzc5MSAtNC40Mzc0NSwyLjM0Mzc1IGMgMC45ODkxMiwxLjE1Njc4IDEuNzk1NTEsMi40Mjg2NCAyLjM3NDk3LDMuODQzNzUgNC43OTc5MSwxMS43MTcwNSAtMTAuNzM1ODUsMjkuMjM1OTYgLTI2Ljg3NDcxLDM1Ljc4MTI1IC0wLjUxNjc1LDAuMjA5NTggLTEuODEyODksMC44NDA2NiAtMy40MDYyMSwxLjY1NjI1IGwgMTMuNjI0ODUsLTMuODc1IGMgMTcuMzA1NzcsLTguNDU3NjQgMjcuNDcwNDcsLTIzLjA4MTk1IDIyLjk5OTc1LC0zNCAtMC45MTYxNSwtMi4yMzczNCAtMi4zNzUyLC00LjE2NjA4IC00LjI4MTIsLTUuNzUgeiIKICAgICAgICAgaWQ9InBhdGgzNzU3IgogICAgICAgICBzdHlsZT0iZmlsbDp1cmwoI2xpbmVhckdyYWRpZW50NDE0OSk7ZmlsbC1vcGFjaXR5OjE7c3Ryb2tlOm5vbmUiIC8+CiAgICAgIDxwYXRoCiAgICAgICAgIGQ9Im0gODc4LjU1MzYzLDgxMy4zNzY4MiAtNC40Mzc0NiwyLjM0Mzc1IGMgMC45ODkxMywxLjE1Njc4IDEuNzk1NTEsMi40Mjg2NCAyLjM3NDk4LDMuODQzNzUgNC43OTc5MSwxMS43MTcwNSAtMTAuNzM1ODYsMjkuMjM1OTYgLTI2Ljg3NDcxLDM1Ljc4MTI1IC0wLjUxNjc2LDAuMjA5NTggLTEuODEyODksMC44NDA2NiAtMy40MDYyMiwxLjY1NjI1IGwgMTMuNjI0ODYsLTMuODc1IGMgMTcuMzA1NzcsLTguNDU3NjQgMjcuNDcwNDcsLTIzLjA4MTk1IDIyLjk5OTc1LC0zNCAtMC45MTYxNSwtMi4yMzczNCAtMi4zNzUyMSwtNC4xNjYwOCAtNC4yODEyLC01Ljc1IHoiCiAgICAgICAgIGlkPSJwYXRoMzc4NyIKICAgICAgICAgc3R5bGU9ImZpbGw6dXJsKCNsaW5lYXJHcmFkaWVudDQyMDMpO2ZpbGwtb3BhY2l0eToxO3N0cm9rZTpub25lIiAvPgogICAgICA8cGF0aAogICAgICAgICBkPSJtIDg4NC43NDA3NCw4MTEuOTYyNjEgLTQuNDM3NDUsMi4zNDM3NSBjIDAuOTg5MTMsMS4xNTY3OCAxLjc5NTUxLDIuNDI4NjQgMi4zNzQ5NywzLjg0Mzc1IDQuNzk3OTEsMTEuNzE3MDUgLTEwLjczNTg1LDI5LjIzNTk2IC0yNi44NzQ3MSwzNS43ODEyNSAtMC41MTY3NSwwLjIwOTU4IC0xLjgxMjg5LDAuODQwNjYgLTMuNDA2MjEsMS42NTYyNSBsIDEzLjYyNDg1LC0zLjg3NSBjIDE3LjMwNTc3LC04LjQ1NzY0IDI3LjQ3MDQ3LC0yMy4wODE5NSAyMi45OTk3NSwtMzQgLTAuOTE2MTUsLTIuMjM3MzQgLTIuMzc1MiwtNC4xNjYwOCAtNC4yODEyLC01Ljc1IHoiCiAgICAgICAgIGlkPSJwYXRoMzc1MiIKICAgICAgICAgc3R5bGU9ImZpbGw6dXJsKCNsaW5lYXJHcmFkaWVudDQxNTUpO2ZpbGwtb3BhY2l0eToxO3N0cm9rZTpub25lIiAvPgogICAgICA8cGF0aAogICAgICAgICBkPSJtIDkwMS42NDcxMyw4MDcuNjg5MzIgLTYuMTg3NDQsMS44NDM3NSBjIDAuOTYwMTUsMS43MTI4MSAxLjY1NDQ5LDMuNTMyMjkgMi4wMzEyMyw1LjQ2ODc1IDMuMTE5MzgsMTYuMDMzODkgLTIwLjk2MTk2LDM0LjI4MzU2IC00My4wMzA3OCwzOC41IC0zLjM5NDk3LDAuNjQ4NjQgLTI4Ljg4NDAyLDguNTc2MDEgLTMyLjE1NzkyLDguODA0NDUgbCAwLDQuMTI1IDQxLjQzOTA2LC0xMi4xNDgyIGMgMjYuMjg1NCwtNS40OTYyOSA0NC45NDg4MSwtMjIuNDQ4MDIgNDEuODc0NTUsLTM4LjI1IC0wLjU5NTY0LC0zLjA2MTY0IC0xLjk1NjA1LC01Ljg1OTU0IC0zLjk2ODcsLTguMzQzNzUgeiIKICAgICAgICAgaWQ9InBhdGgzNzM1IgogICAgICAgICBzdHlsZT0iZmlsbDp1cmwoI2xpbmVhckdyYWRpZW50NDIwNSk7ZmlsbC1vcGFjaXR5OjE7c3Ryb2tlOm5vbmUiIC8+CiAgICAgIDxwYXRoCiAgICAgICAgIGQ9Im0gOTAxLjY0NzEzLDgwNy42ODkzMiAtNi4xODc0NCwxLjg0Mzc1IGMgMC45NjAxNSwxLjcxMjgxIDEuNjU0NDksMy41MzIyOSAyLjAzMTIzLDUuNDY4NzUgMy4xMTkzOCwxNi4wMzM4OSAtMjAuOTYxOTYsMzQuMjgzNTYgLTQzLjAzMDc4LDM4LjUgLTMuMzk0OTcsMC42NDg2NCAtMjguODg0MDIsOC41NzYwMSAtMzIuMTU3OTIsOC44MDQ0NSBsIDAsNC4xMjUgNDEuNDM5MDYsLTEyLjE0ODIgYyAyNi4yODU0LC01LjQ5NjI5IDQ0Ljk0ODgxLC0yMi40NDgwMiA0MS44NzQ1NSwtMzguMjUgLTAuNTk1NjQsLTMuMDYxNjQgLTEuOTU2MDUsLTUuODU5NTQgLTMuOTY4NywtOC4zNDM3NSB6IgogICAgICAgICBpZD0icGF0aDM3ODMiCiAgICAgICAgIHN0eWxlPSJmaWxsOnVybCgjbGluZWFyR3JhZGllbnQ0MjA3KTtmaWxsLW9wYWNpdHk6MTtzdHJva2U6bm9uZSIgLz4KICAgICAgPHBhdGgKICAgICAgICAgZD0ibSA4NTcuMTIyODcsODIyLjQ1NzM1IC0zLjk2NDA4LDIuMDkzNzIgYyAwLjg4MzYxLDEuMDMzMzggMS42MDM5NywyLjE2OTU2IDIuMTIxNjIsMy40MzM3MSA0LjI4NjA4LDEwLjQ2NzEgLTkuNTkwNTgsMjYuMTE3MTMgLTI0LjAwNzc3LDMxLjk2NDE4IC0wLjQ2MTYzLDAuMTg3MjMgLTEuNjE5NSwwLjc1MDk4IC0zLjA0Mjg1LDEuNDc5NTcgbCAxMi4xNzEzOCwtMy40NjE2MiBjIDE1LjQ1OTYzLC03LjU1NTQgMjQuNTM5OTgsLTIwLjYxOTYyIDIwLjU0NjE5LC0zMC4zNzI5NiAtMC44MTg0MiwtMS45OTg2NiAtMi4xMjE4MiwtMy43MjE2NSAtMy44MjQ0OSwtNS4xMzY2IHoiCiAgICAgICAgIGlkPSJwYXRoMzc5OSIKICAgICAgICAgc3R5bGU9ImZpbGw6dXJsKCNsaW5lYXJHcmFkaWVudDQyMDkpO2ZpbGwtb3BhY2l0eToxO3N0cm9rZTpub25lIiAvPgogICAgICA8cGF0aAogICAgICAgICBkPSJtIDg0My4zMTU1NSw4MjYuMDMwNjQgLTMuOTY0MDcsMi4wOTM3MiBjIDAuODgzNjEsMS4wMzMzOCAxLjYwMzk2LDIuMTY5NTYgMi4xMjE2MiwzLjQzMzcxIDQuMjg2MDcsMTAuNDY3MSAtOS41OTA1OCwyNi4xMTcxMyAtMjQuMDA3NzksMzEuOTY0MTggLTAuNDYxNjIsMC4xODcyMyAtMS42MTk0OSwwLjc1MDk4IC0zLjA0MjgzLDEuNDc5NTcgbCAxMi4xNzEzOCwtMy40NjE2MyBjIDE1LjQ1OTYzLC03LjU1NTM5IDI0LjUzOTk4LC0yMC42MTk2MSAyMC41NDYxOCwtMzAuMzcyOTUgLTAuODE4NDIsLTEuOTk4NjYgLTIuMTIxODIsLTMuNzIxNjUgLTMuODI0NDksLTUuMTM2NiB6IgogICAgICAgICBpZD0icGF0aDM4MDMiCiAgICAgICAgIHN0eWxlPSJmaWxsOnVybCgjbGluZWFyR3JhZGllbnQ0MTUzKTtmaWxsLW9wYWNpdHk6MTtzdHJva2U6bm9uZSIgLz4KICAgICAgPHBhdGgKICAgICAgICAgZD0ibSAyMzMuMjY1NzIsODQ1LjcyMzUyIGMgOC4yOTMwMiwtMi4wMjMzNSAxNS40ODU1MywtMS40Nzg4IDE5Ljc5NzQ2LDUuNzg3MTcgbCAtMi40OTMzNSwxNy44OTY3NSBjIC02Ljg3NTEyLDYuMTczMjUgLTEzLjc1MDI0LDQuOTUwODkgLTIwLjYyNTM2LDAuMTU1NDMgbCAzLjMyMTI1LC0yMy44MzkzNSB6IgogICAgICAgICBpZD0icmVjdDM4NjEiCiAgICAgICAgIHN0eWxlPSJmaWxsOnVybCgjbGluZWFyR3JhZGllbnQ0MjExKTtmaWxsLW9wYWNpdHk6MTtzdHJva2U6bm9uZSIgLz4KICAgICAgPHBhdGgKICAgICAgICAgZD0ibSAyNTMuNTQxOTIsODQ4Ljk4Njc5IGMgOC4xNTAyMSwtMS4yMTAyMiAxNS4xNjY2NywtMC41NzI4IDE4Ljg0MjgyLDUuNTA4MTIgbCAtMi4zNzMxMSwxNy4wMzM3NyBjIC02LjQ4MzksMi45NzQ3OSAtMTIuOTgyOTEsNS4yMDk2NSAtMTkuNjMwODIsMC4xNDc5MyBsIDMuMTYxMTEsLTIyLjY4OTgyIHoiCiAgICAgICAgIGlkPSJwYXRoMzg2NCIKICAgICAgICAgc3R5bGU9ImZpbGw6dXJsKCNsaW5lYXJHcmFkaWVudDQyMTMpO2ZpbGwtb3BhY2l0eToxO3N0cm9rZTpub25lIiAvPgogICAgICA8cGF0aAogICAgICAgICBkPSJtIDQwMC4zNDAwNCw4NTIuNzUgYyAtMzMuNDUzOTksMCAtNjUuNDkyMSwxLjc4OTM4IC05NS4wOTI3Myw1LjA2MjUgbCAtMy42NTYyMSwwLjQwNjI1IDEuNzE4NzMsMy4yNSBjIDYuNjcxMDcsMTIuNjY0NDMgMTYuNTYxNTgsMjEuMTEzNCAyOS4wNjIxOSwyNi40Mzc1IDEyLjUwMDYsNS4zMjQxIDI3LjU3MjEsNy42MTI2IDQ1LjA5MzI2LDguNDM3NSAzNS4wNDIzMSwxLjY0OTggNzkuOTU0MTUsLTIuNjMxMjEgMTMzLjU5MjMxLC0yIDQ5LjY1ODY4LDAuNTg0MzggODkuNTA3ODgsMS44Nzg3NCAxMjEuNTI5OTQsMi4zNzUgbCAxLjEyNDk5LC00Ljc1IEMgNTg1Ljg2MzI2LDg2OC4yOTM0IDQ5OS4zNTU5Niw4NTIuNzUgNDAwLjM0MDA0LDg1Mi43NSB6IG0gMCw1IGMgOTEuMTY5NDYsMCAxNzEuNzQ3MywxMy40Nzg2MSAyMjAuMDkxMzcsMzMuNzE4NzUgLTI5Ljk1MjAzLC0wLjU4MjQxIC02NS4yMTE4OSwtMS42MDYwNCAtMTA5LjMxMTMyLC0yLjEyNSAtNTMuOTM3MSwtMC42MzQ3MyAtOTguOTc1ODUsMy42NTIxNyAtMTMzLjQwNDgxLDIuMDMxMjUgLTE3LjIxNDQ3LC0wLjgxMDQ2IC0zMS43NjY4MywtMy4xMDUzOSAtNDMuNDA1NzgsLTguMDYyNSAtMTAuNDUzMiwtNC40NTIwOSAtMTguNDg1MywtMTEuMTU0MzUgLTI0LjQ5OTc0LC0yMC45MDYyNSAyOC4zMDc0NSwtMi45ODMwNiA1OC43MzQ2OCwtNC42NTYyNSA5MC41MzAyOCwtNC42NTYyNSB6IgogICAgICAgICBpZD0icGF0aDQwMjUiCiAgICAgICAgIHN0eWxlPSJmb250LXNpemU6bWVkaXVtO2ZvbnQtc3R5bGU6bm9ybWFsO2ZvbnQtdmFyaWFudDpub3JtYWw7Zm9udC13ZWlnaHQ6bm9ybWFsO2ZvbnQtc3RyZXRjaDpub3JtYWw7dGV4dC1pbmRlbnQ6MDt0ZXh0LWFsaWduOnN0YXJ0O3RleHQtZGVjb3JhdGlvbjpub25lO2xpbmUtaGVpZ2h0Om5vcm1hbDtsZXR0ZXItc3BhY2luZzpub3JtYWw7d29yZC1zcGFjaW5nOm5vcm1hbDt0ZXh0LXRyYW5zZm9ybTpub25lO2RpcmVjdGlvbjpsdHI7YmxvY2stcHJvZ3Jlc3Npb246dGI7d3JpdGluZy1tb2RlOmxyLXRiO3RleHQtYW5jaG9yOnN0YXJ0O29wYWNpdHk6MC45O2NvbG9yOiMwMDAwMDA7ZmlsbDojMTkxOTE5O2ZpbGwtb3BhY2l0eToxO2ZpbGwtcnVsZTpub256ZXJvO3N0cm9rZTpub25lO3N0cm9rZS13aWR0aDo1O21hcmtlcjpub25lO3Zpc2liaWxpdHk6dmlzaWJsZTtkaXNwbGF5OmlubGluZTtvdmVyZmxvdzp2aXNpYmxlO2VuYWJsZS1iYWNrZ3JvdW5kOmFjY3VtdWxhdGU7Zm9udC1mYW1pbHk6Qml0c3RyZWFtIFZlcmEgU2FuczstaW5rc2NhcGUtZm9udC1zcGVjaWZpY2F0aW9uOkJpdHN0cmVhbSBWZXJhIFNhbnMiIC8+CiAgICAgIDxwYXRoCiAgICAgICAgIGQ9Im0gMjYwLjQ5NzQxLDYwNy4zODA3MiAtNzcuNzQ5MTcsMTIuNDY4NzUgYyAtMjcuMTUwNCw0LjM1NDE1IC00OC45NDcxNCw0OC43NzI3NiAtNTAuOTk5NDUsMTA0Ljg0Mzc1IDIuMDUyMzEsNTYuMDcwOTkgMjMuODQ5MDUsMTAwLjQ4OTYgNTAuOTk5NDUsMTA0Ljg0Mzc1IGwgNzcuNzQ5MTcsMTIuNDY4NzUgYyAxMy4yOTU4NSwwIDIzLjk5OTc0LC0xMC43MDQgMjMuOTk5NzQsLTI0IGwgMCwtMTg2LjYyNSBjIDAsLTEzLjI5NiAtMTAuNzAzODksLTI0IC0yMy45OTk3NCwtMjQgeiIKICAgICAgICAgaWQ9InJlY3QyODY0IgogICAgICAgICBzdHlsZT0ib3BhY2l0eTowLjk7ZmlsbDojMjYyNjI2O2ZpbGwtb3BhY2l0eTowLjk5NjA3ODQzO3N0cm9rZTojMTkxOTE5O3N0cm9rZS13aWR0aDo1O3N0cm9rZS1taXRlcmxpbWl0OjQ7c3Ryb2tlLW9wYWNpdHk6MTtzdHJva2UtZGFzaGFycmF5Om5vbmUiIC8+CiAgICAgIDxwYXRoCiAgICAgICAgIGQ9Im0gNjkxLjk2MTUsNTczLjE2MTk3IGMgLTIuOTY5MTksMCAtNS44OTMyNywwLjMzMjE1IC04Ljc4MTE2LDAuOTY4NzUgLTAuMDEwNCwtMC4wMSAtMC4wMjA4LC0wLjAyMSAtMC4wMzEyLC0wLjAzMTIgbCAtNjMuODQzMTEsMTIuMzEyNSBjIC0xNy43Mjc4LDYuNjA0NjkgLTMxLjk5OTY1LDE0LjI3MiAtMzEuOTk5NjUsMzIgbCAwLDIxMi41NjI1IGMgMCwxNy43MjggMTQuMjcxODUsMjUuMzk1MzEgMzEuOTk5NjUsMzIgbCA2My44NDMwNiwxMi4zMTI1IGMgMC4wMTA1LC0wLjAxMDIgMC4wMjA4LC0wLjAyMTEgMC4wMzEyLC0wLjAzMTIgMi44ODc4OSwwLjYzNjYgNS44MTE5NywwLjk2ODc1IDguNzgxMTYsMC45Njg3NSA0NS4zOTU0NywwIDgyLjE5NzUzLC01Ny4zNjI2MyA4Mi4zMTE2MSwtMTUxLjUzMTI1IC0wLjExNDA4LC05NC4xNjg2MiAtMzYuOTE2MTQsLTE1MS41MzEyNSAtODIuMzExNjEsLTE1MS41MzEyNSB6IgogICAgICAgICBpZD0icGF0aDM3MDMiCiAgICAgICAgIHN0eWxlPSJvcGFjaXR5OjAuOTtmaWxsOiMyNjI2MjY7ZmlsbC1vcGFjaXR5OjAuOTk2MDc4NDM7c3Ryb2tlOiMxOTE5MTk7c3Ryb2tlLXdpZHRoOjU7c3Ryb2tlLW1pdGVybGltaXQ6NDtzdHJva2Utb3BhY2l0eToxO3N0cm9rZS1kYXNoYXJyYXk6bm9uZTtzdHJva2UtZGFzaG9mZnNldDowIiAvPgogICAgICA8cGF0aAogICAgICAgICBkPSJtIDQwMC4zNDAwNCw1OTQuMTQ5ODcgYyAtMzMuMzY0MDcsMCAtNjUuMzA2OTMsLTEuOCAtOTQuODExNDgsLTUuMDYyNSAyNS42NjAyMiwtNDguNzEzNjYgOTcuOTg1MDIsLTMwLjI2NTMxIDIwNS41NjAyOCwtMzEuNTMxMjUgNDkuNjg2MzYsLTAuNTg0NzEgODkuNTQzMTMsLTEuODc5MjkgMTIxLjUyOTk0LC0yLjM3NSAtNDcuMTU5NywyMy4zMzQxNyAtMTMzLjUyNjY5LDM4Ljk2ODc1IC0yMzIuMjc4NzQsMzguOTY4NzUgeiIKICAgICAgICAgaWQ9InBhdGg0MTU3IgogICAgICAgICBzdHlsZT0ib3BhY2l0eTowLjk7ZmlsbDojMjYyNjI2O2ZpbGwtb3BhY2l0eTowLjk5NjA3ODQzO3N0cm9rZTpub25lIiAvPgogICAgICA8cGF0aAogICAgICAgICBkPSJtIDQwMC4zNDAwNCw1OTQuMTQ5ODcgYyAtMy4yMDY0NSwwIC02LjM4MzEsLTAuMDI5NSAtOS41NjI0LC0wLjA2MjUgMC44MTgyNSwtMTYuMTcxMDEgNi40MjgwNiwtMzAuMjU2NTIgMTQuNTkzNTksLTM4Ljg0Mzc1IDQuNjcxNDEsMC4wNzU2IDkuNDk1MDksMC4xOTY1NSAxNC40MzczNSwwLjM0Mzc1IC04LjU2NTY5LDguMTkyMyAtMTQuNTkyNjQsMjIuMjI4MDMgLTE1LjcxODU4LDM4LjU2MjUgLTEuMjUxMjUsMC4wMDUgLTIuNDk0NjYsMCAtMy43NDk5NiwwIHoiCiAgICAgICAgIGlkPSJwYXRoNDE1OSIKICAgICAgICAgc3R5bGU9Im9wYWNpdHk6MC41O2ZpbGw6IzAwMDAwMDtmaWxsLW9wYWNpdHk6MC45OTYwNzg0MztzdHJva2U6bm9uZSIgLz4KICAgICAgPHBhdGgKICAgICAgICAgZD0ibSA5ODkuMDIxMTksNjIxLjg4NjMyIC01LjA5MzcsLTAuNTkzNzUgYyAtMjEuNTQ0NzUsLTIuNTEyNzIgLTM3LjY4ODI1LC0yNS45Nzg1OCAtMzkuMjgwODMsLTU0LjUzMTI1IGwgLTAuMzc0OTksLTcuMTI1IDUuMjQ5OTQsNC44NDM3NSBjIDE1Ljg4OTE4LDE0LjY4MDQyIDI4LjMwMzE1LDMyLjUwNzM3IDM3LjQwNTg1LDUyLjc1IGwgMi4wOTM3Myw0LjY1NjI1IHoiCiAgICAgICAgIGlkPSJwYXRoNDE2MSIKICAgICAgICAgc3R5bGU9ImZvbnQtc2l6ZTptZWRpdW07Zm9udC1zdHlsZTpub3JtYWw7Zm9udC12YXJpYW50Om5vcm1hbDtmb250LXdlaWdodDpub3JtYWw7Zm9udC1zdHJldGNoOm5vcm1hbDt0ZXh0LWluZGVudDowO3RleHQtYWxpZ246c3RhcnQ7dGV4dC1kZWNvcmF0aW9uOm5vbmU7bGluZS1oZWlnaHQ6bm9ybWFsO2xldHRlci1zcGFjaW5nOm5vcm1hbDt3b3JkLXNwYWNpbmc6bm9ybWFsO3RleHQtdHJhbnNmb3JtOm5vbmU7ZGlyZWN0aW9uOmx0cjtibG9jay1wcm9ncmVzc2lvbjp0Yjt3cml0aW5nLW1vZGU6bHItdGI7dGV4dC1hbmNob3I6c3RhcnQ7Y29sb3I6IzAwMDAwMDtmaWxsOiMyMTIxMjE7ZmlsbC1vcGFjaXR5OjE7ZmlsbC1ydWxlOm5vbnplcm87c3Ryb2tlOiMxOTE5MTk7c3Ryb2tlLXdpZHRoOjU7c3Ryb2tlLW1pdGVybGltaXQ6NDtzdHJva2Utb3BhY2l0eToxO3N0cm9rZS1kYXNoYXJyYXk6bm9uZTttYXJrZXI6bm9uZTt2aXNpYmlsaXR5OnZpc2libGU7ZGlzcGxheTppbmxpbmU7b3ZlcmZsb3c6dmlzaWJsZTtlbmFibGUtYmFja2dyb3VuZDphY2N1bXVsYXRlO2ZvbnQtZmFtaWx5OkJpdHN0cmVhbSBWZXJhIFNhbnM7LWlua3NjYXBlLWZvbnQtc3BlY2lmaWNhdGlvbjpCaXRzdHJlYW0gVmVyYSBTYW5zIiAvPgogICAgICA8cGF0aAogICAgICAgICBkPSJtIDc4My40NzQ1Myw2MTAuODg4MiBjIDAsMCA3OS42NzcyMywyMi41OTY0MyAxMDUuMzc2MzEsMzEuOTgxODEgMjYuODM5MzYsOS44MDE4MyA5OC44NTg4NSwzOS4xNDU2MyA5OC44NTg4NSwzOS4xNDU2MyAwLDAgLTguNzQwOTQsLTQyLjQ2OTY5IC0zMC40ODI4NiwtNTcuOTE4MDYgQyA4ODAuMDAzNTgsNTY5LjIyNzg1IDcyNC41NDEsNTcwLjI0Mzk1IDcyNC41NDEsNTcwLjI0Mzk1IgogICAgICAgICBpZD0icGF0aDQxNjMiCiAgICAgICAgIHN0eWxlPSJvcGFjaXR5OjAuNTtmaWxsOm5vbmU7c3Ryb2tlOiMyOTI5Mjk7c3Ryb2tlLXdpZHRoOjY7c3Ryb2tlLWxpbmVjYXA6cm91bmQ7c3Ryb2tlLWxpbmVqb2luOnJvdW5kO3N0cm9rZS1taXRlcmxpbWl0OjQ7c3Ryb2tlLW9wYWNpdHk6MTtzdHJva2UtZGFzaGFycmF5Om5vbmUiIC8+CiAgICAgIDxwYXRoCiAgICAgICAgIGQ9Im0gODY5Ljk2OTQ2LDYzMS41NDg0MSAtNC40Mzc0NSwtMi4zNDM3NSBjIDAuOTg5MTIsLTEuMTU2NzggMS43OTU1MSwtMi40Mjg2NCAyLjM3NDk3LC0zLjg0Mzc1IDQuNzk3OTEsLTExLjcxNzA1IC0xMC43MzU4NSwtMjkuMjM1OTYgLTI2Ljg3NDcxLC0zNS43ODEyNSAtMC41MTY3NSwtMC4yMDk1OCAtMS44MTI4OSwtMC44NDA2NiAtMy40MDYyMSwtMS42NTYyNSBsIDEzLjYyNDg1LDMuODc1IGMgMTcuMzA1NzcsOC40NTc2NCAyNy40NzA0NywyMy4wODE5NSAyMi45OTk3NSwzNCAtMC45MTYxNSwyLjIzNzM0IC0yLjM3NTIsNC4xNjYwOCAtNC4yODEyLDUuNzUgeiIKICAgICAgICAgaWQ9InBhdGg0MTY1IgogICAgICAgICBzdHlsZT0iZmlsbDp1cmwoI2xpbmVhckdyYWRpZW50NDE4NSk7ZmlsbC1vcGFjaXR5OjE7c3Ryb2tlOm5vbmUiIC8+CiAgICAgIDxwYXRoCiAgICAgICAgIGQ9Im0gODc4LjU1MzYzLDYzNi4wMDk1IC00LjQzNzQ2LC0yLjM0Mzc1IGMgMC45ODkxMywtMS4xNTY3OCAxLjc5NTUxLC0yLjQyODY0IDIuMzc0OTgsLTMuODQzNzUgNC43OTc5MSwtMTEuNzE3MDUgLTEwLjczNTg2LC0yOS4yMzU5NiAtMjYuODc0NzEsLTM1Ljc4MTI1IC0wLjUxNjc2LC0wLjIwOTU4IC0xLjgxMjg5LC0wLjg0MDY2IC0zLjQwNjIyLC0xLjY1NjI1IGwgMTMuNjI0ODYsMy44NzUgYyAxNy4zMDU3Nyw4LjQ1NzY0IDI3LjQ3MDQ3LDIzLjA4MTk1IDIyLjk5OTc1LDM0IC0wLjkxNjE1LDIuMjM3MzQgLTIuMzc1MjEsNC4xNjYwOCAtNC4yODEyLDUuNzUgeiIKICAgICAgICAgaWQ9InBhdGg0MTY3IgogICAgICAgICBzdHlsZT0iZmlsbDp1cmwoI2xpbmVhckdyYWRpZW50NDE4Nyk7ZmlsbC1vcGFjaXR5OjE7c3Ryb2tlOm5vbmUiIC8+CiAgICAgIDxwYXRoCiAgICAgICAgIGQ9Im0gODg0Ljc0MDc0LDYzNy40MjM3MSAtNC40Mzc0NSwtMi4zNDM3NSBjIDAuOTg5MTMsLTEuMTU2NzggMS43OTU1MSwtMi40Mjg2NCAyLjM3NDk3LC0zLjg0Mzc1IDQuNzk3OTEsLTExLjcxNzA1IC0xMC43MzU4NSwtMjkuMjM1OTYgLTI2Ljg3NDcxLC0zNS43ODEyNSAtMC41MTY3NSwtMC4yMDk1OCAtMS44MTI4OSwtMC44NDA2NiAtMy40MDYyMSwtMS42NTYyNSBsIDEzLjYyNDg1LDMuODc1IGMgMTcuMzA1NzcsOC40NTc2NCAyNy40NzA0NywyMy4wODE5NSAyMi45OTk3NSwzNCAtMC45MTYxNSwyLjIzNzM0IC0yLjM3NTIsNC4xNjYwOCAtNC4yODEyLDUuNzUgeiIKICAgICAgICAgaWQ9InBhdGg0MTY5IgogICAgICAgICBzdHlsZT0iZmlsbDp1cmwoI2xpbmVhckdyYWRpZW50NDE4OSk7ZmlsbC1vcGFjaXR5OjE7c3Ryb2tlOm5vbmUiIC8+CiAgICAgIDxwYXRoCiAgICAgICAgIGQ9Im0gOTAxLjY0NzEzLDY0MS42OTcgLTYuMTg3NDQsLTEuODQzNzUgYyAwLjk2MDE1LC0xLjcxMjgxIDEuNjU0NDksLTMuNTMyMjkgMi4wMzEyMywtNS40Njg3NSAzLjExOTM4LC0xNi4wMzM4OSAtMjAuOTYxOTYsLTM0LjI4MzU2IC00My4wMzA3OCwtMzguNSAtMy4zOTQ5NywtMC42NDg2NCAtMjguODg0MDIsLTguNTc2MDEgLTMyLjE1NzkyLC04LjgwNDQ1IGwgMCwtNC4xMjUgNDEuNDM5MDYsMTIuMTQ4MiBjIDI2LjI4NTQsNS40OTYyOSA0NC45NDg4MSwyMi40NDgwMiA0MS44NzQ1NSwzOC4yNSAtMC41OTU2NCwzLjA2MTY0IC0xLjk1NjA1LDUuODU5NTQgLTMuOTY4Nyw4LjM0Mzc1IHoiCiAgICAgICAgIGlkPSJwYXRoNDE3MSIKICAgICAgICAgc3R5bGU9ImZpbGw6dXJsKCNsaW5lYXJHcmFkaWVudDQxOTEpO2ZpbGwtb3BhY2l0eToxO3N0cm9rZTpub25lIiAvPgogICAgICA8cGF0aAogICAgICAgICBkPSJtIDkwMS42NDcxMyw2NDEuNjk3IC02LjE4NzQ0LC0xLjg0Mzc1IGMgMC45NjAxNSwtMS43MTI4MSAxLjY1NDQ5LC0zLjUzMjI5IDIuMDMxMjMsLTUuNDY4NzUgMy4xMTkzOCwtMTYuMDMzODkgLTIwLjk2MTk2LC0zNC4yODM1NiAtNDMuMDMwNzgsLTM4LjUgLTMuMzk0OTcsLTAuNjQ4NjQgLTI4Ljg4NDAyLC04LjU3NjAxIC0zMi4xNTc5MiwtOC44MDQ0NSBsIDAsLTQuMTI1IDQxLjQzOTA2LDEyLjE0ODIgYyAyNi4yODU0LDUuNDk2MjkgNDQuOTQ4ODEsMjIuNDQ4MDIgNDEuODc0NTUsMzguMjUgLTAuNTk1NjQsMy4wNjE2NCAtMS45NTYwNSw1Ljg1OTU0IC0zLjk2ODcsOC4zNDM3NSB6IgogICAgICAgICBpZD0icGF0aDQxNzMiCiAgICAgICAgIHN0eWxlPSJmaWxsOnVybCgjbGluZWFyR3JhZGllbnQ0MTkzKTtmaWxsLW9wYWNpdHk6MTtzdHJva2U6bm9uZSIgLz4KICAgICAgPHBhdGgKICAgICAgICAgZD0ibSA4NTcuMTIyODcsNjI2LjkyODk3IC0zLjk2NDA4LC0yLjA5MzcyIGMgMC44ODM2MSwtMS4wMzMzOCAxLjYwMzk3LC0yLjE2OTU2IDIuMTIxNjIsLTMuNDMzNzEgNC4yODYwOCwtMTAuNDY3MSAtOS41OTA1OCwtMjYuMTE3MTMgLTI0LjAwNzc3LC0zMS45NjQxOCAtMC40NjE2MywtMC4xODcyMyAtMS42MTk1LC0wLjc1MDk4IC0zLjA0Mjg1LC0xLjQ3OTU3IGwgMTIuMTcxMzgsMy40NjE2MiBjIDE1LjQ1OTYzLDcuNTU1NCAyNC41Mzk5OCwyMC42MTk2MiAyMC41NDYxOSwzMC4zNzI5NiAtMC44MTg0MiwxLjk5ODY2IC0yLjEyMTgyLDMuNzIxNjUgLTMuODI0NDksNS4xMzY2IHoiCiAgICAgICAgIGlkPSJwYXRoNDE3NSIKICAgICAgICAgc3R5bGU9ImZpbGw6dXJsKCNsaW5lYXJHcmFkaWVudDQxOTUpO2ZpbGwtb3BhY2l0eToxO3N0cm9rZTpub25lIiAvPgogICAgICA8cGF0aAogICAgICAgICBkPSJtIDg0My4zMTU1NSw2MjMuMzU1NjggLTMuOTY0MDcsLTIuMDkzNzIgYyAwLjg4MzYxLC0xLjAzMzM4IDEuNjAzOTYsLTIuMTY5NTYgMi4xMjE2MiwtMy40MzM3MSA0LjI4NjA3LC0xMC40NjcxIC05LjU5MDU4LC0yNi4xMTcxMyAtMjQuMDA3NzksLTMxLjk2NDE4IC0wLjQ2MTYyLC0wLjE4NzIzIC0xLjYxOTQ5LC0wLjc1MDk4IC0zLjA0MjgzLC0xLjQ3OTU3IGwgMTIuMTcxMzgsMy40NjE2MyBjIDE1LjQ1OTYzLDcuNTU1MzkgMjQuNTM5OTgsMjAuNjE5NjEgMjAuNTQ2MTgsMzAuMzcyOTUgLTAuODE4NDIsMS45OTg2NiAtMi4xMjE4MiwzLjcyMTY1IC0zLjgyNDQ5LDUuMTM2NiB6IgogICAgICAgICBpZD0icGF0aDQxNzciCiAgICAgICAgIHN0eWxlPSJmaWxsOnVybCgjbGluZWFyR3JhZGllbnQ0MTk3KTtmaWxsLW9wYWNpdHk6MTtzdHJva2U6bm9uZSIgLz4KICAgICAgPHBhdGgKICAgICAgICAgZD0ibSAyMzMuMjY1NzIsNjAzLjY2MjggYyA4LjI5MzAyLDIuMDIzMzUgMTUuNDg1NTMsMS40Nzg4IDE5Ljc5NzQ2LC01Ljc4NzE3IGwgLTIuNDkzMzUsLTE3Ljg5Njc1IGMgLTYuODc1MTIsLTYuMTczMjUgLTEzLjc1MDI0LC00Ljk1MDg5IC0yMC42MjUzNiwtMC4xNTU0MyBsIDMuMzIxMjUsMjMuODM5MzUgeiIKICAgICAgICAgaWQ9InBhdGg0MTc5IgogICAgICAgICBzdHlsZT0iZmlsbDp1cmwoI2xpbmVhckdyYWRpZW50NDE5OSk7ZmlsbC1vcGFjaXR5OjE7c3Ryb2tlOm5vbmUiIC8+CiAgICAgIDxwYXRoCiAgICAgICAgIGQ9Im0gMjUzLjU0MTkyLDYwMC4zOTk1MyBjIDguMTUwMjEsMS4yMTAyMiAxNS4xNjY2NywwLjU3MjggMTguODQyODIsLTUuNTA4MTIgbCAtMi4zNzMxMSwtMTcuMDMzNzcgYyAtNi40ODM5LC0yLjk3NDc5IC0xMi45ODI5MSwtNS4yMDk2NSAtMTkuNjMwODIsLTAuMTQ3OTMgbCAzLjE2MTExLDIyLjY4OTgyIHoiCiAgICAgICAgIGlkPSJwYXRoNDE4MSIKICAgICAgICAgc3R5bGU9ImZpbGw6dXJsKCNsaW5lYXJHcmFkaWVudDQyMDEpO2ZpbGwtb3BhY2l0eToxO3N0cm9rZTpub25lIiAvPgogICAgICA8cGF0aAogICAgICAgICBkPSJtIDQwMC4zNDAwNCw1OTYuNjM2MzIgYyAtMzMuNDUzOTksMCAtNjUuNDkyMSwtMS43ODkzOCAtOTUuMDkyNzMsLTUuMDYyNSBsIC0zLjY1NjIxLC0wLjQwNjI1IDEuNzE4NzMsLTMuMjUgYyA2LjY3MTA3LC0xMi42NjQ0MyAxNi41NjE1OCwtMjEuMTEzNCAyOS4wNjIxOSwtMjYuNDM3NSAxMi41MDA2LC01LjMyNDEgMjcuNTcyMSwtNy42MTI2IDQ1LjA5MzI2LC04LjQzNzUgMzUuMDQyMzEsLTEuNjQ5OCA3OS45NTQxNSwyLjYzMTIxIDEzMy41OTIzMSwyIDQ5LjY1ODY4LC0wLjU4NDM4IDg5LjUwNzg4LC0xLjg3ODc0IDEyMS41Mjk5NCwtMi4zNzUgbCAxLjEyNDk5LDQuNzUgYyAtNDcuODQ5MjYsMjMuNjc1MzUgLTEzNC4zNTY1NiwzOS4yMTg3NSAtMjMzLjM3MjQ4LDM5LjIxODc1IHogbSAwLC01IGMgOTEuMTY5NDYsMCAxNzEuNzQ3MywtMTMuNDc4NjEgMjIwLjA5MTM3LC0zMy43MTg3NSAtMjkuOTUyMDMsMC41ODI0MSAtNjUuMjExODksMS42MDYwNCAtMTA5LjMxMTMyLDIuMTI1IC01My45MzcxLDAuNjM0NzMgLTk4Ljk3NTg1LC0zLjY1MjE3IC0xMzMuNDA0ODEsLTIuMDMxMjUgLTE3LjIxNDQ3LDAuODEwNDYgLTMxLjc2NjgzLDMuMTA1MzkgLTQzLjQwNTc4LDguMDYyNSAtMTAuNDUzMiw0LjQ1MjA5IC0xOC40ODUzLDExLjE1NDM1IC0yNC40OTk3NCwyMC45MDYyNSAyOC4zMDc0NSwyLjk4MzA2IDU4LjczNDY4LDQuNjU2MjUgOTAuNTMwMjgsNC42NTYyNSB6IgogICAgICAgICBpZD0icGF0aDQxODMiCiAgICAgICAgIHN0eWxlPSJmb250LXNpemU6bWVkaXVtO2ZvbnQtc3R5bGU6bm9ybWFsO2ZvbnQtdmFyaWFudDpub3JtYWw7Zm9udC13ZWlnaHQ6bm9ybWFsO2ZvbnQtc3RyZXRjaDpub3JtYWw7dGV4dC1pbmRlbnQ6MDt0ZXh0LWFsaWduOnN0YXJ0O3RleHQtZGVjb3JhdGlvbjpub25lO2xpbmUtaGVpZ2h0Om5vcm1hbDtsZXR0ZXItc3BhY2luZzpub3JtYWw7d29yZC1zcGFjaW5nOm5vcm1hbDt0ZXh0LXRyYW5zZm9ybTpub25lO2RpcmVjdGlvbjpsdHI7YmxvY2stcHJvZ3Jlc3Npb246dGI7d3JpdGluZy1tb2RlOmxyLXRiO3RleHQtYW5jaG9yOnN0YXJ0O29wYWNpdHk6MC45O2NvbG9yOiMwMDAwMDA7ZmlsbDojMTkxOTE5O2ZpbGwtb3BhY2l0eToxO2ZpbGwtcnVsZTpub256ZXJvO3N0cm9rZTpub25lO3N0cm9rZS13aWR0aDo1O21hcmtlcjpub25lO3Zpc2liaWxpdHk6dmlzaWJsZTtkaXNwbGF5OmlubGluZTtvdmVyZmxvdzp2aXNpYmxlO2VuYWJsZS1iYWNrZ3JvdW5kOmFjY3VtdWxhdGU7Zm9udC1mYW1pbHk6Qml0c3RyZWFtIFZlcmEgU2FuczstaW5rc2NhcGUtZm9udC1zcGVjaWZpY2F0aW9uOkJpdHN0cmVhbSBWZXJhIFNhbnMiIC8+CiAgICA8L2c+CiAgPC9nPgo8L2c+CgogIDwhLS0gdGhlIGxlZnQgZG9vciAodGhlIHRvcCBvZiB0aGUgcGljdHVyZSkgYW5kIHRoZSByaWdodCBkb29yOiBhIHJlZCBsaW5lIGF0IHRoZSBkb29yLCBmcm9tIGl0cyBoaW5nZSBvdXR3YXJkIC0tPgogIDxnIGNsYXNzPSJkb29yLW9wZW4iIGRhdGEtdnNweS1pbj0iZG9vcl9sZWZ0Ij48bGluZSB4MT0iNTc4IiB5MT0iNDQiIHgyPSIzMzgiIHkyPSItODIiLz48L2c+CiAgPGcgY2xhc3M9ImRvb3Itb3BlbiIgZGF0YS12c3B5LWluPSJkb29yX3JpZ2h0Ij48bGluZSB4MT0iNTc4IiB5MT0iNDMyIiB4Mj0iMzM4IiB5Mj0iNTU4Ii8+PC9nPgogIDx0ZXh0IGNsYXNzPSJsYWJlbCIgeD0iNDU4IiB5PSItMTAwIj5sZWZ0IGRvb3I8L3RleHQ+CiAgPHRleHQgY2xhc3M9ImxhYmVsIiB4PSI0NTgiIHk9IjU5MCI+cmlnaHQgZG9vcjwvdGV4dD4KCiAgPCEtLSBidXR0b25zOiBib3RoIGFyZSB0aGUgb3V0cHV0IGxvY2ssIGEgY2xpY2sgc2V0cyBpdCB0byB0aGUgdmFsdWUgaW4gZGF0YS12c3B5LWNsaWNrIC0tPgogIDxnIGNsYXNzPSJidG4iIGRhdGEtdnNweS1vdXQ9ImxvY2siIGRhdGEtdnNweS1jbGljaz0iMSI+PHJlY3QgeD0iMjUwIiB5PSI2MTQiIHdpZHRoPSIyMTAiIGhlaWdodD0iNDQiIHJ4PSIxMCIvPjx0ZXh0IHg9IjM1NSIgeT0iNjQ2Ij5MT0NLPC90ZXh0PjwvZz4KICA8ZyBjbGFzcz0iYnRuIiBkYXRhLXZzcHktb3V0PSJsb2NrIiBkYXRhLXZzcHktY2xpY2s9IjAiPjxyZWN0IHg9IjUwMCIgeT0iNjE0IiB3aWR0aD0iMjEwIiBoZWlnaHQ9IjQ0IiByeD0iMTAiLz48dGV4dCB4PSI2MDUiIHk9IjY0NiI+VU5MT0NLPC90ZXh0PjwvZz4KPC9zdmc+Cg==</SvgData>
+			<SvgInput>
+				<Name>door_left</Name>
+				<SignalSpec>
+					<Description>door_left</Description>
+					<Equation>{Driverdoor (Value) :sig0-0}</Equation>
+				</SignalSpec>
+			</SvgInput>
+			<SvgInput>
+				<Name>door_right</Name>
+				<SignalSpec>
+					<Description>door_right</Description>
+					<Equation>{Passengerdoor (Value) :sig1-0}</Equation>
+				</SignalSpec>
+			</SvgInput>
+			<SvgOutput>
+				<Name>lock</Name>
+				<SignalSpec>
+					<Description>lock</Description>
+					<Equation>{Locked (Value) :sig2-0}</Equation>
+					<SetValueDescription>{Locked (Value) :sig2-0}</SetValueDescription>
+					<SetValueKey>{Locked (Value) :sig2-0}</SetValueKey>
+				</SignalSpec>
+			</SvgOutput>
+		</PanelSvg>
+		<TextDisplay>
+			<Key>txt0</Key>
+			<Width>450</Width>
+			<Height>150</Height>
+			<Top>20</Top>
+			<Left>650</Left>
+			<BackColor>16118254</BackColor>
+			<Transparent>1</Transparent>
+			<BorderStyle>5</BorderStyle>
+			<FontName>Arial</FontName>
+			<FontSize>14</FontSize>
+			<Caption>Doors</Caption>
+			<Alignment>2</Alignment>
+			<ShowCaption>1</ShowCaption>
+		</TextDisplay>
+		<TextDisplay>
+			<Key>txt1</Key>
+			<Width>450</Width>
+			<Height>110</Height>
+			<Top>190</Top>
+			<Left>650</Left>
+			<BackColor>16118254</BackColor>
+			<Transparent>1</Transparent>
+			<BorderStyle>5</BorderStyle>
+			<FontName>Arial</FontName>
+			<FontSize>14</FontSize>
+			<Caption>Lock</Caption>
+			<Alignment>2</Alignment>
+			<ShowCaption>1</ShowCaption>
+		</TextDisplay>
+		<TextDisplay>
+			<Key>txt2</Key>
+			<Width>450</Width>
+			<Height>130</Height>
+			<Top>320</Top>
+			<Left>650</Left>
+			<BackColor>16118254</BackColor>
+			<Transparent>1</Transparent>
+			<BorderStyle>5</BorderStyle>
+			<FontName>Arial</FontName>
+			<FontSize>14</FontSize>
+			<Caption>Signals</Caption>
+			<Alignment>2</Alignment>
+			<ShowCaption>1</ShowCaption>
+		</TextDisplay>
+		<TextDisplay>
+			<Key>txt3</Key>
+			<Width>255</Width>
+			<Height>60</Height>
+			<Top>225</Top>
+			<Left>825</Left>
+			<BackColor>16118254</BackColor>
+			<Transparent>1</Transparent>
+			<BorderStyle>0</BorderStyle>
+			<FontName>Arial</FontName>
+			<FontSize>12</FontSize>
+			<Caption>Click LOCK or UNLOCK on the car to change this.</Caption>
+			<Alignment>0</Alignment>
+			<ShowCaption>1</ShowCaption>
+		</TextDisplay>
+		<OnOffButton>
+			<Key>ofb0</Key>
+			<OnOffType>1</OnOffType>
+			<FontSize>13</FontSize>
+			<Width>195</Width>
+			<Height>95</Height>
+			<Top>55</Top>
+			<Left>670</Left>
+			<BackColor>12632256</BackColor>
+			<Transparent>1</Transparent>
+			<BorderStyle>0</BorderStyle>
+			<FontName>Arial</FontName>
+			<ShowCaption>0</ShowCaption>
+			<OnText>Driver door: open</OnText>
+			<OffText>Driver door: closed</OffText>
+			<ActionStyle>1</ActionStyle>
+			<Value>1</Value>
+			<SignalSpec>
+				<Description>{Driverdoor (Value) :sig0-0}</Description>
+				<Equation>{Driverdoor (Value) :sig0-0}</Equation>
+				<SetValueDescription>{Driverdoor (Value) :sig0-0}</SetValueDescription>
+				<SetValueKey>{Driverdoor (Value) :sig0-0}</SetValueKey>
+			</SignalSpec>
+		</OnOffButton>
+		<OnOffButton>
+			<Key>ofb1</Key>
+			<OnOffType>1</OnOffType>
+			<FontSize>13</FontSize>
+			<Width>195</Width>
+			<Height>95</Height>
+			<Top>55</Top>
+			<Left>885</Left>
+			<BackColor>12632256</BackColor>
+			<Transparent>1</Transparent>
+			<BorderStyle>0</BorderStyle>
+			<FontName>Arial</FontName>
+			<ShowCaption>0</ShowCaption>
+			<OnText>Passenger door: open</OnText>
+			<OffText>Passenger door: closed</OffText>
+			<ActionStyle>1</ActionStyle>
+			<Value>1</Value>
+			<SignalSpec>
+				<Description>{Passengerdoor (Value) :sig1-0}</Description>
+				<Equation>{Passengerdoor (Value) :sig1-0}</Equation>
+				<SetValueDescription>{Passengerdoor (Value) :sig1-0}</SetValueDescription>
+				<SetValueKey>{Passengerdoor (Value) :sig1-0}</SetValueKey>
+			</SignalSpec>
+		</OnOffButton>
+		<LED>
+			<Key>led0</Key>
+			<Width>140</Width>
+			<Height>70</Height>
+			<Top>222</Top>
+			<Left>670</Left>
+			<BackColor>12632256</BackColor>
+			<Transparent>1</Transparent>
+			<BorderStyle>0</BorderStyle>
+			<FontSize>14</FontSize>
+			<FontName>Arial</FontName>
+			<Caption>Locked</Caption>
+			<ShowCaption>1</ShowCaption>
+			<Caption>Locked</Caption>
+			<LEDOffColor>128</LEDOffColor>
+			<SignalSpec>
+				<Description>Locked (Value)</Description>
+				<Equation>{Locked (Value) :sig2-0}</Equation>
+			</SignalSpec>
+		</LED>
+		<Grid>
+			<Key>grd0</Key>
+			<Width>410</Width>
+			<Height>82</Height>
+			<Top>358</Top>
+			<Left>670</Left>
+			<BackColor>8421504</BackColor>
+			<Transparent>0</Transparent>
+			<BorderStyle>1</BorderStyle>
+			<FontName>Arial</FontName>
+			<Caption></Caption>
+			<ShowCaption>0</ShowCaption>
+			<SignalGroup>
+				<Description>Grid: </Description>
+				<LogAllData>False</LogAllData>
+				<LogRateMs>10</LogRateMs>
+				<LogPath>icsSpyLogFile</LogPath>
+				<LogPathExpression>icsSpyLogFile</LogPathExpression>
+				<EvaluatedLogPath></EvaluatedLogPath>
+				<StartMode>0</StartMode>
+				<LogPathSpec>
+					<Equation>icsSpyLogFile</Equation>
+					<EvaluateAsText>True</EvaluateAsText>
+				</LogPathSpec>
+				<SignalSpecs>
+					<SignalSpec>
+						<Description>Driverdoor (Value)</Description>
+						<Key>spc0</Key>
+						<Equation>{Driverdoor (Value) :sig0-0}</Equation>
+					</SignalSpec>
+					<SignalSpec>
+						<Description>Locked (Value)</Description>
+						<Key>spc1</Key>
+						<Equation>{Locked (Value) :sig2-0}</Equation>
+					</SignalSpec>
+					<SignalSpec>
+						<Description>Passengerdoor (Value)</Description>
+						<Key>spc2</Key>
+						<Equation>{Passengerdoor (Value) :sig1-0}</Equation>
+					</SignalSpec>
+				</SignalSpecs>
+			</SignalGroup>
+		</Grid>
+	</Dialog>
+</Dialogs>
+<J1939AddressManager>
+	<ClaimAtStartup>1</ClaimAtStartup>
+	<StatusAtStartup>1</StatusAtStartup>
+</J1939AddressManager>
+<CoreMini>
+	<UserFilesPaths></UserFilesPaths>
+</CoreMini>
+<TCPIPManager>
+	<TCPIPStack>
+		<Key>tcp0</Key>
+		<EnableIPv4>True</EnableIPv4>
+		<MACAddress>50:EB:F6:7F:7E:B8</MACAddress>
+		<IPAddress>192.168.2.5</IPAddress>
+		<GatewayIPAddress>192.168.3.254</GatewayIPAddress>
+		<SubnetMask>255.255.248.0</SubnetMask>
+		<EthernetNetworkKey>net72</EthernetNetworkKey>
+		<DHCPServer>
+			<DefaultSubnetMask>-256</DefaultSubnetMask>
+			<DefaultStartAddress>0</DefaultStartAddress>
+			<DefaultEndAddress>255</DefaultEndAddress>
+			<DefaultLeaseTime>86400</DefaultLeaseTime>
+		</DHCPServer>
+	</TCPIPStack>
+</TCPIPManager>
+<DoIP>
+	<AssertActivationLineAtStart>False</AssertActivationLineAtStart>
+	<UDPDiscoverySrcPort>13400</UDPDiscoverySrcPort>
+	<SendTesterPresent>False</SendTesterPresent>
+</DoIP>
+<RemoteReflasher>
+	<JSONBase64>eyJ2ZXJzaW9uIjogMSwgImVjdXMiOiBbeyJhbGdvcml0aG0iOiAiZ2VuZXJpY19pc28xNDIyOSIsICJ2ZXJzaW9uIjogMSwgIm5hbWUiOiAiTmV3IEVDVSIsICJ0cmFuc3BvcnRfbGF5ZXJzIjogW3sidHlwZSI6ICJpc28xNTc2NSIsICJwaHlzaWNhbCI6IHsicmVxdWVzdF9pZCI6ICIiLCAicmVzcG9uc2VfaWQiOiAiIiwgImZsb3dfY29udHJvbF90aW1lb3V0IjogMCwgImZsb3dfY29udHJvbF93YWl0X3RpbWVvdXQiOiAwLCAic3RtaW4iOiAwLCAiYmxvY2tfc2l6ZSI6IDAsICJwYWRkaW5nIjogIiIsICJyZXF1ZXN0X2V4dGVuZGVkX2FkZHJlc3MiOiAiIiwgInJlc3BvbnNlX2V4dGVuZGVkX2FkZHJlc3MiOiAiIiwgInJlcXVlc3RfaWRfaXNfMjliaXQiOiBmYWxzZSwgInJlc3BvbnNlX2lkX2lzXzI5Yml0IjogZmFsc2UsICJyZXF1ZXN0X3VzZV9leHRlbmRlZF9hZGRyZXNzIjogZmFsc2UsICJyZXNwb25zZV91c2VfZXh0ZW5kZWRfYWRkcmVzcyI6IGZhbHNlLCAidXNlX3N0bWluIjogZmFsc2UsICJ1c2VfYmxvY2tfc2l6ZSI6IGZhbHNlLCAidXNlX3BhZGRpbmciOiBmYWxzZSwgInR5cGUiOiAiIiwgInR4X2RsIjogOH0sICJmdW5jdGlvbmFsIjogeyJyZXF1ZXN0X2lkIjogIiIsICJyZXNwb25zZV9pZCI6ICIiLCAiZmxvd19jb250cm9sX3RpbWVvdXQiOiAwLCAiZmxvd19jb250cm9sX3dhaXRfdGltZW91dCI6IDAsICJzdG1pbiI6IDAsICJibG9ja19zaXplIjogMCwgInBhZGRpbmciOiAiIiwgInJlcXVlc3RfZXh0ZW5kZWRfYWRkcmVzcyI6ICIiLCAicmVzcG9uc2VfZXh0ZW5kZWRfYWRkcmVzcyI6ICIiLCAicmVxdWVzdF9pZF9pc18yOWJpdCI6IGZhbHNlLCAicmVzcG9uc2VfaWRfaXNfMjliaXQiOiBmYWxzZSwgInJlcXVlc3RfdXNlX2V4dGVuZGVkX2FkZHJlc3MiOiBmYWxzZSwgInJlc3BvbnNlX3VzZV9leHRlbmRlZF9hZGRyZXNzIjogZmFsc2UsICJ1c2Vfc3RtaW4iOiBmYWxzZSwgInVzZV9ibG9ja19zaXplIjogZmFsc2UsICJ1c2VfcGFkZGluZyI6IGZhbHNlLCAidHlwZSI6ICIiLCAidHhfZGwiOiA4fX1dLCAiaXNvMTQyMjkiOiB7InRpbWVvdXQiOiAyMDAwfSwgInN0YWdlcyI6IFt7Im5hbWUiOiAiTmV3IFN0YWdlIiwgImFjdGlvbnMiOiBbeyJ0eXBlIjogIm5vbmUifV19XSwgImZhaWxfc3RhZ2UiOiB7Im5hbWUiOiAiZmFpbF9zdGFnZSIsICJhY3Rpb25zIjogW3sidHlwZSI6ICJub25lIn1dfX1dfQA=</JSONBase64>
+</RemoteReflasher>
+<Gateways>
+	<Gateway>
+		<Description>Gateway 1</Description>
+	</Gateway>
+</Gateways>
+<JLRMirroring>
+	<Enabled>True</Enabled>
+</JLRMirroring>
+<wBMSSystemMaintainer>
+	<SelectedWILVersion>WIL_3_3_0_27</SelectedWILVersion>
+</wBMSSystemMaintainer>
+<E2BNodeManager>
+	<E2BUpdateAllowed>1</E2BUpdateAllowed>
+	<JSONBase64>eyJjb250cm9sbGVyIjoge30sICJyZW1vdGVzIjogW119AA==</JSONBase64>
+</E2BNodeManager>
+<Desktops>
+	<Desktop>
+		<Description>Desktop 1</Description>
+		<Key>0</Key>
+		<ICONIndex>51</ICONIndex>
+		<LayoutString>PD94bWwgdmVyc2lvbj0iMS4wIj8+DQo8c2l0ZWxpc3Q+DQogIDxzaXRlIGRwaT0iOTYiIGlkPSJmcm1NYWluVlNweS5Wc3B5RG9ja1NpdGUiPg0KICAgIDx6b25lIGtpbmQ9IlRBQlMiIGFjdGl2ZXRhYj0iMCIgaXNzcGFjZT0idHJ1ZSI+DQogICAgICA8em9uZSBraW5kPSJQQU5FTCIgaWQ9ImZybU1haW5WU3B5LlZzcHlEb2NrTWFuYWdlci5Eb2NrUGFuZWxfMDAwMCIgdmlzaWJsZT0idHJ1ZSIvPg0KICAgIDwvem9uZT4NCiAgPC9zaXRlPg0KPC9zaXRlbGlzdD4NCg==</LayoutString>
+		<LayoutStringChecksum>2086424831</LayoutStringChecksum>
+		<DesktopForms>
+			<DesktopForm>
+				<FormKey>0</FormKey>
+				<FormData>PERlc2t0b3BEYXRhPg0KPEN1cnJlbnRWaWV3PjA8L0N1cnJlbnRWaWV3Pg0KPFNuYXBUb0dyaWQ+RmFsc2U8L1NuYXBUb0dyaWQ+DQo8U2hvd0dyaWQ+RmFsc2U8L1Nob3dHcmlkPg0KPEdyaWRTaXplPjI8L0dyaWRTaXplPg0KPEdyaWRNdWx0PjU8L0dyaWRNdWx0Pg0KPEFzcFJhdGlvPjQ6MzwvQXNwUmF0aW8+DQo8L0Rlc2t0b3BEYXRhPg0K</FormData>
+			</DesktopForm>
+		</DesktopForms>
+	</Desktop>
+</Desktops>
+<ICSForms>
+	<ICSForm>
+		<FormType>6</FormType>
+		<Key>0</Key>
+		<WindowStyle>0</WindowStyle>
+		<Caption>Graphical Panels</Caption>
+	</ICSForm>
+</ICSForms>
+</VSpy3>
