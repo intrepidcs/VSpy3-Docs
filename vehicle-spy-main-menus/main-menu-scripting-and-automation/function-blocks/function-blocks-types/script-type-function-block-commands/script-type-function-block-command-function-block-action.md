@@ -16,13 +16,13 @@ Specifies the action to be taken:
 
 * **Start:** Start the selected function block if it is not running.
 * **Trigger:** Trigger a [Capture Type Function Block](../capture-type-function-block/) that is currently waiting to be triggered. To use this option you must select a capture type block, and its collection method must be either **Collect before and after a trigger expression** or **Collect before and after a manual trigger** as specified in the [Stop and Trigger Tab](../capture-type-function-block/capture-type-function-block-stop-and-trigger-tab.md).
-* **Save:** Save the data collected by a capture block.
+* **Save:** Save the data collected by a capture block. If the block is still running, it is stopped first.
 * **Stop:** Stop the selected function block if it is currently running.
 * **Call:** Start the function block and then wait until it is finished.
 
 ### Function Block
 
-The function block upon which to perform the action. All function blocks in the current setup will be listed in the large white box at bottom right; select one and then press the **OK** button.
+The function block upon which to perform the action. All function blocks in the current setup will be listed in the large box on the right; select one and then press the **OK** button.
 
 The **Find** box allows you to more easily find the right function block in setups where there are many. Type a string in the box to filter the list of function blocks shown in the selection box, so that only those that match the entered string appear. Press **Clear** to resume showing all function blocks again.
 
