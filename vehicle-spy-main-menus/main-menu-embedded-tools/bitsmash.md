@@ -32,7 +32,7 @@ This button does NOT transmit a smashed CAN frame. It sends the settings to the 
 * **Device** - the connected device to run in BitSmash mode.
 * **Network** - the CAN network to use. The list shows only the networks that support BitSmash.
 * **ArbId 1** to **ArbId 4** - the arbitration identifiers of the CAN frames to smash, in hexadecimal.
-* **Num ArbIDs** (1-4) - how many of the ArbIds to use, starting with **ArbId 1**. Do not leave this empty.
+* **Num ArbIDs** (1-4) - how many of the ArbIds to use, starting with **ArbId 1**.
 * **Extended 29 bit** - when checked, the ArbIds are 29 bit. Otherwise, they are 11 bit.
 * **Remote** - when checked, remote frames are smashed.
 * **White list** - when checked, frames with the listed ArbIds are not smashed, and other frames are.
