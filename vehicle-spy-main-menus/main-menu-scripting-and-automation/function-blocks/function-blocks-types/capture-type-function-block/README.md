@@ -4,6 +4,8 @@
 
 Capture type [function blocks](../../) (commonly refered to as _capture blocks_) allow the ability to catch data as it comes over the network and save it to a buffer file for future analysis. A host of options and parameters split across multiple tabs allow the function block to be tailored to any use case. These blocks allow anything from a simple manual capture of a small amount of data, to sophisticated setups that record precise message sets based on custom filtering and trigger logic.
 
+With a Basic license, you can use one capture block.
+
 ### Applications
 
 Table 1 describes just a few of the many ways that capture blocks can be used. In each case the application is described and a brief summary is provided of the capture block settings that might be used in a setup; these are presented in the same order that capture block tabs appear. Of course these are only samples and settings can be combined in almost any way that is required.
@@ -32,14 +34,15 @@ Create a new capture block by clicking the ![](https://cdn.intrepidcs.net/suppor
 
 Like all function blocks, a new capture block will appear in the function block list near the top of the function block pane. The function blocks can be renamed by double-clicking on the default name (**Function Block 1**) and entering a more descriptive name.
 
-The name entered in the [function block list](../../function-block-list.md) also appears in blue in the function block setup area for greater clarity.
+The name entered in the [function block list](../../function-block-list.md) also appears at the top of the function block setup area for greater clarity.
 
 ### Capture Block Tabs
 
-As shown in Figure 1, capture type function blocks have their parameters divided into five tabs. The following is a brief description of these tabs with links to pages covering each in more detail:
+As shown in Figure 1, capture type function blocks have their parameters divided into six tabs. The following is a brief description of these tabs with links to pages covering each in more detail:
 
 * [Filter Tab](capture-type-function-block-filter-tab.md): Allows you to specify filters to restrict which messages are captured by the block.
 * [Start Tab](../../function-block-start-tab.md): This tab is common to all function block types and allows you to specify the block's Start Type and related options.
 * [Stop and Trigger](capture-type-function-block-stop-and-trigger-tab.md): In this tab you tell Vehicle Spy how much data to capture and how to capture it.
 * [Storage](capture-type-function-block-storage-tab.md): Here you decide when to save the captured data and what formats and options to use.
 * [Data](capture-type-function-block-data-tab.md): This is a read-only tab where you can view messages as they are being captured.
+* **Notes:** Here you can write your own notes about the block.
