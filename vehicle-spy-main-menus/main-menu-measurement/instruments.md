@@ -1,160 +1,122 @@
 ---
-description: Instrument Control in Vehicle Spy - v6.0
+description: Control lab instruments from Vehicle Spy
 ---
 
 # Instruments
 
-#### Overview&#x20;
+Use the Instruments view to control rack-and-stack instruments, such as power supplies and meters, from Vehicle Spy. You set up each instrument once, and then send it SCPI commands from [Function Blocks](../main-menu-scripting-and-automation/function-blocks/).
 
-Instrument control in Vehicle Spy is a feature where rack-and-stack type instruments can be controlled through function blocks.&#x20;
+To open the view, choose **Measurement > Instruments**. It needs an Enterprise license.
 
-#### Design&#x20;
+Vehicle Spy can reach an instrument over Ethernet or RS232.
 
-Basic design is derived from Robo Technician Software which was developed by Intrepid Control Systems in VB. Below are the features or views implemented in Vehicle Spy.&#x20;
+### Connect an Ethernet Instrument
 
-**Instruments View: (Vehicle Spy -> Measurements -> Instruments) -> 804.xx**&#x20;
+1. Connect the instrument to the PC with an Ethernet cable and switch it on.
+2. Find the IP address and port number of the instrument. Its manual explains where to look.
+3. In Vehicle Spy, choose **Tools > Options**. On the **Spy Networks** tab, select **Use PC Ethernet interface**, click **OK**, and let Vehicle Spy restart.
+4. Choose **Measurement > Instruments** and click the plus button to add an instrument (Figure 1).
+5. Enter a name, choose **Ethernet** as the **Interface**, and enter the **Address** and **Port**.
+6. On the [Logon screen](../main-menu-file/the-logon-screen.md), select the PC network interface that the instrument is connected to. Then start Vehicle Spy.
+7. Choose **Spy Networks > TCP/IP** and check that the connection to the instrument is **ESTABLISHED**.
+8. In the Instruments view, click **Test Connection**.
 
-This is a Table view that enables the user to add their own instrument in the Instrument Editor (Similar to adding messages into Messages Editor).&#x20;
-
-Currently, 804 supports Ethernet and RS232 Interface to communicate with Instrument. Here is the PC Setup to get either of them working.
-
-**Setup to use Instrument via Ethernet Cable:**
-
-1. Connect the Instrument to the PC (where VSPY is installed) via RJ45 Ethernet cable.
-2. Switch on the Instrument, Find the IP and Port details of that Instrument from the Instrument Panel and the procedure to find it from the panel is manufacturer specific.
-3. Once you have the details, Launch Vehicle Spy, Go to Tools -> Options -> Enable “Use PC Ethernet Interface” -> OK -> Restart VSPY.
-4. Goto VSPY -> Measurements -> Instruments -> Click on “+” to add a new Instrument as shown in the Figure 1.Choose Ethernet as Interface.
-5. Goto Logon screen -> Choose the right network interface where the Instrument is connected and go online using any ICS hardware (like VCAN3,FIRE,FIRE2,RADGALAXY,VCAN4’s,etc.,). Please note that hardware is being used here only for licensing purpose but not for any Instrument communication at this point.
-6. Once online, goto Spy Networks -> TCP/IP. Make sure the connection is established with the Instrument IP Address. You will also see the error in VSPY after few minutes of connection establishment failure.
-7. If connection state is established, goto Instruments View and click on Test Connection button as shown in the Figure 1.
-8. If the setup is fine, Instrument name should be seen from the Instrument as a response. Else, there will be a error dialog displaying the connection failure as shown in the Figure 2.&#x20;
-
-**Figure 1: Instruments Editor in Vehicle Spy (VSPY -> Measurement -> Instruments)**&#x20;
-
-* Key - Automatic entry on adding new row
-* Instrument Name - Instrument Name or Manufacturer name
-* Interface - RS232/Ethernet
-* IP Address - IP Address for Ethernet interface, GPIB address for GPIB
-* Port - Port number for RS232 or TCP&#x20;
-* Test Connection - Button to implicit connectivity test and if it is successful, Instrument name will be displayed to the user. Otherwise, Connection error will be displayed
+If the connection works, Vehicle Spy shows the identification that the instrument sends back. If the instrument does not answer, it shows a connection error. If Vehicle Spy cannot connect to the address and port, the error is listed in the Problem Log (Figure 2).
 
 <div data-full-width="false"><figure><img src="../../.gitbook/assets/image-000.jpg" alt="Configuring Ethernet Instruments from Vehicle Spy - Connection success"><figcaption><p>Figure 1: Configuring Ethernet Instruments from Vehicle Spy - Connection success</p></figcaption></figure></div>
 
 <figure><img src="../../.gitbook/assets/image-001.jpg" alt="Configuring Ethernet Instruments from Vehicle Spy - Connection Failure"><figcaption><p>Figure 2: Configuring Ethernet Instruments from Vehicle Spy - Connection Failure</p></figcaption></figure>
 
-**Messages View: (Vehicle Spy -> Spy Networks -> Messages) -> 804.xx**&#x20;
-
-For Ethernet based Instruments, we can view the Commands/Responses in Messages View as shown in the below Figure 3.
+The [Messages view](../main-menu-spy-networks/messages-view/) shows the commands and responses of Ethernet instruments (Figure 3).
 
 <figure><img src="../../.gitbook/assets/image-002.jpg" alt="Messages View displaying the commands sent to the Instrument"><figcaption><p>Figure 3: Messages View displaying the commands sent to the Instrument</p></figcaption></figure>
 
-**Setup to use Instrument via Serial Cable:** (USB to RS232 converter)
+### Connect an RS232 Instrument
 
-1. Connect the Instrument to the PC (where VSPY is installed) where the USB side is attached to PC USB port and RS232 side is connected to the Instrument.
-2. Switch on the Instrument, Check in Device Manager to see the COM Port corresponding to the Instrument. For example COM44 (44 is the port number to be used in Vehicle Spy)
-3. Once you have the port details, Launch Vehicle Spy, Goto VSPY -> Measurements -> Instruments -> Click on “+” to add a new Instrument as shown in the Figure 4. Choose RS232 as Interface.
-4. Go online using any ICS hardware (like VCAN3,FIRE,FIRE2,RADGALAXY,VCAN4’s,etc.,). Please note that hardware is being used here only for licensing purpose but not for any Instrument communication at this point.
-5. Once online, click on Test Connection button as shown in the Figure 4.
-6. If the setup is fine, Instrument name should be seen from the Instrument as a response. Else, there will be a error dialog displaying the connection failure as shown in the Figure 5.
+1. Connect the instrument to the PC, for example with a USB to RS232 converter, and switch it on.
+2. In the Windows Device Manager, find the COM port of the instrument. For COM44, the port number is 44.
+3. In Vehicle Spy, choose **Measurement > Instruments** and click the plus button to add an instrument (Figure 4).
+4. Enter a name, choose **RS232** as the **Interface**, and enter the port number in **Port**.
+5. Click **Edit...** in the **Settings** column and match the settings to the instrument. See [Instrument Settings](instruments.md#instrument-settings).
+6. Start Vehicle Spy and click **Test Connection**.
+
+If the connection works, Vehicle Spy shows the identification that the instrument sends back. If the instrument does not answer, it shows a connection error (Figure 5).
 
 <div data-full-width="false"><figure><img src="../../.gitbook/assets/image-003.jpg" alt="RS232 Instrument setup - Connection success"><figcaption><p>Figure 4: RS232 Instrument setup - Connection success</p></figcaption></figure></div>
 
 <figure><img src="../../.gitbook/assets/image-004.jpg" alt="Figure 5: RS232 Instrument setup - Connection Failure"><figcaption><p>Figure 5: RS232 Instrument setup - Connection Failure</p></figcaption></figure>
 
-**Function Blocks View: (Vehicle Spy -> Scripting and Automation -> Function Blocks) -> 804.xx**
+### Instruments View Columns
 
-New Step Command called “Instrument Action” will be created in order to send commands to the instrument.
+* **Index:** The key of the instrument. Vehicle Spy fills it in.
+* **Instrument Name:** A name for the instrument. The [Instrument Database](instruments.md#instrument-database) uses it to find the commands for this instrument.
+* **Interface:** **Ethernet** or **RS232**.
+* **Settings:** Click **Edit...** to open the settings for the interface.
+* **Address:** The IP address of an Ethernet instrument. RS232 instruments do not use it.
+* **Port:** The TCP port number for Ethernet, or the COM port number for RS232.
+* **Test:** Click **Test Connection** to ask the instrument for its identification. Vehicle Spy must be running.
 
-1. Option available to manually enter the commands for simple tests. Refer Figure 6 below.
-2. Option to use to choose the commands from Instrument DB for complex tests . Refer the “Instrument Database” section of this document.
+### Send Commands from a Function Block
+
+Use the **Instrument Action** command in a script type function block to send commands to an instrument (Figure 6).
 
 <figure><img src="../../.gitbook/assets/image-005.jpg" alt="Instrument Action FB command in Vehicle Spy"><figcaption><p>Figure 6: “Instrument Action” FB command in Vehicle Spy</p></figcaption></figure>
 
-**Setup Instrument Action FB Command:**
+1. Add a step to the script and choose **Instrument Action** as its command.
+2. Open the value of the step to show the Setup Instrument Action dialog (Figure 7).
+3. Choose the **Instrument Name**. The list shows the instruments from the Instruments view.
+4. Choose what to send:
+   * **Single Command:** Type the command, or choose one from the Instrument Database.
+   * **Multiple Commands:** Click **Read from File...** and choose a text file with one command on each line (Figure 8).
+5. For a single command that returns a response, choose an [Application Signal](../main-menu-scripting-and-automation/application-signals/) in **Assign Result to Application Signal (Optional)**. You can then show the result on a Graphical Panel. Leave it blank if the command has no response.
+6. Click **OK**.
 
 <figure><img src="../../.gitbook/assets/image-006.jpg" alt="Setup Function Block for Instrument Action"><figcaption><p>Figure 7: Setup Function Block for Instrument Action</p></figcaption></figure>
 
-**Instrument Name**&#x20;
-
-&#x20;               This will be listed from the Instrument Editor and available for users to just select their Instrument in this view.&#x20;
-
-**Enter Command/Filename**
-
-&#x20;          ❖ Single Command: - Manually Type the exact command in the text box / Choose commands from Instrument DB.&#x20;
-
-&#x20;          ❖ Multiple Commands  - User can import a text file which has list of SCPI Commands in it&#x20;
-
-**Assign Result to Application Signal in case of Single command (Optional - Leave it blank if the command has no response)**&#x20;
-
-&#x20;          ❖ If the command is going to have a response from instrument, then User can choose to store the result in the Application signal which can then be displayed in Graphical Panels. This option is available only for Single Command case.
-
-**Add Step**&#x20;
-
-&#x20;         ❖ Clicking this button will add the command to the Function block with all the user provided details.&#x20;
-
-_Note: User can use Instrument Database while choosing Single Command option. This will enable one to just choose the command from database instead of typing it in the FB Window. Please refer “Instrument Database” section of this document_
-
-**Multiple Commands - Usage Instructions:**&#x20;
-
-This option is especially useful if one has list of commands to be executed either as an init sequence or Waveform Configuration or Waveform Trigger operation. This helps the user to have these list of commands to be reused between multiple Vehicle Spy setups.
+A command file is useful for longer sequences, such as setting up an instrument or a waveform. You can use the same file in several Vehicle Spy setups.
 
 <figure><img src="../../.gitbook/assets/image-007.jpg" alt="Multiple Commands Usage"><figcaption><p>Figure 8: Multiple Commands Usage</p></figcaption></figure>
 
-**Instrument Database: -> 804.xx**
+### Instrument Database
 
-1. Add the command details in to the database by invoking the database from Measurement -> Instruments -> Instrument Database
+The Instrument Database holds commands with easy names, so you do not need to type them in each function block step. To open it, click the database button in the Instruments view or in the Setup Instrument Action dialog (Figure 9).
 
 <figure><img src="../../.gitbook/assets/image-008.jpg" alt="Instrument Database"><figcaption><p>Figure 9: Instrument Database</p></figcaption></figure>
 
-**Fields and its explanation: (with Example command)**&#x20;
+Each row is one command:
 
-**Index** – Read only auto generated index
+* **Index:** The number of the entry. Vehicle Spy fills it in.
+* **Instrument Type:** For example, Power Supply.
+* **Instrument Name:** For example, N7971A. Use the same name as in the Instruments view.
+* **Command Name:** The name to show in the command list, for example, Identify.
+* **Command String:** The command to send, for example, \*IDN?
+* **Command Response:** A note about what the instrument sends back.
+* **Application Signal:** The Application Signal that belongs to this command.
 
-**Instrument type:** For example, power supply&#x20;
+Use the buttons at the top to add or remove an entry, open a database, save the database, or start a blank one. **Load default database** opens InstrumentDatabase.xml from your [data directory](../main-menu-file/data-directory.md). You can add your own commands and save the database as an XML file with a different name.
 
-**Instrument Name:** For example, N7971A => Instrument name should match the one in Instruments editor&#x20;
+Your setup remembers which database is loaded. If you save the setup as a .vs3zip file, the database is included.
 
-**Command name:** Identify instrument&#x20;
+To use a command, open the Setup Instrument Action dialog, choose the instrument, and choose a command name from the **Single Command** list (Figure 10). The step then sends the command string of that entry.
 
-**Command String:** \*IDN?&#x20;
-
-**Command response:** Instrument name with model number&#x20;
-
-This DB will be created/Saved as XML file and by default it will be opened/stored from/to Default data directory. There is an option “Load default database” which will be provided by Intrepid for all the users which will have basic commands that is supposed to work with all kinds of SCPI instruments. User can use this as “model” to add more commands to his DB. There is an option to Import DB, Add Entries, Delete Entries and then Export DB.&#x20;
-
-Note: When you write FB Scripts for instrument control, FB Step command has an option to choose the instrument (instrument name), Once User chooses the instrument name, existing commands for that instrument will be fetched from the currently loaded DB which matches that instrument name.&#x20;
-
-Note: When you open VSPY for first time, no DB exists. However, you can load the default one by clicking “Load default database” before start writing the FB Scripts. You can edit or add to the default database and export it to a different name.&#x20;
-
-VS3 will remember the currently used DB when you open it next time.
-
-VS3ZIP will include the DB file as part of the package and use it whenever opened next time.
-
-FB window single command will list all the commands for the current instrument name from the loaded database.
+With **Show Commands for the selected Instrument** selected, the list shows only the commands for the chosen instrument. Clear it to see every command in the database.
 
 <figure><img src="../../.gitbook/assets/image-009.jpg" alt="Choosing commands from Instrument Database"><figcaption><p>Figure 10: Choosing commands from Instrument Database</p></figcaption></figure>
 
-“N7971A” is the instrument name in Instruments Editor as well as in the Instrument database.
+### Instrument Settings
 
-Hence, in FB Script, when user chooses the Instrument as “N7971A” , Commands will be loaded from DB for that instrument. These are going to be command names. When user selects it, Command string corresponding to that Command name will be used in the FB Step command.&#x20;
+Click **Edit...** in the **Settings** column to open these settings.
 
-User can opt to see all the commands in the Database irrespective of the instrument name by Unchecking the check box “Show commands for the selected Instrument”
+RS232 instruments (Figure 11):
 
-**Instrument Settings:-> 804.xx**
-
-RS232 Instrument Settings:
+* **Baud Rate**, **Data Bits**, **Parity**, and **Stop Bits:** Use the same values as on the instrument.
+* **Flow Control:** Not supported.
+* **Command Termination:** The characters that Vehicle Spy adds to the end of each command. Choose what the instrument expects. The default is \<CR>\<LF>.
+* **Response Termination:** Fixed. RS232 responses must end with a line feed (\<LF>).
+* **Default Timeout:** How long to wait for a response, from 1 ms to 3000 ms.
 
 <figure><img src="../../.gitbook/assets/image-010.jpg" alt="RS232 Instrument settings"><figcaption><p>Figure 11: RS232 Instrument settings</p></figcaption></figure>
 
-* Baud rate/Data Bits/Parity/Stop Bits/Flow Control : These are the instrument settings which can be changed in the Instrument Panel and VSPY. <mark style="color:red;">Flow control settings are not supported yet</mark>.&#x20;
-* Command Termination: Most of the RS232 Instruments needs the commands to be terminated with . This can be set to a different value as per the Instrument requirement.
-* <mark style="color:red;">Response Termination: Not supported yet.</mark> If Instrument allows this to be controlled from the Instrument Panel, then it will be supported.
-* Default timeout: Timeout Value in ms to wait for Instrument response
-
-Ethernet Instrument Settings:
+Ethernet instruments have only **Command Termination**, **Response Termination**, and **Default Timeout** (Figure 12).
 
 <figure><img src="../../.gitbook/assets/image-011.jpg" alt="Ethernet Instrument settings"><figcaption><p>Figure 12: Ethernet Instrument settings</p></figcaption></figure>
-
-* Command Termination: Most of the Ethernet Instruments needs the commands to be terminated with or . This can be set to a different value as per the Instrument requirement.
-* <mark style="color:red;">Response Termination: Not supported yet.</mark> If Instrument allows this to be controlled from the Instrument Panel, then it will be supported.
-* Default timeout: Timeout Value in ms to wait for Instrument response

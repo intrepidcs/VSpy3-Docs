@@ -1,13 +1,15 @@
 # GM CGI Bus
 
-GM CGI Bus view is used for viewing CGI display data in Vehicle Spy. This view consists of 3 tabs. The first tab, Screen, is shown in Figure 1. This is the tab shows the image encoded in the selected message.
+Use the GM CGI Bus view to see CGI display data in Vehicle Spy. To open it, choose **GM > GM CGI**. It needs a Professional license. The GM menu appears when **General Motors** is selected on the [Spy Networks tab](../main-menu-tools/tools-options/options-spy-networks-tab/) of **Tools > Options**.
+
+The view has three tabs. The **Screen** tab (Figure 1) shows the image from the selected message while Vehicle Spy is running.
 
 ![Figure 1: GM CGI Bus Screen](../../.gitbook/assets/CGIScreen.gif)
 
-The Setup tab (Figure 2) is where the CGI message with Screen data is selected. This message must be defined in the receive table of the [Messages Editor](../main-menu-spy-networks/message-editor/). The next option to setup is the size of the screen. The Width and Height are entered in the Screen Size and is entered in Pixel units.
+On the **Setup** tab (Figure 2), select the message that carries the screen data. This message must be in the receive table of the [Messages Editor](../main-menu-spy-networks/message-editor/). If you add the message while this view is open, click **Refresh** to update the list. Then enter the **Width** of the screen in pixels.
 
 ![Figure 2: GM CGI Bus Setup](../../.gitbook/assets/CGISetup.gif)
 
-The last tab, Message Details (Figure 3), shows the start row and pixel count of the incoming graphic.
+The **Message Details** tab (Figure 3) shows the first row number and the pixel data length of the incoming graphic.
 
 ![Figure 3: GM CGI Bus Message Details](../../.gitbook/assets/CGIMessageDetail.gif)
