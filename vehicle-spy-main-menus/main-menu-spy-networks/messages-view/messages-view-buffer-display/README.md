@@ -8,11 +8,11 @@ On the far left side is a [buffer progress display](buffer-progress-display.md) 
 
 The following icons indicate data defined in the [Messages Editor](../../message-editor/messages-editor-overview.md):
 
-![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/MysteryMsgIcon.gif) Unknown message that is not defined.\
-![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/RxMsgIcon.gif) Receive message.\
-![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/TxMsgIcon.gif) Transmit message.\
-![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/DBaseMsgIcon.gif) [Database](../../../main-menu-setup/network-databases.md) message.\
-![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/DefinedSignalIcon.gif) Defined signal.
+![](../../../../.gitbook/assets/spymsgicon-unknown.png) Unknown message that is not defined.\
+![](../../../../.gitbook/assets/spymsgicon-receive.png) Receive message.\
+![](../../../../.gitbook/assets/spymsgicon-transmit.png) Transmit message.\
+![](../../../../.gitbook/assets/spymsgicon-database.png) [Database](../../../main-menu-setup/network-databases.md) message.\
+![](../../../../.gitbook/assets/spymsgicon-signal.png) Defined signal. The color of the icon depends on the type of message.
 
 Messages that contain PDUs have their own icon.
 
