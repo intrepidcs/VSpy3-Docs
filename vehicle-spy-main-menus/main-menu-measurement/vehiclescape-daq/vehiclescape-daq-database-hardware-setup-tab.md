@@ -8,7 +8,9 @@ The layout of the Database/Hardware Tab can be seen in Figure 1.
 
 ### DAQ Name
 
-Near the top of this tab you will find the **DAQ Name** field, where you can enter a custom name for the set of VehicleScape DAQ parameters you are defining (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smOne.gif)). This allows you to easily reference the DAQ setup in other places, such as the [Expression Builder](../../../shared-features-in-vehicle-spy/shared-features-expression-builder.md). It also is the means by which you can switch among multiple VehicleScape setups using the drop-down list at the top right of the window (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smTwo.gif)). Note that this is also where the Auto Start PC DAQ option is. With the checkbox checked, the VehicleScapeDAQ will start when VSpy goes online (With Transmit, Monitor, or Simulation). If other diagnostics are required, formple, reading Diagnostic Trouble Code (DTCs) it is suggested this box be unchecked. This box should be unchecked if the Function Blocks are to be used to control the DAQ.
+Near the top of this tab you will find the **DAQ Name** field, where you can enter a custom name for the set of VehicleScape DAQ parameters you are defining (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smOne.gif)). This allows you to easily reference the DAQ setup in other places, such as the [Expression Builder](../../../shared-features-in-vehicle-spy/shared-features-expression-builder.md). It also is the means by which you can switch among multiple VehicleScape setups using the drop-down list at the top right of the window (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smTwo.gif)).
+
+The **Auto Start PC DAQ** checkbox is next to this list. When it is checked, the DAQ starts as soon as Vehicle Spy goes online. If you need other diagnostics, for example reading Diagnostic Trouble Codes (DTCs), we suggest that you uncheck this box. Also uncheck it if you use [function blocks](../../main-menu-scripting-and-automation/function-blocks/) to control the DAQ.
 
 ### Hardware Setup
 
@@ -20,7 +22,7 @@ Most of this area consists of various options for defining platforms and databas
 
 ### Current Platform
 
-VehicleScape DAQ is very database-dependent, so selecting the correct platform is important. If the database is incorrect or does not exist yet, this section will let you correct it. To change the platforms in the list, click the **Setup Platforms** button (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smFour.gif)) and use the dialog options.
+VehicleScape DAQ is very database-dependent, so selecting the correct platform is important. If the database is incorrect or does not exist yet, this section will let you correct it. Pick a platform from the **Current Platform** list. To change the platforms in the list, click the **Setup Platforms...** button (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smFour.gif)). In the dialog you can add, rename, copy or remove platforms, and then click **Select** to load the highlighted one. This button is available only while Vehicle Spy is offline.
 
 ### Network Databases
 
@@ -28,11 +30,15 @@ This section permits setup of [network databases](../../main-menu-setup/network-
 
 ### Diagnostic Databases
 
-The diagnostic files for this platform are listed here. Click the **Load ODX, MDX/GDX, or A2L files** button (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smSix.gif)) to open [ECUs View](../../main-menu-setup/ecus-view/), where new diagnostic database files can be loaded.
+The diagnostic files for this platform are listed here. Click the **Load ODX, MDX/GDX or A2L files** button (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smSix.gif)) to open [ECUs View](../../main-menu-setup/ecus-view/), where new diagnostic database files can be loaded.
+
+Right-click a file in the list for two more commands. **Reload A2L** imports a new version of an A2L file into the same ECU. **Remove from list** removes the entry from the list; the file itself is not deleted. These commands are not available for an A2L file of an ECU that uses EPKs.
 
 ### MEP Databases
 
-Configured A2L files for XCP or CCP are listed here. If any files are missing or require updating, click the **Load A2L files for CCP/XCP** button (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smSeven.gif)) to open [MEP Setup](../mep-xcp-ccp-memory-edit-protocol/) view to fix them.
+Configured A2L files for XCP or CCP are listed here. If any files are missing or require updating, click the **Load A2L files for CCP/XCP** button (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smSeven.gif)) to open [MEP Setup](../mep-xcp-ccp-memory-edit-protocol/) view to fix them. MEP needs Vehicle Spy Professional or higher.
+
+The **Reload A2L** and **Remove from list** commands are available in the right-click menu of this list too.
 
 ### Extract and Export
 

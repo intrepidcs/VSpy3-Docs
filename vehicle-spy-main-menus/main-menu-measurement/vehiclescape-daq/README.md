@@ -4,7 +4,9 @@ VehicleScape DAQ is a signal data acquisition tool that integrates diagnostics w
 
 VehicleScape DAQ can create [Standalone Logging](vehiclescape-daq-standalone-logging-tab/) scripts to let hardware from Intrepid Control Systems collect data while disconnected from a computer. Standalone Logging requires ICS hardware that supports an SD card and [CoreMini](../../main-menu-tools/utilities-coremini-console/) scripting.
 
-This feature includes a number of controls and options, which are split across six regions for your convenience. These are accessed via tabs found below the main Vehicle Spy window tabs (Figure 1).
+To open it, select **VehicleScape DAQ** from the **Measurement** menu. VehicleScape DAQ needs Vehicle Spy Basic or higher. PC logging needs Vehicle Spy Professional or higher.
+
+This feature includes a number of controls and options, which are split across six regions for your convenience. These are accessed via tabs at the top of the VehicleScape DAQ view (Figure 1).
 
 The tabs are generally used in order from left to right. A typical work flow might begin with setting up databases, then selecting channels to log, and then generating a script for hardware to run by itself.
 
@@ -23,6 +25,8 @@ A description of each of the VehicleScape DAQ tabs, along with links to pages ex
 | [Gateway](vehiclescape-daq-gateway.md)                                     | Configure a gateway to transmit signals to another network.             |
 | [Online](vehiclescape-daq-online-tab.md)                                   | Go online with Vehicle Spy to use PC Logging or a defined gateway.      |
 
-Multiple VehicleScape DAQ configurations can be created within a Vehicle Spy setup. To add a new DAQ configuration, use the ![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/daq_add_button.gif) button near the top right corner of the window; to remove one, use the ![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/daq_delete_button.gif) button. Select from among the currently-defined configurations using the drop-down list found in the same area (Figure 2).
+Multiple VehicleScape DAQ configurations can be created within a Vehicle Spy setup. To add a new DAQ configuration, use the ![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/daq_add_button.gif) button near the top right corner of the window; to remove one, use the ![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/daq_delete_button.gif) button. Select from among the currently-defined configurations using the drop-down list found in the same area (Figure 2). You can remove a configuration only while Vehicle Spy is offline, and at least one always remains.
 
-![Figure 1: Controls for adding, removing and selecting DAQ setups.](../../../.gitbook/assets/daq_selection.gif)
+Only one DAQ configuration runs on the PC at a time. When you add a configuration or select one from the list, Vehicle Spy turns on **Auto Start PC DAQ** for it and turns it off for the others. While a configuration is running, the list shows **(ACTIVE)** after its name.
+
+![Figure 2: Controls for adding, removing and selecting DAQ setups.](../../../.gitbook/assets/daq_selection.gif)
