@@ -16,9 +16,9 @@ Choose where to save the file and what to call it:
 
 Then set the options you need:
 
-* **Append date & time** - Adds the current date and time to the end of the file name. Keep this option on to avoid replacing an earlier file. Vehicle Spy does not ask before it replaces an existing .VSB, .VSEB, or .ZIP file.
+* **Append date & time** - Adds the current date and time to the end of the file name.
 * **Save signals** - Includes decoded signal values in the file. The file is larger, but a database is not needed later to decode it. This option is only available for .CSV files.
-* **Save as zip** - Saves a compressed .ZIP file that contains the buffer file. This option has no effect for .MDF files. Do not use it together with **Encryption**.
+* **Save as zip** - Saves a compressed .ZIP file that contains the buffer file.
 * **Comments** - A text note that is stored in the file. A note can remind you later where the data came from or why it was saved. Comments are only available for .CSV files.
 * **Encryption** - Protects the file with a password. Type the same password in **Password** and **Confirm password**. The file is then saved as an encrypted .VSEB file. Leave both fields empty to save a normal .VSB file. Encryption is only available for the Vehicle Spy Binary file type.
 
