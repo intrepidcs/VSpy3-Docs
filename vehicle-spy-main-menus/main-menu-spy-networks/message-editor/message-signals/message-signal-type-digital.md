@@ -6,4 +6,6 @@ Setup a digital signal (1/0, on/off, true/false, etc) by setting the [Signal Typ
 
 The Start [Bit Position or Byte:Bit](understanding-bit-and-byte-bit-positions.md) identifies where the signal is in the message. The signal position can also be changed by just dragging the blue bit around in the [Signals in Message](./) area. Digital signals are always 1 bit long, so the Length is always fixed at this value.
 
-The signal's [Format](message-signal-format-and-units.md) is selected from a pulldown list at the bottom of the dialog. If the list does not have the format desired (such as Right/Left), type in desired format that corresponds with binary 1/0.
+The signal's [Format](message-signal-format-and-units.md) is selected from a pulldown list at the bottom of the dialog. If the list does not have the format desired (such as Right/Left), type in the desired format that corresponds with binary 1/0. Enter the text for 1 first, then a slash, and then the text for 0. Vehicle Spy adds the new format to the list.
+
+The Advanced and ECUs tabs work the same way as they do for [analog signals](message-signal-type-analog.md#advanced-tab), but the J1939 settings are not available.
