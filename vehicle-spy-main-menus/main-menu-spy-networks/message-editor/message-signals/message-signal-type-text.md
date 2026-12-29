@@ -1,8 +1,14 @@
 # Message Signal Type Text
 
-Setup an ASCII text signal by setting the [Signal Type](message-signal-type.md) pulldown to **Text** in the Edit Signal dialog (Figure 1). Use the dialog to select the Start Byte and Length of the signal in the message.
+Setup a text signal by setting the [Signal Type](message-signal-type.md) pulldown to **Text** in the Edit Signal dialog (Figure 1). Use the dialog to select the Raw Value Type, Start Byte, and Length of the signal in the message.
 
-Some limits are placed on this dialog to help prevent mistakes. The Text signal position is byte aligned, so the Bit Position field is disabled. The Text signal length is a multiple of 8 bits, so the Bits Length pulldown list is limited to those choices.
+The **Raw Value Type** sets how Vehicle Spy shows the bytes:
+
+* **ASCII** - one byte is one character. Bytes outside the range $20 to $7E are shown as dots.
+* **UTF-16** - two bytes are one character. Select the byte order that the message uses.
+* **Hex** - the bytes are shown as a hexadecimal number that starts with 0x.
+
+Some limits are placed on this dialog to help prevent mistakes. The Text signal position is byte aligned, so the Bit Position field is disabled. The Text signal length is a multiple of 8 bits, so the Bits Length pulldown list is limited to those choices. Choose **Variable** if the text continues to the end of the message.
 
 ![Figure 1: Use the Edit Signal dialog to set the location of a text signal in a message.](../../../../.gitbook/assets/spyindecodetext.gif)
 
@@ -12,7 +18,7 @@ Table 1 is a lookup table to convert between ASCII character, decimal, and hexad
 
 **Table 1: ASCII Conversion Table**
 
-| Character Name        | Char | Dec | Hex | Character Name | Char | Dec |     |
+| Character Name        | Char | Dec | Hex | Character Name | Char | Dec | Hex |
 | --------------------- | ---- | --- | --- | -------------- | ---- | --- | --- |
 | Null                  | NUL  | 0   | $00 | At Sign        | @    | 64  | $40 |
 | Start of Heading      | SOH  | 1   | $01 | Capital A      | A    | 65  | $41 |
@@ -53,9 +59,9 @@ Table 1 is a lookup table to convert between ASCII character, decimal, and hexad
 | Dollar Sign           | $    | 36  | $24 | Lower-case D   | d    | 100 | $64 |
 | Percent Sign          | %    | 37  | $25 | Lower-case E   | e    | 101 | $65 |
 | Ampersand             | &    | 38  | $26 | Lower-case F   | f    | 102 | $66 |
-| Single Quote          | �    | 39  | $27 | Lower-case G   | g    | 103 | $67 |
+| Single Quote          | '    | 39  | $27 | Lower-case G   | g    | 103 | $67 |
 | Left Parenthesis      | (    | 40  | $28 | Lower-case H   | h    | 104 | $68 |
-| Right Parenthesis     | )    | 41  | $29 | Lower-case I   | I    | 105 | $69 |
+| Right Parenthesis     | )    | 41  | $29 | Lower-case I   | i    | 105 | $69 |
 | Asterisk              | \*   | 42  | $2A | Lower-case J   | j    | 106 | $6A |
 | Plus Sign             | +    | 43  | $2B | Lower-case K   | k    | 107 | $6B |
 | Comma                 | ,    | 44  | $2C | Lower-case L   | l    | 108 | $6C |
@@ -77,6 +83,6 @@ Table 1 is a lookup table to convert between ASCII character, decimal, and hexad
 | Less-Than Sign        | <    | 60  | $3C | Vertical Bar   | \|   | 124 | $7C |
 | Equals Sign           | =    | 61  | $3D | Right Brace    | }    | 125 | $7D |
 | Greater-Than Sign     | >    | 62  | $3E | Tilde          | \~   | 126 | $7E |
-| Question Mark         | ?    | 63  | $3F | Delete         | DEL  | 12  | $7F |
+| Question Mark         | ?    | 63  | $3F | Delete         | DEL  | 127 | $7F |
 
 ***
