@@ -4,7 +4,7 @@ Setup [Messages view](../) by clicking the **Setup ...** button (Figure 1) in th
 
 ![Figure 1: Press the Setup button to open a setup dialog.](../../../../.gitbook/assets/spymintorsetup1.gif)
 
-The setup dialog (Figure 2) is divided into an area labeled **General**, as well as a tabbed area with four tabs: **Column Setup**, **Custom Dissectors**, **Fonts and Colors**, and **Display**.
+The setup dialog (Figure 2) is divided into an area labeled **General**, as well as a tabbed area with three tabs: **Column Setup**, **Custom Dissectors**, and **Fonts and Colors**.
 
 Click **OK** to keep your changes. Click **Cancel** to undo every change made since the dialog was opened.
 
@@ -42,7 +42,3 @@ Here you can change the font used for the messages view, as well as the default 
 * **Highlight bar color:** The default color for the highlight bar in the messages view.
 
 ![Figure 3: The Fonts and Colors tab in the Messages View Setup](../../../../.gitbook/assets/spymintorsetup3.png)
-
-### Display Tab
-
-**Show the complete ISO15765 message in the DataBytes column** controls how multi-frame ISO15765 messages are shown. When it is enabled, the DataBytes column shows the data from the reassembled message, up to the first 280 bytes. The Len column shows the full length of the message. When it is disabled, the DataBytes column shows only the bytes of the last frame of the message, and the Len column shows the length of that frame. This option is enabled by default.
