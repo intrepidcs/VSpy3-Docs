@@ -4,7 +4,7 @@ In the [Messages view](../), clicking on icons located just left of the main dis
 
 ### Message Task Menu
 
-Click on a received message icon (![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/RxMsgIcon.gif)) to see the menu shown in **Figure 1**. A received message is one that has matched a row on the Receive table in the [Messages Editor](../../message-editor/). A [database](../../../main-menu-setup/network-databases.md) message is one that has matched a row on the Database table in the [Messages Editor](../../message-editor/). Similar menu selections will appear by clicking on the icons for database messages (![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/DBaseMsgIcon.gif)), transmit messages (![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/TxMsgIcon.gif)), or any undefined mystery messages (![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/MysteryMsgIcon.gif)).
+Click on a received message icon (![](../../../../.gitbook/assets/spymsgicon-receive.png)) to see the menu shown in **Figure 1**. A received message is one that has matched a row on the Receive table in the [Messages Editor](../../message-editor/). A [database](../../../main-menu-setup/network-databases.md) message is one that has matched a row on the Database table in the [Messages Editor](../../message-editor/). Similar menu selections will appear by clicking on the icons for database messages (![](../../../../.gitbook/assets/spymsgicon-database.png)), transmit messages (![](../../../../.gitbook/assets/spymsgicon-transmit.png)), or any undefined mystery messages (![](../../../../.gitbook/assets/spymsgicon-unknown.png)).
 
 ![Figure 1: The message task menu is opened by clicking on message icons in Messages view.](../../../../.gitbook/assets/spysellmsg1.gif)
 
@@ -22,7 +22,7 @@ The message task menu selections are straightforward. The menu only shows the se
 
 ### Signal Task Menu
 
-Click on a signal icon (![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/DefinedSignalIcon.gif)) to see the menu shown in Figure 2. Here is a summary of the signal task menu selections:
+Click on a signal icon (![](../../../../.gitbook/assets/spymsgicon-signal.png)) to see the menu shown in Figure 2. Here is a summary of the signal task menu selections:
 
 * Plot Signal in Signal Plot - opens the [Signal Plot](../../../main-menu-measurement/signal-views/signal-plot.md) view with the signal added to the y-axis.
 * Monitor Signal - opens the [Signal List](../../../main-menu-measurement/signal-views/signal-list.md) view with the signal added in the list.
