@@ -12,7 +12,7 @@ The top of the Problem Log shows the most recent problem. Click a problem in the
 
 * **Hide All Problems** - hides the list. Click it again to show the list.
 * **Clear Problem Log** - clears the log and closes it.
-* **Clear on Start** - clears the log each time Vehicle Spy goes [online](../../basic-operation-of-vehicle-spy/running-and-stopping.md). This is on each time you open Vehicle Spy. Your choice is not saved, and working in VehicleScape can turn it off.
+* **Clear on Start** - clears the log each time Vehicle Spy goes [online](../../basic-operation-of-vehicle-spy/running-and-stopping.md). This is on each time you open Vehicle Spy.
 * **Copy to Clipboard** - copies all of the listed problems. You can paste them into an email, text file, or spreadsheet, for example when you contact support. Check the text before you share it, because it can include file names and folder names.
 
 The list shows up to 255 problems. Clear the log to see newer ones. The list has these columns:
