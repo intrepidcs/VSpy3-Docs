@@ -4,7 +4,7 @@ The DTC (Diagnostic Trouble Code) format is an automotive industry standard. The
 
 By setting up the [Signal Type](message-signal-type.md) pulldown to **DTC** in the Edit Signal dialog (Figure 1), a DTC signal will be setup. Just select the Start byte where the DTC is located in the message and that's it!
 
-Some limits are placed on the dialog to help avoid mistakes. DTC signals are byte aligned, so the Bit Position field is disabled. DTC signals are 2 bytes long, so the Length is already set to this value for you. To define the DTC further with a text description you can use a [DTC Database](../../../../shared-features-in-vehicle-spy/shared-features-dtc-database.md).
+Some limits are placed on the dialog to help avoid mistakes. DTC signals are byte aligned, so the Bit Position field is disabled. DTC signals are 2 bytes long, so the Length is already set to this value for you. Use the Advanced tab to give the signal a short name or to set up a multiplexed message. Use the ECUs tab to choose the ECUs that receive the signal. To define the DTC further with a text description you can use a [DTC Database](../../../../shared-features-in-vehicle-spy/shared-features-dtc-database.md).
 
 ![Figure 1: Use the Edit Signal dialog to define a DTC signal in a message by selecting its Start Byte location.](../../../../.gitbook/assets/spyindecodedtc.gif)
 
@@ -26,7 +26,7 @@ Bits 2 & 3 - defines first digit of DTC.\
 11 = 3
 
 Bits 4-7, 8-11, 12-15 - defines last 3 digits of DTC.\
-Uses Binary Coded Decimal (each group of 4 bits (nibble) = 0-9).
+Each group of 4 bits (nibble) is one hexadecimal digit, 0 to F.
 
 Table 1 illustrates an example of the translation between data bytes $92 $34 and DTC B1234.
 
