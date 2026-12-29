@@ -12,10 +12,10 @@ CoreMini logging supports the use of partitions on the SD card. Partitions split
 
 The table shows the size of each partition in bytes, and how many messages it can hold. The values are updated when the script compiles. If there are more than 8 divisions, the table has only one row, which shows the values for one partition.
 
-If there are 8 divisions or fewer, the table has a row for each division and shows which partition it uses. Divisions that show the same partition share it, so their data is not logged to different places. Check the table before you send the script.
+If there are 8 divisions or fewer, the table has a row for each division and shows which partition it uses.
 
 ### Select a Partition in a Script
 
 To choose the partition to log to, set **Logging Buffer Index** in a [Script Function block](../../main-menu-scripting-and-automation/function-blocks/function-blocks-types/script-type-function-block.md). It is in the [Expression Builder](../../../shared-features-in-vehicle-spy/shared-features-expression-builder.md) under Physical IO -> NeoVI FIRE Misc.
 
-Valid values are 0 to one less than the number of partitions. For example, if there are 8 partitions, the valid values are 0 to 7. If divisions share a partition, there are fewer partitions than divisions.
+Valid values are 0 to one less than the number of partitions. For example, if there are 8 partitions, the valid values are 0 to 7.
