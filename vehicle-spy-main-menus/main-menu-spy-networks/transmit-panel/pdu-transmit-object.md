@@ -12,10 +12,10 @@ The list (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smTw
 
 ![Figure 1: The PDUs tab of the Tx Panel.](../../../.gitbook/assets/spytxpanelpdus.png)
 
-**Tx** and **AutoTx** are set on the transmitter row; **Rate** is set on each PDU row. The columns are:
+**AutoTx** is set on the transmitter row; **Rate** is set on each PDU row. **Tx** works on both. The columns are:
 
 * **Description** - The transmitter's name, or the PDU's short name on the rows below it.
-* **Tx** - Click the checkbox on a transmitter row to send all of its PDUs once; the box clears itself afterwards. When **AutoTx** is **Periodic On/Off**, the checkbox instead turns periodic transmission on and off, and it is unchecked each time the setup is loaded. Vehicle Spy starts running if it is not already online.
+* **Tx** - Click the checkbox on a transmitter row to send all of its PDUs once; the box clears itself afterwards. When **AutoTx** is **Periodic On/Off**, the checkbox instead turns periodic transmission on and off, and it is unchecked each time the setup is loaded. Vehicle Spy starts running if it is not already online. Click the checkbox on a PDU row to send only that PDU once. On FlexRay, this sends the frame that the PDU is in, with all of its PDUs.
 * **AutoTx** - How the transmitter sends while Vehicle Spy is running:
   * **Periodic** - Each PDU is sent at its **Rate**.
   * **At Start** - All PDUs are sent once when Vehicle Spy starts running.
