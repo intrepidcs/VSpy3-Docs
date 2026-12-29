@@ -8,6 +8,4 @@ The current position in your buffer is shown as a black line. While Vehicle Spy 
 
 The gray level always counts every message, even when a [filter](../messages-view-filter-bar/) is on. The black line counts only the messages that pass the filter.
 
-When Vehicle Spy goes offline, the whole bar turns gray, even if the buffer was not full. The bar then represents only the messages that were collected.
-
 ![Figure 1: The Buffer Progress Display shows the status of the Messages buffer.](../../../../.gitbook/assets/spymonbuffprog.gif)
