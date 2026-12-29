@@ -17,7 +17,7 @@ The message task menu selections are straightforward. The menu only shows the se
 * Copy Data Bytes/RTC - copies the data bytes or the RTC clock time of the selected message to the Windows clipboard. **Copy Data Bytes as Hex Stream** copies the data bytes as one string of hexadecimal characters.
 * Edit Memo - adds a note to the message. The note is shown in the Memo/Notes [column](../messages-view-column-headers.md).
 * Save Grid Data - saves the messages in the view to a .CSV file, with the columns that are currently shown. This selection is available only while the view is [paused](../messages-view-top-toolbar/pause-messages-view.md).
-* Quick Transmit - takes the selected message and sends it out. It sends the most recently received data bytes for that message.
+* Quick Transmit - takes the selected message and sends it out.
 * Adjust Columns - switches to the column set that suits the protocol of the selected message. This also clears the column filters.
 
 ### Signal Task Menu

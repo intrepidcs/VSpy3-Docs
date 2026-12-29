@@ -32,11 +32,9 @@ While you type, Vehicle Spy may complete the entry with an item from the pulldow
 | **~** before an item | Only items that match the text exactly, including upper and lower case. | **~MS CAN $110** in the Description column shows only messages with exactly that description. |
 | **=** at the start | Messages for which an expression is true. Use **x** for the value in the column. | **=x > 0x110** in the ArbId/Header column shows IDs above 110 hexadecimal. |
 
-Type numbers the way they are shown in the column. For example, type IDs in hexadecimal when Hex Format is selected as the [data byte format](messages-view-bottom-toolbar/messages-view-data-byte-format.md). If you change the format, enter the number filters again.
+Type numbers the way they are shown in the column. For example, type IDs in hexadecimal when Hex Format is selected as the [data byte format](messages-view-bottom-toolbar/messages-view-data-byte-format.md).
 
 Numbers in an expression that starts with **=** are decimal. Put **0x** in front of a hexadecimal number.
-
-Vehicle Spy shows 29 bit CAN IDs with an **x** in front. Type the x too, for example **x18FEF100**. Ranges and expressions work only for 11 bit IDs.
 
 The Description, DataBytes, Network, and Node columns always treat an entry as text. When ASCII Format or a Unicode format is selected, all columns do.
 
