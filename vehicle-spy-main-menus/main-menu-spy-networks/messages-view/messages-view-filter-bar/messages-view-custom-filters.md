@@ -2,25 +2,40 @@
 
 ### Overview
 
-Custom filters are filters than can include user defined groups of Messages, ECUs, and [Networks](../../networks/). This group can then be included or excluded in the [Filter Bar](./). [Messages view](../) supports up to 99 custom filters.
+Custom filters are filters that can include user defined groups of Messages, ECUs, and [Networks](../../networks/). This group can then be included or excluded in the [Filter Bar](./). [Messages view](../) supports up to 1000 custom filters.
 
 ### Details
 
-Custom filters are located under the Messages category in the Filter Bar. By default, they are named Custom 1, Custom 2, and so on. Additional custom filters added by clicking the **Add** button at the top of the Filter Bar. To delete a custom filter, right click on it and select **Remove Message Filter**.
+Custom filters are located under the Messages category in the Filter Bar. By default, they are named Custom 1, Custom 2, and so on. Additional custom filters are added by clicking the **Add** button at the top of the Filter Bar. To delete a custom filter, right click on it and select **Remove Message Filter**.
 
 As with the other standard filters, clicking in the first column to the right of the filter name activates the filter (![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/chkFilter.gif)). Clicking in the second column to the right reverses the filter (![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/xFilter.gif)).
 
-Edit the filter by clicking the small gray box in the third column to the right of the custom filter title (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smOne.gif)). Clicking the box opens the Setup Filter dialog shown in **Figure 1**.
+Edit the filter by clicking the pen icon in the third column to the right of the custom filter title (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smOne.gif)). Clicking the icon opens the Setup Filter dialog shown in **Figure 1**.
 
-In the Setup Filter dialog, give the filter a custom name by typing in the **Name of Filter field** (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smFive.gif)). The name entered replaces the default name in the Filter Bar when returning to Messages view. Renaming a filter is especially useful when working with several filters.
+In the Setup Filter dialog, give the filter a custom name by typing in the **Name of filter** field (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smFive.gif)). The name entered replaces the default name in the Filter Bar when returning to Messages view. Renaming a filter is especially useful when working with several filters.
 
-Next, define the filter. The first step is to select a data source located just below the Name of Filter heading (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smTwo.gif)). They include: Rx Messages, Database, Tx Messages, Networks, ECUs, and Misc. Details about each data source can be found below in **Table 1**. When selecting a data source from the list, available items (messages, signals, etc.) will be shown in the central window in a tree (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smThree.gif)).
+Next, define the filter. The first step is to select a data source from the list on the left side of the dialog (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smTwo.gif)). They include: Rx Messages, Database, Tx Messages, Networks, ECUs, and Misc. Details about each data source can be found below in **Table 1**. When selecting a data source from the list, available items (messages, signals, etc.) will be shown in the central window in a tree (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smThree.gif)).
 
-To add an item to your filter, simply select it from the tree and press the **Add to Included List** button (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smFour.gif)) or the **Add to Excluded List** button. A filter can contain both included and excluded items. (Double clicking on an item in the tree will automatically add it to the Included Items list.) All items added to a filter will appear in either the Included Items or Excluded Items list. If an item is accidentally added, remove it by selecting the item and pressing the **Remove** button. Clear the entire filter by pressing the **Clear** button.
+Two controls above the tree help you find an item:
 
-When the filter is finished, press the **OK** button to automatically return to the Messages view. All that is left is to click in the green checkmark column and activate the filter!
+* **Sort by** groups the messages by **Networks** or by **Nodes**. It is available for Rx Messages, Database, and Tx Messages.
+* **Search** shows only the items that match the text you type. For messages, it checks the message name, the message ID, and the signal names. You can use the wildcards **\*** and **?**. The **Clear** button next to it empties the search. Search does not apply to Misc.
 
-![Figure 1: Building a Custom Filter for the Messages view.](../../../../.gitbook/assets/spyexample1.5.1.gif)
+To add items to your filter, select them in the tree and press the **Add To Included List** button (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smFour.gif)) or the **Add To Excluded List** button. You can also drag items from the tree to either list, or double click an item to add it to the **Included items** list. Selecting a signal adds the message that contains it.
+
+A filter can contain both included and excluded items, but an item can only be in one list at a time. Drag an item from one list to the other to move it. Excluded items are checked first, so a message that matches both lists is excluded. If the Included items list is empty, the filter matches every message that is not excluded.
+
+To remove an item, select it in its list and press the **Remove** button under that list. The **Clear** button under a list removes all of its items.
+
+### Adding an ECU
+
+When you add an [ECU](../../../main-menu-setup/ecus-view/), its messages are shown under it in two groups: **Transmitted** and **Received**. Either group is shown only if the ECU has messages of that kind. Clear the **Received** checkbox to move the messages the ECU receives to the other list. The checkbox is gray when only some of those messages are in the list.
+
+### Using the Filter
+
+When the filter is finished, press the **OK** button to return to the Messages view. Then click in the green checkmark column to activate the filter.
+
+![Figure 1: Building a Custom Filter for the Messages view.](../../../../.gitbook/assets/spymoncustomfilter.gif)
 
 **Table 1: Custom Filter Data Sources**
 
