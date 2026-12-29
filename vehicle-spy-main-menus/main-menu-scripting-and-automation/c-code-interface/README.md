@@ -6,7 +6,13 @@ The C Code Interface is a way to write C code that interacts with the communicat
 
 ### Using the C Code Interface in Vehicle Spy
 
-The C Code Interface is available from the [Scripting and Automation](../) menu in Vehicle Spy. This will open the C Code Interface view. The view consists of two main parts: a list of C code projects and an output window. Vehicle Spy supports multiple C code projects at once so you can add and remove projects to the list. The output window will display text written with a "printf" command in the C code project. You can also open the C code project by clicking the "Open Project in Visual Studio" button. When Vehicle Spy starts - all C code projects enabled (with a check box) will run.
+The C Code Interface is available from the [Scripting and Automation](../) menu in Vehicle Spy. This will open the C Code Interface view. The view has two tabs: **Setup**, with a list of C code projects, and **Output**. Vehicle Spy supports multiple C code projects at once so you can add and remove projects to the list. The **Output** tab will display text written with a "Printf" command in the C code project. It opens when Vehicle Spy starts. You can also open the C code project by clicking the "Open Project in Visual Studio" button, or its folder by clicking the "Folder" button. When Vehicle Spy starts - all C code projects enabled (with a check box) will run. Running C code projects needs a Professional license or higher.
+
+The **Status** column shows **Built** when the project has a DLL that Vehicle Spy can load, and **Loaded** while the project is running.
+
+Select **Save DLLs to vs3** to save the built DLLs of the enabled projects in the setup file. The setup can then run on a computer that does not have the projects. Use a Release build when you share a setup like this.
+
+The **Output** tab keeps the last 100 lines. To keep more, up to 10,000, change **Output Log Size** under **C Code Interface** in Tools -> Options -> Spy Networks.
 
 ![Figure 1: Getting to the C Code Interface view in Vehicle Spy.](../../../.gitbook/assets/c_code_interface_menu.gif)
 
@@ -24,8 +30,8 @@ The automatically generated code was designed for developer productivity. So, fe
 
 ### Requirements
 
-You must have Visual C++ installed. Currently, Visual Studio 2005 and later (including the latest and upcoming releases) are supported. The community edition is a [free download from the Microsoft web site](https://visualstudio.microsoft.com/vs/community/). The Visual Studio community edition is not as functional for [debugging](c-code-interface-object-names-debugging-and-common-mistakes.md) as the standard version and above (see Debugging for details). Please note that Visual Studio does not have to be installed **to run** C code projects that are already built. Simple examples can be [downloaded from the link here](https://cdn.intrepidcs.net/support/VehicleSpy/CCInterfaceExamples.rar).
+You must have Visual C++ installed. Visual Studio 2010 and later are supported. If you have more than one version, Vehicle Spy uses the newest one. To use another one, select it for **Compiler override** in Tools -> Options -> Miscellaneous. The community edition is a [free download from the Microsoft web site](https://visualstudio.microsoft.com/vs/community/). The Visual Studio community edition is not as functional for [debugging](c-code-interface-object-names-debugging-and-common-mistakes.md) as the standard version and above (see Debugging for details). Please note that Visual Studio does not have to be installed **to run** C code projects that are already built. Simple examples can be [downloaded from the link here](https://cdn.intrepidcs.net/support/VehicleSpy/CCInterfaceExamples.rar).
 
 ### Protocol Support
 
-The C Code Interface fully supports the CAN protocol. There is partial support for all protocols when working at the signal level. The main difference is that working at the bit and byte level of the other Vehicle Spy protocols is not supported. So, for example, receiving a message event for J1850 message works, but the MessageData structure is not filled in. The signals are filled in - however. In the future the C Code Interface will support more protocols. Contact our [technical support](https://intrepidcs.com/contact-us/) if you have requirements for other protocols.
+The C Code Interface works at the signal level with all protocols. With CAN, CAN FD, LIN and Ethernet, you can also read and send the data bytes of messages. Contact our [technical support](https://intrepidcs.com/contact-us/) if you have requirements for other protocols.
