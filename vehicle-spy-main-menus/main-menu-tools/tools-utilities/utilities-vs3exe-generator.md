@@ -20,7 +20,7 @@ A Professional or higher license is needed to generate a vs3exe file.
 * **Display Widgets** - shows the widgets at the bottom of the window. On by default.
 * **Display Graphical Tabs Panel** - shows the tabs that are used to change between graphical panels. On by default.
 * **Block external Text API connections** - prevents other programs from controlling Vehicle Spy with the [Text API](../../../vehicle-network-interface-hardware/vehicle-spy-text-api/) while the file is open. Off by default.
-* **Allow Run Types** - sets which selections are in the list next to the button that starts Vehicle Spy: Run with Transmit, Run Monitor Only, Run With MEP, Run Simulation, and Run Analysis. All are on by default. This does not change what the button itself does. The button can still start Vehicle Spy with transmit, even if **Run with Transmit** is off.
+* **Allow Run Types** - sets which selections are in the list next to the button that starts Vehicle Spy: Run with Transmit, Run Monitor Only, Run With MEP, Run Simulation, and Run Analysis. All are on by default.
 * **Graphical Panel (include in EXE)** - sets which graphical panels are in the file. All are included by default.
 * **Hidden at start** - sets which of the included panels are hidden when the file is opened.
 
