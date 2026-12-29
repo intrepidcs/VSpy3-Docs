@@ -12,12 +12,16 @@ Double-click in the **Value** field to bring up the dialog in Figure 1, where yo
 
 ### Expression
 
-You build the command string here using the [Expression Builder](../../../../../shared-features-in-vehicle-spy/shared-features-expression-builder.md). This can be a literal string or can be formed from signal values.
+Press the ![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/Functionbutton.gif) button to build the command string using the [Expression Builder](../../../../../shared-features-in-vehicle-spy/shared-features-expression-builder.md). This can be a literal string or can be formed from signal values.
 
-### Assign Result to Application Signal (Optional)
+### Assign result to application signal (optional)
 
-Results returned from sending the **Text API** command can be assigned to an application signal by selecting it here.
+Results returned from sending the **Text API** command can be assigned to an application signal by selecting it here. A text application signal receives the result as text. Any other application signal receives it as a number.
 
-### Remote Server
+### Remote server
 
-Use this optional drop-down box to send the command to a different computer or copy of Vehicle Spy.
+Use this optional drop-down box to send the command to a different computer or copy of Vehicle Spy. The list shows the remote servers set up on the [Text API tab of the Options](../../../../main-menu-tools/tools-options/options-text-api-options.md).
+
+### Text API Commands in a CoreMini
+
+In a script that runs in a [CoreMini](../../../../main-menu-tools/utilities-coremini-console/), this command supports only a few Text API commands, such as **appsave** and **apprestore** for [saving and restoring application signals](../../../application-signals/application-signals-save-and-restore.md). A CoreMini ignores the others.
