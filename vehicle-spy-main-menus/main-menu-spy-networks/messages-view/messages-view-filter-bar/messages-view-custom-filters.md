@@ -12,7 +12,7 @@ As with the other standard filters, clicking in the first column to the right of
 
 Edit the filter by clicking the pen icon in the third column to the right of the custom filter title (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smOne.gif)). Clicking the icon opens the Setup Filter dialog shown in **Figure 1**.
 
-In the Setup Filter dialog, give the filter a custom name by typing in the **Name of filter** field (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smFive.gif)). The name entered replaces the default name in the Filter Bar when returning to Messages view. Renaming a filter is especially useful when working with several filters.
+In the Setup Filter dialog, give the filter a custom name by typing in the **Name of filter** field (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smFive.gif)). The new name replaces the default name, such as Custom 1, in the Filter Bar after you press **OK** (see Figure 3). Renaming a filter is especially useful when working with several filters.
 
 Next, define the filter. The first step is to select a data source from the list on the left side of the dialog (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smTwo.gif)). They include: Rx Messages, Database, Tx Messages, Networks, ECUs, and Misc. Details about each data source can be found below in **Table 1**. When selecting a data source from the list, available items (messages, signals, etc.) will be shown in the central window in a tree (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smThree.gif)).
 
