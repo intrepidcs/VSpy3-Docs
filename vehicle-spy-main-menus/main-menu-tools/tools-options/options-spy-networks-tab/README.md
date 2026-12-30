@@ -70,7 +70,9 @@ Some of these options also add a category to the Messages view [Filter Bar](../.
 
 ### Automotive Ethernet Features (Figure 1:![](../../../../.gitbook/assets/11.png))
 
-* **Use PC Ethernet interface** - Enables the use of the PC Ethernet adapter as a data collection source. Changing this setting requires a restart of Vehicle Spy.
+* **Use PC Ethernet interface** - Enables the use of the PC Ethernet adapter as a data collection source. Changing this setting requires a restart of Vehicle Spy. When you click **OK**, Vehicle Spy asks whether to restart now (Figure 2). If you click **No**, the change takes effect the next time Vehicle Spy starts.
+
+![Figure 2: Vehicle Spy asks to restart after some settings are changed.](../../../../.gitbook/assets/options-restart.png)
 
 ### FlexRay PDU Settings (Figure 1:![](../../../../.gitbook/assets/12.png))
 
