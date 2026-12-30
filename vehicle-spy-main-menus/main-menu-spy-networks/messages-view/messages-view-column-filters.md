@@ -44,4 +44,6 @@ Entering a column filter also turns the **Filter** button on.
 
 To delete a column filter, click and highlight it, then press the **Delete** key and **Enter** key to confirm.
 
-To disable all column filters without changing them, use the **Filter** button above the [Filter Bar](messages-view-filter-bar/). The Filter text and the column filters fade to gray when they are disabled.
+To disable all column filters without changing them, use the **Filter** button above the [Filter Bar](messages-view-filter-bar/). The Filter text and the column filters fade to gray when they are disabled (Figure 2).
+
+![Figure 2: The same messages with the column filter 110 on and off.](../../../.gitbook/assets/column-filter-on-off.png)
