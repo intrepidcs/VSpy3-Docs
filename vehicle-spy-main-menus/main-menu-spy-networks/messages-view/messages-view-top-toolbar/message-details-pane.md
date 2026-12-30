@@ -15,9 +15,9 @@ The pane has two tabs:
 
 ### Details Tab
 
-The Details tab shows the message's signals (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smOne.gif)), its data bytes in hexadecimal (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smTwo.gif)), and a tree of the message's fields (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smThree.gif)). Select a signal to highlight its bytes in the hexadecimal view. This also works for a field in the tree, if the field is part of the data bytes. Right click the tree to use **Expand All**, **Collapse All**, or **Copy All**. Copy All copies the text of the whole tree to the clipboard.
+The Details tab shows a tree of the message's fields (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smOne.gif)), the message's signals (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smTwo.gif)), and its data bytes in hexadecimal (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smThree.gif)). Select a signal to highlight its bytes in the hexadecimal view. This also works for a field in the tree, if the field is part of the data bytes. Right click the tree to use **Expand All**, **Collapse All**, or **Copy All**. Copy All copies the text of the whole tree to the clipboard.
 
-![Figure 1: The Details tab shows the signals, the data bytes, and the fields of a message.](../../../../.gitbook/assets/message-details-tab.png)
+![Figure 1: The Details tab shows the fields, the signals, and the data bytes of a message.](../../../../.gitbook/assets/message-details-tab.png)
 
 ### Reversing Tab
 
