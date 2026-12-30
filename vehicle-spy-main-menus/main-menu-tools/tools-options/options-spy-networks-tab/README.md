@@ -4,6 +4,8 @@ Vehicle Spy interacts with a vehicle network through [Vehicle Network Hardware](
 
 ![Figure 1: The Spy Networks tab lets you run in simulation mode or configure your hardware.](../../../../.gitbook/assets/spyHardwareSetup.gif)
 
+Click **OK** to save your changes. Click **Cancel** to close the dialog without saving them.
+
 ### Simulation Mode (Figure 1:![](../../../../.gitbook/assets/1.png))
 
 Vehicle Spy allows simulation of hardware by reading a data file and playing it back into Vehicle Spy as if it was coming directly from the hardware. This is useful for training or setting up VS3 files when it would not be possible to utilize the specific hardware or a network.\
