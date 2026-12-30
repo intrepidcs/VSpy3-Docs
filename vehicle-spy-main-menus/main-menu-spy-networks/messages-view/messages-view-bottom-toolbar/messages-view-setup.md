@@ -20,7 +20,7 @@ A column set is a named group of columns. Select the set to change from the list
 
 * **Fields available** - All of the columns you can add. Select a field and click **Add>>**, or double click the field.
 * **Fields selected** - The columns in the current set, in the order they are shown. Use the buttons below the list to remove a field or move it up or down.
-* **Defaults** - Restores the default fields of a built-in column set, such as CAN/CAN FD. The button is gray when the current set has no default fields to restore, for example a set that you added or renamed. In Figure 2, the button is gray because the example uses an older column set.
+* **Defaults** - Restores the default fields of a built-in column set, such as CAN/CAN FD. The button is gray when the current set has no default fields to restore, for example a set that you added or renamed.
 * **Clear** - Removes every field except the first one.
 
 For more information on column sets, see [Messages View Column Headers](../messages-view-column-headers.md).
