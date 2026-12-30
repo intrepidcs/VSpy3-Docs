@@ -4,94 +4,82 @@ description: CAN and CAN FD Fuzzing with Vehicle Spy Enterprise Plus
 
 # CAN and CAN FD Fuzzing
 
-This documentation provides a comprehensive guide on utilizing CAN or CAN FD Fuzzing within Vehicle Spy Enterprise Plus. Fuzzing is a technique employed to detect potential vulnerabilities by inundating the bus with a substantial amount of random or pseudo-random data.
+Fuzzing is a way to find weaknesses in an ECU or network. It sends many messages with random or changing data, and you watch how the network reacts. The Fuzzer in Vehicle Spy works with CAN and CAN FD networks. A Vehicle Spy Enterprise Plus license is needed.
 
-<div align="left"><figure><img src="../../.gitbook/assets/image9.png" alt=""><figcaption><p>Fuzzing - Messages window</p></figcaption></figure></div>
+**Important:** Use the Fuzzer only on a test network. Random messages can make ECUs behave in ways that are not expected. Do not use it on a vehicle that is being driven.
 
-#### Accessing Fuzzing View:
+To open the Fuzzer, select [Embedded Tools](./) -> Fuzzer.
 
-To engage in Fuzzing activities within the Vehicle Spy Enterprise Plus software, users need to navigate to the Fuzzing View. This can be accessed through the menu bar by selecting "Embedded Tools" and then choosing "Fuzzer" from the dropdown menu. This feature serves as the entry point for users to initiate Fuzzing tasks.
+![Figure 1: The Tests tab of the Fuzzer.](../../.gitbook/assets/image7.png)
 
-<div align="left"><figure><img src="../../.gitbook/assets/image8.png" alt=""><figcaption><p>How to start with Fuzzer </p></figcaption></figure></div>
+### Create a Test
 
-#### Creating Tests:
+1. On the **Tests** tab, click **New** (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smOne.gif)).
+2. Enter a name in **Test name** (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smTwo.gif)).
+3. To get the same random data each time you run the test, turn on **Use fixed random seed** and enter a **Seed**. If this is off, Vehicle Spy uses a new seed for each run.
 
-Fuzzing involves the creation of various test scenarios to assess system vulnerabilities. In the Fuzzer View, users can generate multiple tests by clicking the "New" button located in the top left corner. Each test can be named for easy identification and reference. Additionally, users can set a Pseudo Random Seed to ensure consistency in random data generation across multiple test runs. If no seed is provided, Vehicle Spy will generate a pseudo-random seed automatically.
+A test has one or more targets, and each target has one or more fuzz regions.
 
-**Below is the step-by-step process -**&#x20;
+### Add a Target
 
-1\) Generate a target for the fuzzer by clicking the New Target button and selecting either a Blank Target or a template from the databas&#x65;**.**
+A target is a message that the Fuzzer sends again and again.
 
-<div align="left"><figure><img src="../../.gitbook/assets/image3 (2).png" alt="New Target"><figcaption></figcaption></figure></div>
+1. Click **New target** (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smThree.gif)), and then select **New CAN fuzzer** and one of these:
+   * **Blank** - starts with a message in which all bits are 0.
+   * **Template from database** - starts with a CAN message from your setup. The list shows only messages that have signals. You can enter the values of its signals under **Template**.
+2. Select the network, and the message if you use a template.
+3. Under **Properties**, set these values:
+   * **Network** - the network to send the message on.
+   * **Period (s)** - the time between messages. The default is 0.1 seconds.
+   * **Jitter (s)** - a random time that is added to or taken from the period. For example, with a period of 0.5 and a jitter of 0.01, the time between messages is from 0.49 to 0.51 seconds.
 
-2\) After Clicking on New Target or Blank Target you will able to Target Configure option.&#x20;
+### Add Fuzz Regions
 
-<div align="left"><figure><img src="../../.gitbook/assets/image2 (2).png" alt=""><figcaption><p>You can add New or Template from database</p></figcaption></figure></div>
+A fuzz region is a group of bits in the message that the Fuzzer fills in.
 
-#### Target Configuration
+1. Select the target, and then click **New fuzz region** (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smFour.gif)), and then select the type:
+   * **Random** - random data in each message.
+   * **Counter** - a number that goes up by 1 in each message.
+   * **Fixed** - always the same number. Enter it in the **Value** column.
+2. In the bit grid (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smFive.gif)), drag the ends of the region to change its size, or drag the middle to move it. A new region has 8 bits. The first one starts at the first bit of the arbitration ID.
 
-Configuring the target is essential for simulating real-world scenarios accurately. Within the Target View, users can specify the target's name, the networks it is associated with, and its periodicity. These parameters define how often the target sends messages, providing crucial context for Fuzzing activities. In the Target view, configure: Target’s Name, Modify Target’s Networks, Configure Target’s Periodicity. For Example: Set a 500 millisecond update rate for the transmitted message and add 10 milliseconds of pseudo-random jitter.
+The columns of the grid are the arbitration ID, the **Remote**, **BRS**, **Xtd**, and **FD** bits, the DLC, and the data bytes. For a blank target, set the DLC too, or the messages have no data bytes. For CAN FD messages, set the **FD** bit to 1.
 
-1\) In the next steps you will be able to Modify Target’s Networks, Configure Target’s Periodicity window.
+If regions overlap, the lower one in the list is used. Use **Move up** and **Move down** to change the order.
 
-<div align="left"><figure><img src="../../.gitbook/assets/image7.png" alt="Target Configuration"><figcaption><p>Target Configuration</p></figcaption></figure></div>
+### Attach Function Blocks (Optional)
 
-#### Defining Fuzz Regions:
+Select a target, and then click **Attach Function Blocks** to select function blocks that start and stop together with the test. The list shows only function blocks that use Manual Start.
 
-Fuzz Regions delineate specific areas within messages where Fuzzing occurs. Users can select from three types of Fuzz Regions: Random, Counter, or Fixed value. This feature enables precise control over the injected data types during Fuzzing tests, catering to diverse testing requirements.
+### Run a Test
 
-1\) For defining Fuzz Regions you need to click on <img src="../../.gitbook/assets/image.png" alt="" data-size="original">New fuzz region button.
+1. Take Vehicle Spy [online](../../basic-operation-of-vehicle-spy/running-and-stopping.md).
+2. Select the test, and then click **Start test**. Use the [Messages view](../main-menu-spy-networks/messages-view/) to see the messages (Figure 2).
+3. Click **Stop test** to end the test.
 
-<div align="left"><figure><img src="../../.gitbook/assets/image12.png" alt=""><figcaption><p>Defining Fuzz Regions</p></figcaption></figure></div>
+![Figure 2: Fuzzer messages in the Messages view.](../../.gitbook/assets/image9.png)
 
-2\) Example of defining Values in Fuzz Regions
+### View Earlier Runs
 
-<div align="left"><figure><img src="../../.gitbook/assets/image13.png" alt=""><figcaption><p>Defining Values in Fuzz Regions</p></figcaption></figure></div>
+The list below the tests shows each run with its start and finish time (Figure 3). Select a run to see the configuration and the seed that were used. To run it again with the same random data, click **Clone new test from this configuration** while Vehicle Spy is online. This adds a new test with the same seed.
 
-3\) Adding another value
+The tests are saved in the setup file. The list of runs is not saved, and is cleared when you open another setup.
 
-<div align="left"><figure><img src="../../.gitbook/assets/image15.png" alt=""><figcaption><p>Adding Counter Values</p></figcaption></figure></div>
+![Figure 3: The list of runs, with a finished run selected.](../../.gitbook/assets/image16.png)
 
-#### Activating and Monitoring Tests:
+### Use Templates
 
-Once tests are configured, users can activate them by clicking the "Start Test" button. During test execution, users can monitor messages in real time using the Messages View. This feature provides immediate feedback on the impact of Fuzzing activities, aiding in the assessment of system vulnerabilities.
+Templates let you use the same test in more than one setup. They are saved as .json files. Use the **Templates** tab (Figure 4) to create and edit them.
 
-1\) After Adding/Defining Values in the Fuzz region you will be ready to activate and monitor your tests. You need to click on Start test <img src="../../.gitbook/assets/test.png" alt="" data-size="line">button.
+1. In the list on the left, click **New**.
+2. Click **New Configuration** to add a test.
+3. Select the test and click **New Target**. Then select the target and click **New Fuzz Region**. Enter the values in the **Value** column:
+   * **Key** - the seed of the test. If it is empty, a new seed is used for each run.
+   * **Type** of a target - **Blank**, or a message.
+   * **Type** of a region - **Random**, **Counter**, **Fixed**, or **Signal**. **Signal** is available only if the target is a message.
+   * **Range** of a region - a part of the message, such as **ArbID** or **DLC**, or a range of data bytes. For example, 000-007 is the first 8 data bytes. For a **Signal** region, this is the signal.
+4. Click **Save** or **Save As**.
 
-<div align="left"><figure><img src="../../.gitbook/assets/image11.png" alt="ready to activate and monitor your tests"><figcaption><p>Ready to start your tests</p></figcaption></figure></div>
+To make a test from a template, select the template and click **Generate**. This adds one test for each configuration in the template. If you select function blocks in the list on the left first, they are attached to all targets of the new tests.
 
-2\) If you need to stop the tests you can stop the tests also.
-
-<div align="left"><figure><img src="../../.gitbook/assets/image14.png" alt="stop tests"><figcaption><p>Stop Tests</p></figcaption></figure></div>
-
-#### Viewing Test Information and Results:
-
-Test information and results are presented in a structured manner within the software interface. Users can access details such as test start and stop times, as well as the data generated and received during tests. This feature facilitates comprehensive analysis of Fuzzing test outcomes, aiding in the identification of potential vulnerabilities.
-
-1\) Following is the Test information and results
-
-<div align="left"><figure><img src="../../.gitbook/assets/image16.png" alt=""><figcaption><p>Viewing Test Information and Results with template</p></figcaption></figure></div>
-
-2\)&#x20;
-
-<div align="left"><figure><img src="../../.gitbook/assets/image6.png" alt=""><figcaption></figcaption></figure></div>
-
-#### Creating Templates:
-
-Templates streamline the process of creating and configuring Fuzzing tests. Using an intuitive interface, users can design custom templates that are saved in JSON format. These templates serve as reusable resources for future tests, promoting efficiency and consistency in testing procedures.
-
-1\) To create a template, click on **New Configuration** and follow these steps:
-
-<div align="left"><figure><img src="../../.gitbook/assets/image4 (1).png" alt=""><figcaption></figcaption></figure></div>
-
-2\) Continue to the next phase of the process, ensuring all preliminary requirements have been met.
-
-<div align="left"><figure><img src="../../.gitbook/assets/image10.png" alt=""><figcaption></figcaption></figure></div>
-
-3\) Ensure that you follow all guidelines provided in the previous steps. This will ensure that the process is completed smoothly and accurately. Double-check your work for any errors before proceeding further.
-
-<div align="left"><figure><img src="../../.gitbook/assets/image5.png" alt=""><figcaption></figcaption></figure></div>
-
-4\) In this step, continue to follow the instructions carefully to complete the process.
-
-<div align="left"><figure><img src="../../.gitbook/assets/image1 (2).png" alt=""><figcaption></figcaption></figure></div>
+![Figure 4: The Templates tab of the Fuzzer.](../../.gitbook/assets/image10.png)
