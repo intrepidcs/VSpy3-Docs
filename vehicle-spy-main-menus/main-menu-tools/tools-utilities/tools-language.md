@@ -31,4 +31,13 @@ In English, E\&xit appears as Exit, and Alt+X selects it. In French, \&Quitter a
 
 ### Update a Language File
 
-New versions of Vehicle Spy can have new text that is not in your language file. To add it, select the language on the **Current Language** tab, and then click **Update Language File...**. This also changes Vehicle Spy to that language. Vehicle Spy adds the missing text in English and puts a line with TODO after each one. Close Vehicle Spy, translate the new text, and delete the TODO lines.
+New versions of Vehicle Spy can have new text that is not in your language file. To add it:
+
+1. On the **Current Language** tab, select the language (Figure 4:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smOne.gif)).
+2. Click **Update Language File...** (Figure 4:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smTwo.gif)). This also changes Vehicle Spy to that language. A message shows how many lines were added. Click **OK**.
+3. When a message asks you to close Vehicle Spy, click **OK**, and then close Vehicle Spy.
+4. Open the file in a text editor. Vehicle Spy adds the missing text in English and puts a line with TODO after each one. Translate the new text and delete the TODO lines (Figure 5).
+
+![Figure 4: Update a language file on the Current Language tab.](../../../.gitbook/assets/language-update.png)
+
+![Figure 5: The new text in the file, before and after you translate it.](../../../.gitbook/assets/language-todo.png)
