@@ -14,7 +14,7 @@ Setup file selections appear in the area below the Current Databases field (Figu
 
 To open one of the listed files, simply select it and click the **Open** button (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smFour.gif)). You can also double click a selection and it will open automatically.
 
-If you do not want to select a file from one of your lists, you can start with a new Vehicle Spy setup file by clicking the play button (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smFive.gif)) or by selecting **File>New**.
+If you do not want to select a file from one of your lists, you can start with a new Vehicle Spy setup file by closing the Logon screen with the **X** button (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smFive.gif)) or by selecting **File>New**.
 
 ![Figure 1: The Logon screen lets you customize Vehicle Spy and quickly find setup files](../.gitbook/assets/spylogon.gif)
 
