@@ -14,21 +14,20 @@ Vehicle Spy has support for multiple languages. To change the language, select [
 
 If the language that you want is not in the list, you can create it. Use **English (default)** when you do this. If another language is in use, the new file has the text of that language.
 
-1. On the **Tools** tab, click **Create New Language...**.
-2. Enter a name for the language. Vehicle Spy creates a file with this name and the extension .lang.
-3. Click **Show Languages Folder...** to open the folder that holds the language files. The default folder is C:\\IntrepidCS\\Vehicle Spy 3\\Language.
+1. On the **Tools** tab, click **Create New Language...** (Figure 2:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smOne.gif)).
+2. Enter a name for the language (Figure 2:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smTwo.gif)) and press **Enter**. Vehicle Spy creates a file with this name and the extension .lang. This can take a few seconds. When a message asks you to close Vehicle Spy, click **OK**.
+3. Click **Show Languages Folder...** (Figure 2:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smThree.gif)) to open the folder that holds the language files. The default folder is C:\\IntrepidCS\\Vehicle Spy 3\\Language.
 4. Close Vehicle Spy, and then edit the file in a text editor, such as Notepad. Save it with UTF-16 LE encoding, or Vehicle Spy cannot read it.
+
+![Figure 2: Create a language file on the Tools tab.](../../../.gitbook/assets/language-create.png)
 
 Each line of text has the English text, an equals sign, and the translated text. Change only the text after the equals sign. Do not change blank lines or lines that start with an asterisk (*). The "&" comes before the letter that is used with the Alt key.
 
-For example, these lines are from a Spanish file:
+Figure 3 shows four lines of a new file, and the same lines translated to French.
 
-E\&xit=Salida\
-\&Open...=Abierta\
-\&File=Archivo\
-\&New=Nuevo
+![Figure 3: Change only the text after the equals sign.](../../../.gitbook/assets/language-file.png)
 
-In English, E\&xit appears as Exit, and Alt+X selects it.
+In English, E\&xit appears as Exit, and Alt+X selects it. In French, \&Quitter appears as Quitter, and Alt+Q selects it.
 
 ### Update a Language File
 
