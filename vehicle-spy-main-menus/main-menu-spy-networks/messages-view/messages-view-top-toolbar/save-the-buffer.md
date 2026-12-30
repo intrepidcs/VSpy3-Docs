@@ -10,7 +10,8 @@ When the **Save** button is pressed, the **Save Messages** dialog opens (Figure 
 
 Choose where to save the file and what to call it:
 
-* **Folder** - The folder the file is saved in. It starts as your [Data Directory](../../../../basic-operation-of-vehicle-spy/data-directory.md). Click **Browse...** to pick another folder. Vehicle Spy remembers the folder you pick for the next save. To go back to the Data Directory, click **Restore default data directory**.
+* **Folder** - The folder the file is saved in. It starts as your [Data Directory](../../../../basic-operation-of-vehicle-spy/data-directory.md). Click **Browse...** to pick another folder. Vehicle Spy remembers the folder you pick for the next save.
+* **Restore default data directory** - Sets **Folder** back to your Data Directory. The next save also starts there.
 * **File name** - The default name is **Bus Traffic**. The correct file extension is added for you.
 * **File type** - The file format. See **Table 1**. Vehicle Spy remembers the last type you saved.
 
