@@ -27,15 +27,19 @@ A filter can contain both included and excluded items, but an item can only be i
 
 To remove an item, select it in its list and press the **Remove** button under that list. The **Clear** button under a list removes all of its items.
 
-### Adding an ECU
+![Figure 1: Building a Custom Filter for the Messages view.](../../../../.gitbook/assets/spymoncustomfilter.gif)
 
-When you add an [ECU](../../../main-menu-setup/ecus-view/), its messages are shown under it in two groups: **Transmitted** and **Received**. Either group is shown only if the ECU has messages of that kind. Clear the **Received** checkbox to move the messages the ECU receives to the other list. The checkbox is gray when only some of those messages are in the list.
+### Filtering by ECU
+
+To filter by [ECU](../../../main-menu-setup/ecus-view/), select **ECUs** as the data source (Figure 2:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smOne.gif)). When you add an ECU to the **Included items** or **Excluded items** list, its messages are shown under it (Figure 2:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smTwo.gif)) in two groups: **Transmitted** and **Received**. Either group is shown only if the ECU has messages of that kind. Clear the **Received** checkbox (Figure 2:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smThree.gif)) to move the messages the ECU receives to the other list. The checkbox is gray when only some of those messages are in the list.
+
+![Figure 2: A custom filter for one ECU.](../../../../.gitbook/assets/custom-filter-ecu.png)
 
 ### Using the Filter
 
-When the filter is finished, press the **OK** button to return to the Messages view. Then click in the green checkmark column to activate the filter.
+When the filter is finished, press the **OK** button to return to the Messages view. Then click in the green checkmark column (Figure 3:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smOne.gif)) to activate the filter. The Messages view now shows only the messages that match the filter.
 
-![Figure 1: Building a Custom Filter for the Messages view.](../../../../.gitbook/assets/spymoncustomfilter.gif)
+![Figure 3: The custom filter is active in the Messages view.](../../../../.gitbook/assets/custom-filter-active.png)
 
 **Table 1: Custom Filter Data Sources**
 
