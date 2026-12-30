@@ -13,4 +13,12 @@ The DataBytes column supports all six formats, but other columns have special ca
 
 The selected format also decides how numbers are read when you enter a [column filter](../messages-view-column-filters.md). If you change the format, enter the number filters again.
 
-This format selection does NOT affect the contents of saved buffers. Saved buffers always use the hexadecimal format. The exception is **Save Grid Data** in the [message task menu](../messages-view-buffer-display/messages-view-task-menus.md), which saves the values as they are shown.
+This format selection does NOT affect the contents of saved buffers. Saved buffers always use the hexadecimal format.
+
+To save the values in the format that you selected, use **Save Grid Data**:
+
+1. [Pause](../messages-view-top-toolbar/pause-messages-view.md) the view (Figure 2:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smOne.gif)).
+2. Click the icon to the left of any message (Figure 2:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smTwo.gif)) to open the [message task menu](../messages-view-buffer-display/messages-view-task-menus.md).
+3. Select **Save Grid Data** (Figure 2:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smThree.gif)). All messages in the view are saved to a .CSV file, with the columns that are shown and the values in the selected format.
+
+![Figure 2: Save the messages in the selected format.](../../../../.gitbook/assets/save-grid-data.png)
