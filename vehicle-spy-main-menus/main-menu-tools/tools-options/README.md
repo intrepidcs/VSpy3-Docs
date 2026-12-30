@@ -18,6 +18,8 @@ Use the Vehicle Spy Setup dialog to set up the following:
 
 ![Figure 2: The buttons at the bottom of the Vehicle Spy Setup dialog.](../../../.gitbook/assets/spyOptions_bottom.png)
 
+Click **OK** to save your changes. Click **Cancel** to close the dialog without saving them. The **Remote Servers** list on the [Text API](options-text-api-options.md) tab and the license buttons on the [License](options-license-system/) tab work right away.
+
 ## Copy to Clipboard (Figure 2:![](../../../.gitbook/assets/1.png))
 
 This button will take a screenshot (as an image) of the currently displayed options panel. This is useful if you want to share your options with another user or if you are asked to send your options to support. After you click "Copy to Clipboard", you can paste the image into an email or online chat.
