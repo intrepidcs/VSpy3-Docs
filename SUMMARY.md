@@ -230,6 +230,7 @@
       * [GMLAN ECUs](vehicle-spy-main-menus/main-menu-spy-networks/ecus-view/gmlan-ecus.md)
       * [ISO 14229 ECUs](vehicle-spy-main-menus/main-menu-spy-networks/ecus-view/iso-14229-ecus.md)
       * [Keyword 2000 ECUs](vehicle-spy-main-menus/main-menu-spy-networks/ecus-view/keyword-2000-ecus.md)
+    * [SecOC](vehicle-spy-main-menus/main-menu-spy-networks/secoc.md)
   * [Main Menu: Measurement](vehicle-spy-main-menus/main-menu-measurement/README.md)
     * [VehicleScape DAQ](vehicle-spy-main-menus/main-menu-measurement/vehiclescape-daq/README.md)
       * [VehicleScape DAQ: Database/Hardware Setup Tab](vehicle-spy-main-menus/main-menu-measurement/vehiclescape-daq/vehiclescape-daq-database-hardware-setup-tab.md)
