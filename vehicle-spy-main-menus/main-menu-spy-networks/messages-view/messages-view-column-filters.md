@@ -42,8 +42,10 @@ The Description, DataBytes, Network, and Node columns always treat an entry as t
 
 Entering a column filter also turns the **Filter** button on.
 
-To delete a column filter, click and highlight it, then press the **Delete** key and **Enter** key to confirm.
+To delete a column filter, click it, press the **Delete** key, and then press the **Enter** key to confirm (Figure 2).
 
-To disable all column filters without changing them, use the **Filter** button above the [Filter Bar](messages-view-filter-bar/). The Filter text and the column filters fade to gray when they are disabled (Figure 2).
+![Figure 2: A column filter before and after it is deleted.](../../../.gitbook/assets/column-filter-delete.png)
 
-![Figure 2: The same messages with the column filter 110 on and off.](../../../.gitbook/assets/column-filter-on-off.png)
+To disable all column filters without changing them, use the **Filter** button above the [Filter Bar](messages-view-filter-bar/). The Filter text and the column filters fade to gray when they are disabled (Figure 3).
+
+![Figure 3: The same messages with the column filter 110 on and off.](../../../.gitbook/assets/column-filter-on-off.png)
