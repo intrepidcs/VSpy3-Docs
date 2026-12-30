@@ -12,4 +12,4 @@ Relative time stamping is the default in Vehicle Spy. The timestamp button (Figu
 
 The timestamp button does NOT affect the contents of saved buffers. Buffers saved as .CSV files include both absolute and relative timestamps.
 
-![Figure 1: Click the timestamp button to switch between relative and absolute time stamping.](../../../../.gitbook/assets/spytimestamp.gif)
+![Figure 1: The same messages with relative and absolute time stamping. Click the timestamp button to switch between them.](../../../../.gitbook/assets/spytimestamp.gif)
