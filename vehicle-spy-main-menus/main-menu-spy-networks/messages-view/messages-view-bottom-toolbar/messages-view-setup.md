@@ -29,7 +29,9 @@ For more information on column sets, see [Messages View Column Headers](../messa
 
 ### Custom Dissectors Tab
 
-Here you can add or remove custom message dissectors written in the Lua scripting language. Click **Add** to select one or more Lua files. To remove a dissector, select it in the list and click **Remove**. Dissectors can only be added or removed when Vehicle Spy is offline.
+Here you can add or remove custom message dissectors written in the Lua scripting language (Figure 3). Click **Add** to select one or more Lua files. To remove a dissector, select it in the list and click **Remove**. Dissectors can only be added or removed when Vehicle Spy is offline.
+
+![Figure 3: The Custom Dissectors tab lists the Lua files and their folders.](../../../../.gitbook/assets/messages-view-setup-dissectors.png)
 
 ### Fonts and Colors Tab
 
@@ -41,4 +43,4 @@ Here you can change the font used for the messages view, as well as the default 
 * **Background color:** The default background color for the messages view.
 * **Highlight bar color:** The default color for the highlight bar in the messages view.
 
-![Figure 3: The Fonts and Colors tab in the Messages View Setup](../../../../.gitbook/assets/spymintorsetup3.png)
+![Figure 4: The Fonts and Colors tab in the Messages View Setup](../../../../.gitbook/assets/spymintorsetup3.png)
