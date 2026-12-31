@@ -22,7 +22,7 @@ Specifies the action to be taken:
 
 ### Function Block
 
-The function block upon which to perform the action. All function blocks in the current setup will be listed in the large box on the right; select one and then press the **OK** button.
+The function block upon which to perform the action. All function blocks in the current setup will be listed in the large box on the right (Figure 1); select one and then press the **OK** button.
 
 The **Find** box allows you to more easily find the right function block in setups where there are many. Type a string in the box to filter the list of function blocks shown in the selection box, so that only those that match the entered string appear. Press **Clear** to resume showing all function blocks again.
 
