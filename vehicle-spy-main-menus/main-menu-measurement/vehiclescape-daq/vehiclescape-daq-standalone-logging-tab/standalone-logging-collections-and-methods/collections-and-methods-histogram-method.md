@@ -26,13 +26,13 @@ You must choose an expression and make appropriate settings for each of the axes
 
 ### Axis Tabs
 
-Each axis has its own settings, and you can swap among them by clicking on the axis tabs found on the left side of the Histogram Axis Configuration area.
+Each axis has its own settings, and you can swap among them by clicking on the axis tabs found above the expression in the Histogram Axis Configuration area.
 
 Changing the dimension of the histogram will add or remove tabs from the list; (Figure 2:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smOne.gif)) shows the tabs for a **3 Dimensional** histogram setup.
 
 ### Expression Selection
 
-Press the ![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/Functionbutton.gif) button to define an expression for the current axis using the [Expression Editor](../../../../../shared-features-in-vehicle-spy/shared-features-expression-builder.md) (Figure 2:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smTwo.gif)).
+Press the ![](../../../../../.gitbook/assets/fxbutton.gif) button to define an expression for the current axis using the [Expression Editor](../../../../../shared-features-in-vehicle-spy/shared-features-expression-builder.md) (Figure 2:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smTwo.gif)).
 
 Just below the expression box is a checkbox option: **Value is calculated based on "Time" while expression is non-zero (in seconds)**. When selected, this means the collection will count the length of time (in seconds) that the axis expression is non-zero. Use this to count how often an event of varying duration has occurred.
 
@@ -44,14 +44,14 @@ For example, the default settings shown in (Figure 2:![](https://cdn.intrepidcs.
 
 By default, all buckets are the same size, split evenly across the defined value range between **Minimum Value** and **Maximum Value**. If you check **Use Non-Linear Bucket Spacing**, you can then click the **Setup Buckets...** button to bring up the **Setup Histogram Buckets** dialog box (Figure 3). Here you can set customized buckets of variable size. Choose from defining the setup based on the boundary values between adjacent buckets, or specifying each bucket's minimum value and width.
 
-![Figure 2: Histogram axis tabs.](../../../../../.gitbook/assets/spyvssalhistogram_setup_histogram_buckets.gif)
+![Figure 3: Setup Histogram Buckets dialog.](../../../../../.gitbook/assets/spyvssalhistogram_setup_histogram_buckets.gif)
 
 ### Underflow and Overflow Handling
 
 This selection determines how to handle values that fall outside the defined range: _underflow_ (values below the defined **Minimum Value** parameter) and _overflow_ (values above **Maximum Value**). The choices (Figure 2:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smFour.gif)) are as follows:
 
 * **Add to closest bucket:** Values that don't fall within range of any of the defined buckets are put in the one that is closest.
-* **Created dedicated underflow/overflow buckets:** Create special underflow and overflow buckets for those values.
+* **Create dedicated underflow/overflow buckets:** Create special underflow and overflow buckets for those values.
 * **Increment an "invalid" counter:** Count the number of times a value appears that doesn't fit in a defined bucket.
 
 ### Boundary Value Handling
@@ -72,28 +72,26 @@ The available options change based on which of these selections is made.
 
 ### Sample Every # Seconds
 
-The default setting is to sample periodically using the specified time interval (default is every 1 second). Figure 3 shows the settings available in this mode.
+The default setting is to sample periodically using the specified time interval (default is every 1 second). Figure 4 shows the settings available in this mode.
 
-![Figure 3: Histogram Sample Options for periodic sampling.](../../../../../.gitbook/assets/spyvssalhistogram_setup_histogram_sample_periodic.gif)
+![Figure 4: Histogram Sample Options for periodic sampling.](../../../../../.gitbook/assets/spyvssalhistogram_setup_histogram_sample_periodic.gif)
 
-Checking the **Only when expression is true** box causes data to be logged periodically only when the specified expression is true. Press the ![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/Functionbutton.gif) button to select the expression; you can also check boxes to enable any of the following events as triggers for sampling:
+Checking the **Only when expression is true** box causes data to be logged periodically only when the specified expression is true. Press the ![](../../../../../.gitbook/assets/fxbutton.gif) button to select the expression; you can also check boxes to enable any of the following events as triggers for sampling:
 
 * neoVI MIC button press
-* neoVI MOTE using HS CAN3
 * Push Button Pendant / MISC 5 Trigger
 
 ### Start Using Trigger Expression
 
-When this option is selected, the settings in this area appear as in Figure 4.
+When this option is selected, the settings in this area appear as in Figure 5.
 
-![Figure 4: Sample Options for sampling based on a trigger expression.](../../../../../.gitbook/assets/spyvssalhistogram_setup_histogram_sample_expression.gif)
+![Figure 5: Sample Options for sampling based on a trigger expression.](../../../../../.gitbook/assets/spyvssalhistogram_setup_histogram_sample_expression.gif)
 
 ### Selecting a Trigger
 
-Press the ![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/Functionbutton.gif) button to select the expression, and optionally check boxes to enable any of the following events as triggers:
+Press the ![](../../../../../.gitbook/assets/fxbutton.gif) button to select the expression, and optionally check boxes to enable any of the following events as triggers:
 
 * neoVI MIC button press
-* neoVI MOTE using HS CAN3
 * Push Button Pendant / MISC 5 Trigger
 
 ### Determining a Trigger Event
@@ -103,6 +101,8 @@ There are three options for determining when a trigger event has occurred:
 * **Trigger when expression is true:** Sample when the expression is true, optionally for a set period of time.
 * **Trigger when expression changes:** Sample when the expression changes from its current value.
 * **Trigger when expression increases / decreases / changes / exceeds constant and then decreases:** Sample when the selected event occurs.
+
+Turn on **Play Tone for** to play a sound on the neoVI MIC2 for the entered number of seconds.
 
 ### Always DAQ Option
 

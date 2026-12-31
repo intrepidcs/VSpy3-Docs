@@ -16,7 +16,9 @@ This is where the primary settings to control data collection for the bus query 
 
 ### Base ECU
 
-Begin by selecting the base ECU, which contains the definitions of the DIDs you want to read (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smOne.gif)).
+Begin by selecting the base ECU, which contains the definitions of the DIDs you want to read (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smOne.gif)). The same DIDs and DTCs are then read from each ECU. If no base ECU is selected, you can select different DIDs and DTCs for each ECU.
+
+Press the **Select Networks** button to choose the networks to use.
 
 ### Select ECUs / DID Range
 
@@ -31,21 +33,25 @@ You can choose to read from selected ECUs or specify a range of DIDs (Figure 1:!
 
 Press the **Select DIDs/PIDS** button to choose the DIDs/PIDs you want to read from each ECU (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smThree.gif)).
 
+### Select Routines
+
+Press the **Select Routines** button to choose the routines to run on each ECU (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smFour.gif)).
+
 ### Read DTCs / Status Mask
 
-There are three options to control the reading of DTCs (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smFour.gif)):
+There are three options to control the reading of DTCs (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smFive.gif)):
 
-* **Read DTCs:** Log all DTCs from all chosen ECUs if the DTC passes the Status Mask filter. (This must be checked or the other options here will be grayed out.)
-* **Clear DTCs:** Clear DTCs after they have been read.
+* **Read DTCs:** Log all DTCs from all chosen ECUs if the DTC passes the Status Mask filter. (This must be checked to use **Read Extended/Snapshot Records**.)
+* **Clear DTCs:** Clear DTCs after they have been read. Select **Physical Request** to send the clear request to the diagnostic address of each ECU, or **Functional Request** to send it with the functional **Request ID** (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smSeven.gif)). Functional requests apply to ISO 14229 ECUs.
 * **Read Extended/Snapshot Records:** Include the DTC extended (ISO $19/06) and DTC snapshot (ISO $19/04) records.
 
-The **Status Mask** button (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smFive.gif)) shows the current DTC status bit mask in hexadecimal form. To change the mask, click the button and a dialog will appear allowing you to select the mask bits (Figure 3).
+The **Status Mask** button (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smSix.gif)) shows the current DTC status bit mask in hexadecimal form. To change the mask, click the button and a dialog will appear allowing you to select the mask bits (Figure 3).
 
 ![Figure 3: DTC Status Mask dialog box.](../../../../../.gitbook/assets/spyvssalbusquery1_status_mask.gif)
 
-### Read OBD-II VIN and Calibration ID
+### Read VIN and Calibration ID
 
-Select this option (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smSix.gif)) to use J1979 mode $09 to log the VIN (PID $02) and engine control module calibration ID (PID $04).
+The J1979 (OBD-II) options are shown when J1979 is enabled for the base ECU. They read stored, pending, and permanent DTCs and clear DTCs. Select **Read VIN and Calibration ID** to use J1979 mode $09 to log the VIN (PID $02) and engine control module calibration ID (PID $04).
 
 ### Start Options
 
