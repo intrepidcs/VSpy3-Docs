@@ -338,7 +338,7 @@
     * [J1939 DTC Monitor](vehicle-spy-main-menus/main-menu-embedded-tools/j1939-dtc-monitor.md)
     * [BitSmash](vehicle-spy-main-menus/main-menu-embedded-tools/bitsmash.md)
     * [CAN and CAN FD Fuzzing](vehicle-spy-main-menus/main-menu-embedded-tools/can-and-can-fd-fuzzing.md)
-  * [Main Menu: GMLAN](vehicle-spy-main-menus/main-menu-gmlan/README.md)
+  * [Main Menu: GM](vehicle-spy-main-menus/main-menu-gmlan/README.md)
     * [Virtual Networks](vehicle-spy-main-menus/main-menu-gmlan/virtual-networks.md)
     * [GM CGI Bus](vehicle-spy-main-menus/main-menu-gmlan/gm-cgi-bus.md)
   * [Main Menu: Scripting and Automation](vehicle-spy-main-menus/main-menu-scripting-and-automation/README.md)
