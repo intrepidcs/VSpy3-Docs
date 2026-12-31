@@ -4,7 +4,7 @@
 
 After your project is built you can run it over and over.  The project from that point, just like C, references every object in Vehicle Spy by name. So, if you change the name or delete an object in your Vehicle Spy setup that you use in a C project you will need to open Visual Studio and rebuild the project. This also means the C code projects can be reused across Vehicle Spy setups if you manage to keep the names the same for the objects you use.
 
-![Figure 1: Vehicle Spy attempts to find the objects you used in Vehicle Spy using object names but if it cannot you will get an error.](../../../.gitbook/assets/name_lookup_error.png)
+![Figure 1: Vehicle Spy attempts to find the objects you used in Vehicle Spy using object names. If it cannot find an object that the project uses, the Problem Log shows a warning with the project name and the type of object.](../../../.gitbook/assets/name_lookup_error.png)
 
 ### Debugging Your C Code
 

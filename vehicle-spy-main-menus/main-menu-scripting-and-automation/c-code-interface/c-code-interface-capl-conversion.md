@@ -6,7 +6,7 @@ Follow these steps to convert CAPL to C code for use in Vehicle Spy:
 
 1. Verify a [platform and its databases](../../main-menu-setup/network-databases.md) are setup properly.
 2. Open C Code Interface.
-3. Click **Add Project** and select "New Project from Vector CAPL". (Figure 1)
+3. Click **Add Project** and select **New Project From Vector(TM) CAPL...** (Figure 1)
 4. Select the \*.CAN file to convert.\
    &#x20; Verify MS Visual Studio converts the file into a project without errors.
 5.  Build the project in MS Visual Studio. (can use Ctrl+Shift+B)
