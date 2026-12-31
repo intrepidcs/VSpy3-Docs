@@ -25,3 +25,9 @@ Use this optional drop-down box to send the command to a different computer or c
 ### Text API Commands in a CoreMini
 
 In a script that runs in a [CoreMini](../../../../main-menu-tools/utilities-coremini-console/), this command supports only a few Text API commands, such as **appsave** and **apprestore** for [saving and restoring application signals](../../../application-signals/application-signals-save-and-restore.md). A CoreMini ignores the others.
+
+### Example
+
+The script in Figure 2 asks Vehicle Spy if **Auto-Detect Hardware** is on. The result is stored in the application signal **Command Result**, which step 2 then checks.
+
+![Figure 2: Example script that uses the result of a Text API command.](../../../../../.gitbook/assets/fb_text_api_example.png)

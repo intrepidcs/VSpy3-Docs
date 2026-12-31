@@ -18,3 +18,9 @@ Double-clicking the **Value** field brings up a dialog box (Figure 1) to set two
 ![Figure 1: Setting the expression to evaluate and destination step number for the Jump If command.](../../../../../.gitbook/assets/fb_jump_if.gif)
 
 When you insert, paste or delete steps before the destination step, Vehicle Spy updates the step number, so the command still jumps to the same step.
+
+### Example
+
+The script in Figure 2 checks every 100 ms if a message has arrived. When it has, step 1 jumps to step 4, and the script sends a reply. Otherwise, steps 2 and 3 wait and go back to step 1.
+
+![Figure 2: Example script using the Jump If command.](../../../../../.gitbook/assets/fb_jump_if_example.png)
