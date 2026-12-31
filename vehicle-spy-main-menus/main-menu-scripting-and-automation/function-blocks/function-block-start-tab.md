@@ -1,6 +1,6 @@
 # Function Block Start Tab
 
-The settings for [Function Blocks](./) are arranged into tabs that appear in the bottom half of the window. Each type of capture block has a different tab configuration, but they all include a **Start Tab**, which determines when the function block starts and contains related settings.
+The settings for [Function Blocks](./) are arranged into tabs that appear in the bottom half of the window. Each type of function block has a different tab configuration, but they all include a **Start Tab**, which determines when the function block starts and contains related settings.
 
 The typical appearance of this area is shown in Figure 1.
 
@@ -27,6 +27,8 @@ The function block will not run until it is started, either by the user or under
 
 The function block starts when the specified expression evaluates to **True**. When this option is selected, a **Start Expression** box will appear on the screen, as shown in Figure 1. Press the ![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/Functionbutton.gif) button to launch the [Expression Editor](../../../shared-features-in-vehicle-spy/shared-features-expression-builder.md) to build the expression.
 
+This option is not supported in a [CoreMini](../../main-menu-tools/utilities-coremini-console/). To start a block on a condition there, use a [Function Block Action](function-blocks-types/script-type-function-block-commands/script-type-function-block-command-function-block-action.md) command in a script.
+
 The expression is evaluated every poll cycle, the rate of which is based on the Vehicle Spy [Core Loop time](../../main-menu-tools/tools-options/options-performance-settings.md) setting.
 
 ### Start Immediately Embedded Only
@@ -47,18 +49,26 @@ Vehicle Spy also has a feature that automatically assigns hotkeys to start funct
 
 This option appears if you select the **Use Start Expression** start type. Click the **Browse...** button, select an audio (**.wav**) file, and Vehicle Spy will play it when the function block starts.
 
-### Automatically Restart when Complete
+### When Execution Finishes
 
-When enabled, the function block will restart by itself when it has finished. Note that this is the default for [Script Type Function Blocks](function-blocks-types/script-type-function-block.md).
+Selects what the function block does when it has finished:
+
+* **Stop, do nothing:** The block stays stopped until it is started again.
+* **Restart execution:** The block starts again immediately.
+* **Wait for start conditions again:** The block waits for its **Start Type** again. For example, with **Use Start Expression** it starts the next time the expression is **True**.
 
 ### Timing Precision
 
 Determines how quickly the function block is polled. The default setting, **Automatic**, is best for most uses, but you can also select **Milliseconds** or **Microseconds** for slower or faster polling, respectively.
 
+### Custom Step Execution Count
+
+This option appears only for [Script Type Function Blocks](function-blocks-types/script-type-function-block.md). Each time a script is polled, it runs up to 4 steps. Check this box and enter a different number, up to 65535, to change that. For example, a fast loop can run completely each time if the number is at least the number of steps in the loop.
+
 ### Enable Hardware Acceleration
 
 Turning on [Hardware Acceleration](../../main-menu-tools/tools-utilities/utilities-hardware-acceleration.md) can increase the efficiency of [CoreMini](../../main-menu-tools/utilities-coremini-console/) operation.
 
-### Start on Logger Wake Up / Start on Logger Sleep
+### Start on Logger Wake Up / Stop on Logger Sleep
 
-Check either or both boxes to control how the function block behaves when it is running in a logger.
+Check either or both boxes to start the function block when a standalone logger wakes up, or to stop it when the logger goes to sleep.
