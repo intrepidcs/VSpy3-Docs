@@ -58,9 +58,9 @@ As Ethernet Phys became more complicated and supported different speeds and conn
 * All One Time – performs every item in the list once.
 * Send Selected – performs only the selected item or items once.
 * Start Monitor – performs all reads once per second.
-* Stops Monitor – stops the monitor operation.
+* Stop Monitor – stops the monitor operation.
 
-_Note: all values in Hex except Phy Address/Port_
+_Note: all values in Hex, including the Phy Address/Port. For example, enter 10 for address 16. The **MDIO Bus Index** column selects the MDIO bus of the device._
 
 <figure><img src="../.gitbook/assets/Controls.jpg" alt=""><figcaption></figcaption></figure>
 
@@ -74,7 +74,7 @@ _Note: all values in Hex except Phy Address/Port_
 * Line 2 reads Phy ID Reg1 from phy address 16 using Clause 22
 * Line 3 reads Phy ID Reg2 from phy address 16 using Clause 22
 
-#### Clause 45 Exampl&#x65;_:_
+#### Clause 45 Example:
 
 <figure><img src="../.gitbook/assets/Example2.jpg" alt=""><figcaption></figcaption></figure>
 
