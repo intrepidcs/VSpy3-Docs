@@ -17,7 +17,7 @@ Each place where a hotkey is supported has a drop-down box where you can select 
 * Function keys F6 through F12 (F1 through F5 are [predefined within Vehicle Spy](../../../../shared-features-in-vehicle-spy/shared-features-predefined-function-keys.md)).
 * Ctrl+F1 through Ctrl+F12.
 * Ctrl+0 through Ctrl+9.
-* Joystick 1 through Joystick 9.
+* Joy 1 through Joy 10 (joystick buttons).
 
 Naturally, using joystick buttons requires a joystick to be set up on the computer where Vehicle Spy is running.
 
