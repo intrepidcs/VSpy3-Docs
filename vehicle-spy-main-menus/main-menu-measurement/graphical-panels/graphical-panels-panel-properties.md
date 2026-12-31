@@ -11,6 +11,7 @@ To access panel properties, ensure that the panel is [unlocked](graphical-panels
 | Property     | Description                                                                                                                                                                                                        |
 | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Caption      | The name of the panel. This name is shown in the [list of panel tabs](graphical-panels-select-and-work-with-panels.md), and right-clicking a tab and selecting **Rename** will bring you to this property to edit. |
+| ForeColor | Specifies the foreground color of the panel. |
 | BackColor    | Specifies the background color of the panel.                                                                                                                                                                       |
 | RemoteClient | Allows you to select a PC to make a connection for remote graphical panels.                                                                                                                                        |
 | RemotePanel  | The name of the remote panel to which a connection should be made.                                                                                                                                                 |
