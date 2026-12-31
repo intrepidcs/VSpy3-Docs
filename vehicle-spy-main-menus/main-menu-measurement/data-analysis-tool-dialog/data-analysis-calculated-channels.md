@@ -2,7 +2,7 @@
 
 The [Data Analysis](../data-analysis/) tool can plot channels extracted from data files, but it can also create and plot new channels using calculations based upon extracted channels.\
 \
-Calculated channels are created using the Expression dialog shown in Figure 1. To open the Expression dialog, right click on the channel list in either the [Tool Dialog](./) or [Channel Value Pane](../data-analysis-channel-value-pane.md) areas. Next, select "Create a calculated channel" and the dialog will open.
+Calculated channels are created using the Expression dialog shown in Figure 1. To open the Expression dialog, right click on the channel list in either the [Tool Dialog](./) or [Channel Value Pane](../data-analysis-channel-value-pane.md) areas. Next, select "Manage calculated channels..." and the dialog will open.
 
 ![Figure 1: Expression dialog for editing Calculated Channels.](../../../.gitbook/assets/spyDACalculatedChannelSetup.gif)
 
