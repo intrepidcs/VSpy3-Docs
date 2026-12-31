@@ -4,7 +4,7 @@ If a Keyword 2000 ECU is selected on the [ECUs](../../main-menu-setup/ecus-view/
 
 ![Figure 1: The setup tabs for Keyword 2000 diagnostic data items share a 3 part interface.](../../../.gitbook/assets/spyecusk2k.gif)
 
-The area on the left (Figure 1: ![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smOne.gif)) has a list for finding, selecting, and editing diagnostic items. The "**+**" and "**-**" buttons add and delete items in the list. The cut, copy, and paste buttons will cut, copy, and paste items in the list. Type in the search field above the list to quickly find items in a long list.
+The area on the left (Figure 1: ![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smOne.gif)) has a list for finding, selecting, and editing diagnostic items. The **+** and trash can buttons add and delete items in the list. The cut, copy, and paste buttons will cut, copy, and paste items in the list. Type in the search field above the list to quickly find items in a long list.
 
 The upper right area (Figure 1: ![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smTwo.gif)) defines basic aspects of the item selected in the list. The first field is the item's short name used for display throughout Vehicle Spy. The second field is the item's hexadecimal identifier and varies slightly depending upon the item type. For LIDs and IDs it is a 1 byte Identifier or Parameter ID. For Memory Data it is a 2 to 4 byte Start Memory Address. The third field can have a long description to help understand what the item is or describe its data.
 
@@ -16,4 +16,4 @@ Diagnostic Trouble Codes (DTCs) requested from a Keyword 2000 ECU can include ex
 
 ### Saving Changes
 
-When finished making changes don't forget to click the **Save Database Changes** button located at the top of the ECUs view, above the tabs. This will store the changes into the [diagnostics database](../../main-menu-setup/network-databases.md) file (\*.gmd).
+When finished making changes don't forget to click the **Save Platform Changes** button in the main toolbar. This will store the changes into the [diagnostics database](../../main-menu-setup/network-databases.md) file (\*.gmd).

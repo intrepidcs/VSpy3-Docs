@@ -34,7 +34,7 @@ The general flow of tasks to get a FlexRay connection running in Vehicle Spy is:
 
 1. Configure the FlexRay cluster and node parameters within ICS hardware with these methods:
 2.
-   1. In [Network Databases](../../main-menu-setup/network-databases.md), load a FIBEX or ARMXL file.
+   1. In [Network Databases](../../main-menu-setup/network-databases.md), load a FIBEX or ARXML file.
    2. On the FlexRay Controllers Configuration tab, edit the cluster and node parameters.
 3. On the State/Action and Configuration tabs, select startup and synchronization options.
 4. Verify ICS FlexRay hardware is connected to PC USB and a FlexRay network.
