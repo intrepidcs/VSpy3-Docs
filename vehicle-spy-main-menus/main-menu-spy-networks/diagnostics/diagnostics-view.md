@@ -2,9 +2,9 @@
 
 Diagnostic jobs are launched using the Diagnostics screen (Figure 1) in Vehicle Spy. This screen is found under **Spy Networks> Diagnostics**.\
 \
-Use the **+ button** in the upper left \*\*\*\* to add jobs from the specified diagnostic service. You can remove a job by selecting the - button from the same area.\
+Use the **+ button** in the upper left to add jobs from the specified diagnostic service. You can remove a job by clicking the trash can button from the same area.\
 \
-Jobs will be listed under the **Name** field on the left (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smOne.gif)). To launch a job, click the gray button just right of its name (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smTwo.gif)). The job **Status** column (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smThree.gif)) will tell you if the job is running or complete.\
+Jobs will be listed under the **Name** field on the left (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smOne.gif)). To launch a job, click the box next to its name in **Tree** (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smTwo.gif)), or the button to the left of its status in **List**. The job **Status** column (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smThree.gif)) will tell you if the job is running or complete. The result of the selected job, for example **Success**, is shown above the list.\
 \
 The response data appears in three locations in different formats. The simplest two are found in the **Results** area (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smFour.gif)).\
 \
