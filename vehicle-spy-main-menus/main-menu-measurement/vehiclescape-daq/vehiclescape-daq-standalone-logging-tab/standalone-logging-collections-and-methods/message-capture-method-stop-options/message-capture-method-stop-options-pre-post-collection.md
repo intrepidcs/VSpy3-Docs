@@ -8,14 +8,14 @@ Figure 1 shows the default appearance of the **Stop** subsection of the Standalo
 
 ### Stop on expression
 
-The **Stop on expression** box controls the overall behavior of this stop option. Check the box to have logging stop when the expression is true, then use the ![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/Functionbutton.gif) button to select the expression using the [Expression Editor](../../../../../../shared-features-in-vehicle-spy/shared-features-expression-builder.md).
+The **Stop on expression** box controls the overall behavior of this stop option. Check the box to have logging stop when the expression is true, then use the ![](../../../../../../.gitbook/assets/fxbutton.gif) button to select the expression using the [Expression Editor](../../../../../../shared-features-in-vehicle-spy/shared-features-expression-builder.md).
 
 Checking the box enables these optional features:
 
 * **changing:** If checked, logging stops when the specified expression changes.
 * **Timeout sec:** If logging doesn't stop due to the expression becoming true (or changing, if the **changing** box is checked) then it will time out and stop automatically after the specified number of seconds. Set this value to 0 to disable the timeout feature (so logging will only stop based on the expression logic).
 
-**Note:** Checking the **Stop on expression** box changes some **Pre-Trigger and Post-Trigger** settings (see below) and removes the **Stop** option from [Restart Options](../message-capture-method-restart-options.md).
+**Note:** Checking the **Stop on expression** box changes some **Pre-Trigger and Post-Trigger** settings (see below).
 
 ### Pre-Trigger and Post-Trigger Settings
 
