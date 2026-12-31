@@ -19,3 +19,7 @@ You can change the jump target in several ways:
 As you change the value, the magenta box will move accordingly. Press the **Enter** key to finalize your selection.
 
 ![Figure 1: Selecting a destination step for the Jump To command.](../../../../../.gitbook/assets/fb_jump_to.gif)
+
+### Example
+
+The script in Figure 1 sends a message with a counter every 100 ms. Step 1 sets the counter to 0. After that, the **Jump To** command in step 6 always goes back to step 2, so the counter is not set to 0 again.
