@@ -9,7 +9,9 @@ This command stops the execution of the script and displays a popup window conta
 Double-click in the **Value** cell for the command to launch the [Expression Builder](../../../../../shared-features-in-vehicle-spy/shared-features-expression-builder.md), which is where the message to be shown to the user is entered. The message must appear in the **Expression** field. Two common options here are:
 
 * **Signal Value:** Choose a message signal or application signal and its value will be shown in the window.
-* **Text String:** Enter a text string into the **Expression** field. If you choose this option, be sure to check **Evaluate as text**, located under the **Expression** text entry box.
+* **Text String:** Enter a text string into the **Expression** field. If you choose this option, be sure to check **Evaluate as text**, located to the right of the **Expression** text entry box.
+
+If the **Expression** field is empty, the window shows **This function block has been paused.**
 
 Note that you can use simple HTML formatting in a text string, such as **\<b>** and **\</b>** to bold text, **\<u>** and **\</u>** to underline it, and **\<i>** and **\</i>** to show it in italics.
 
@@ -19,4 +21,4 @@ When the script in Figure 1 is run, it causes the window seen in Figure 2 to be 
 
 ![Figure 1: Example script using the Pause command.](../../../../../.gitbook/assets/fb_pause_1.gif)
 
-![Figure 1: Window displayed by Pause command.](../../../../../.gitbook/assets/fb_pause_2.gif)
+![Figure 2: Window displayed by Pause command.](../../../../../.gitbook/assets/fb_pause_2.gif)
