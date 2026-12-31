@@ -10,10 +10,10 @@ Refer to **Table 1** for a brief description of each selection.
 
 | Setup Menu Selection                                              | Description                                                      |
 | ----------------------------------------------------------------- | ---------------------------------------------------------------- |
-| [Hardware](../main-menu-spy-networks/networks/setup-a-network.md) | Opens the Network view to configure hardware                     |
-| [Setup platforms](setup-platforms.md)                             | Opens a dialog to add, rename, copy, or remove platforms         |
+| [Device Manager](../main-menu-spy-networks/networks/setup-a-network.md) | Opens ICS Device Manager to configure hardware. Vehicle Spy must be offline. |
+| [Setup Platforms](setup-platforms.md)                             | Opens a dialog to add, rename, copy, or remove platforms         |
 | [Network Databases](network-databases.md)                         | Opens the Network Database view to configure database platforms. |
-| [ECU Diagnostic Database Databases](ecus-view/)                   | Opens the ECUs view to setup diagnostic information for ECUs.    |
+| [ECU Diagnostic Databases](ecus-view/)                   | Opens the ECUs view to setup diagnostic information for ECUs.    |
 |                                                                   |                                                                  |
 | [Data Cache Disk Streaming](data-cache-disk-streaming.md)         | Configures data cache disk streaming in Vehicle Spy.             |
 |                                                                   |                                                                  |
