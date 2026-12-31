@@ -14,7 +14,7 @@ There are two types of comments: those that document other commands, and standal
 
 To add a comment to another command, simply enter it into the **Comment** field of that command. The "//" prefix visually separates the comment and is added automatically by Vehicle Spy.
 
-### Entering a Standalone Comments
+### Entering a Standalone Comment
 
 To create a standalone comment, enter it into the **Comment** field of a blank step. When you are finished, Vehicle Spy will add the "//" prefix and then move the comment over to the **Description** field, showing that the step is only a comment with no other command. Note that if you want to edit the comment, double-click in the **Comment**field for the step, not the **Description** field.
 
