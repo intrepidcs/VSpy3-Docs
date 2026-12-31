@@ -45,4 +45,4 @@ As shown in Figure 1, capture type function blocks have their parameters divided
 * [Stop and Trigger](capture-type-function-block-stop-and-trigger-tab.md): In this tab you tell Vehicle Spy how much data to capture and how to capture it.
 * [Storage](capture-type-function-block-storage-tab.md): Here you decide when to save the captured data and what formats and options to use.
 * [Data](capture-type-function-block-data-tab.md): This is a read-only tab where you can view messages as they are being captured.
-* **Notes:** Here you can write your own notes about the block.
+* **Notes**: Here you can write your own notes about the block.
