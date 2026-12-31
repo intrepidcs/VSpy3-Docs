@@ -35,7 +35,7 @@ Use the **Add**, **Edit**, and **Delete** buttons (Figure 1:![](https://cdn.intr
 
 * **Available Sources** - Select the frame to transmit the PDUs in. The list contains every source the database defines PDUs for on the selected network.
 * **Description** - The name shown in the PDUs tab. It defaults to the selected source; type a different name to keep it. A description is required.
-* **PDUs** - Check the PDUs to include in the transmitter. Each entry shows the PDU name and its header ID. When adding a transmitter, every PDU for the source is checked by default. Right click the list for **Select All** and **Unselect All**. At least one PDU must be checked.
+* **PDUs** - Check the PDUs to include in the transmitter. Each entry shows the PDU name and its header ID. When adding a transmitter, every PDU for the source is checked by default. To find a PDU in a long list, type part of its name or header ID in the search box above the list. Right click the list for **Select All** and **Unselect All**. At least one PDU must be checked.
 * **Ethernet frame properties** - For an Ethernet source, the grid shows the **Source MAC**, **Destination MAC**, **Source IP**, **Source Port**, **Destination IP**, **Destination Port**, and **VLAN** for the frame. The IP addresses, ports, and VLAN default from the database. The MAC addresses default to 00:FC:70:00:00:00 (source) and 00:FC:70:00:00:01 (destination). Click a value to change it, or double click **VLAN** to open the VLAN settings dialog. Vehicle Spy checks the addresses and ports when **OK** is clicked.
 
 Click **OK** to save the transmitter. PDU transmitters are saved with the setup file.
