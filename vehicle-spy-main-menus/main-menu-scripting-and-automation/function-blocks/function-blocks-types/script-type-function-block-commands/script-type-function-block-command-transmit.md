@@ -6,6 +6,12 @@ This command allows a [transmit message](../../../../main-menu-spy-networks/mess
 
 ### Value Field Parameters
 
-Clicking in the **Value** field will show a list of all defined transmit messages, so you can select the one you want to transmit (Figure 1). Naturally, this command cannot be used if there are no transmit messages in the current setup; you will only be able to select **(None)** and Vehicle Spy will show the error **Transmitting an unknown message**.
+Double-click in the **Value** field to show a list of all defined transmit messages, grouped by network, so you can select the one you want to transmit (Figure 1). To find a message in a long list, type part of its name in the **Search** box. Naturally, this command cannot be used if there are no transmit messages in the current setup; you will only be able to select **(None)** and Vehicle Spy will show the error **Transmitting an unknown message**.
 
-![Figure 1: Selecting a message with the Transmitcommand.](../../../../../.gitbook/assets/fb_transmit.gif)
+![Figure 1: Selecting a message with the Transmit command.](../../../../../.gitbook/assets/fb_transmit.gif)
+
+### Example
+
+The script in Figure 2 sends **CAN Message A**, waits 50 ms, and sends **CAN Message B**. It then waits one second and repeats.
+
+![Figure 2: Example script using the Transmit command.](../../../../../.gitbook/assets/fb_transmit_example.png)
