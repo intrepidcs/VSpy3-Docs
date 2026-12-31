@@ -2,7 +2,7 @@
 
 The [Data Analysis](../data-analysis/) plotter graphs channels (or signals) found in data files. The plotter has many features giving it the flexibility to fit your needs.\
 \
-To graph a channel simply select a data file and a channel in the [Tool Dialog](../data-analysis-tool-dialog/). The channel can also be dragged and dropped from the Tool Dialog into the plotter. The x and y axes will automatically adjust to fit the data.\
+To graph a channel simply select a data file and a channel in the [Tool Dialog](../data-analysis-tool-dialog/). The channel can also be dragged and dropped from the Tool Dialog into the plotter. The x and y axes will automatically adjust to fit the data. By default all channels share one normalized y-axis. To give each channel its own y-axis, clear **Show Normalized Axis** on the Graph tab of the [Plotter Options](data-analysis-plotter-options.md) window.\
 \
 In Figure 1 the two vertical lines numbered 1 and 2 are adjustable time cursors. Time cursors can help pinpoint data, assist with zoom control, and analyze channel statistics. A time cursor is activated using keyboard hotkeys 1 or 2 or by clicking on its handle with the tip of the mouse cursor. An active cursor will turn red and can be moved by double clicking on the plot or using drag and drop on its handle. The [Messages](../../main-menu-spy-networks/messages-view/) view will synchronize in time with the current location of the active cursor. ICS licensed 3G hardware (FIRE, Red, Yellow, VCAN3) must be connected for the time synchronization feature to work.
 
@@ -22,7 +22,7 @@ To scale the plot manually in the x or y directions, use the [Zoom Toolbar](../d
 
 ### Plotter Labels and General Appearance
 
-The graph has a default name assigned to it. The x-axis is labeled with the data file name. The y-axis is labeled with the channel name.\
+The graph has a default name assigned to it. The x-axis is labeled with the data file name. When the channels have their own y-axes, each y-axis is labeled with the channel name.\
 \
 The x-axis label cannot be edited. To change the graph or y-axis labels, double click on them and use the Edit Text Dialog. To add custom text or arrow labels, use the [Main Toolbar](../data-analysis/data-analysis-main-menus-and-toolbar.md).\
 \

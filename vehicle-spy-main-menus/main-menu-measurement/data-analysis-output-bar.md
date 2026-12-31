@@ -6,7 +6,7 @@ The [Data Analysis](data-analysis/) Output Bar (Figure 1) lists data points in s
 
 Columns are added for each channel selected in the data file. The "X" column lists the message timestamps from the Vehicle Spy data files.
 
-For any channel, every value of X (timestamp) will have an actual or an interpolated channel value. Actual channel values from the data file are colored black. Interpolated channel values that are not in the actual data file are colored light gray.
+For any channel, every value of X (timestamp) will have an actual or an interpolated channel value. Actual channel values from the data file are colored black. Interpolated channel values that are not in the actual data file are colored light gray. The rows between the two time cursors are highlighted in yellow.
 
 Columns can be rearranged by clicking the column header to highlight the entire column then dragging and dropping the column header to the desired location.
 
