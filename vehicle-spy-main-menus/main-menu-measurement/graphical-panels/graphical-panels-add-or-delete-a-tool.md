@@ -2,7 +2,7 @@
 
 ### Add a Tool
 
-To add a tool to a graphical panel, start by selecting it from the toolbar near the bottom of the Graphical Panels view (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smOne.gif)). Then click anywhere on the panel to add the tool (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smTwo.gif)).After adding the tool, you can freely [move](graphical-panels-move-a-tool.md) it by clicking and dragging. You can also [resize](graphical-panels-resize-a-tool.md) the tool by clicking one of the four corner control handles and dragging it in the appropriate direction.
+To add a tool to a graphical panel, start by selecting it from the toolbar near the bottom of the Graphical Panels view (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smOne.gif)). Then click anywhere on the panel to add the tool (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smTwo.gif)). After adding the tool, you can freely [move](graphical-panels-move-a-tool.md) it by clicking and dragging. You can also [resize](graphical-panels-resize-a-tool.md) the tool by clicking one of the four corner control handles and dragging it in the appropriate direction.
 
 ### Properties
 
@@ -21,6 +21,9 @@ You can right-click to bring up a context menu with various options for working 
 | Option         | Description                                                                                                                                                            |
 | -------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Lock           | Switches between edit mode and run mode. When a panel is [locked](graphical-panels-lock-panels.md) you can interact with its controls, but cannot move or change them. |
+| Add            | Adds a tool to the panel. Select the type of tool from the submenu.                                                                                                    |
+| Align          | Lines up a group of selected tools. See [Format a Tool Group](graphical-panels-format-align-or-resize-a-tool-group.md).                                                |
+| Make Same Size | Gives a group of selected tools the same width, height, or both.                                                                                                       |
 | Copy           | Saves a copy of the selected control to the Windows Clipboard.                                                                                                         |
 | Paste          | Adds a copied control from the Windows Clipboard to the current panel.                                                                                                 |
 | Delete         | Removes a control from the panel.                                                                                                                                      |

@@ -16,6 +16,6 @@ One easy way to create a floating panel is to simply right-click the panel's tab
 
 Whenever at least one tool is present on a graphical panel, Vehicle Spy will add an item to the **Measurement** menu called **Floating Panels**. This entry contains a submenu that allows you to float graphical panels and perform other functions with them; an example of the menu can be seen in Figure 3.
 
-Selecting a panel by name from this menu will float it; for example, choosing **Panel 1** will create a floating Panel 1 window like that shown in Figure 1. You can also select **Close All** to immediately close any current floating panels, or **Cascade** to neatly arrange floating panels with their top left corners aligned and offset.
+Selecting a panel by name from this menu will float it; for example, choosing **Panel 1** will create a floating Panel 1 window like that shown in Figure 1. When at least one panel is floating, the menu also has **Close All** to immediately close any current floating panels, **Cascade** to neatly arrange floating panels with their top left corners aligned and offset, and **Bring all to front** to show the floating panels in front of other windows.
 
 ![Figure 3: The Floating Panels menu creates a submenu whenever at least one graphical panel has a tool defined.](../../../.gitbook/assets/panel_floating.gif)
