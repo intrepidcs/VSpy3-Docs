@@ -38,3 +38,9 @@ Most of these jobs work with [application signals](../../../application-signals/
 * **DOIP\_RESET** needs no signal.
 
 Select every signal that is shown. If one is missing, the function block shows an error.
+
+### Example
+
+The script in Figure 2 runs a diagnostic job once. The **Call** action waits until the job is finished, so the results are complete when step 2 saves them.
+
+![Figure 2: Example script that runs a diagnostic job and saves its results.](../../../../../.gitbook/assets/fb_diag_job_action_example.png)

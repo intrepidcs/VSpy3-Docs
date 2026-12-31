@@ -31,3 +31,9 @@ Specifies what the script should do:
 Allows you to select the DAQ to which the selected action should be applied. The DAQ jobs in the current Vehicle Spy setup will be listed in the box on the right (Figure 1); simply click the one you want before pressing the **OK** button.\
 \
 The **Find** box allows you to more easily find the right DAQ in setups where there are many. Type a string in the box to filter the list of DAQ configurations shown in the selection box, so that only those that match appear. Press **Clear** to resume showing all DAQ setups again.
+
+### Example
+
+The script in Figure 2 starts a DAQ job, lets it collect data for 10 seconds, and then stops it.
+
+![Figure 2: Example script that runs a DAQ job for 10 seconds.](../../../../../.gitbook/assets/fb_daq_action_example.png)

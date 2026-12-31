@@ -30,3 +30,9 @@ Selects the storage medium for the **Start** and **Download (USB)** actions:
 This option is enabled for the **Download (USB)** action. Press the ![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/ellipsis.gif) button to bring up a Windows file selection dialog box. Navigate to the desired CoreMini (**.vs3cmb**) file and select it; the name will be shown in the adjacent text box.
 
 Vehicle Spy keeps a copy of the file in the setup. If you compile the CoreMini again, select the file again to update the copy.
+
+### Example
+
+The script in Figure 2 restarts a CoreMini. When the application signal **Restart CoreMini** is set to 1, for example from a graphical panel, the script stops the CoreMini, waits one second, and starts it again.
+
+![Figure 2: Example script that restarts a CoreMini.](../../../../../.gitbook/assets/fb_coremini_action_example.png)
