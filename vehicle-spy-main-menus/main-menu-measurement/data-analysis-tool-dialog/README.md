@@ -26,10 +26,10 @@ To select a channel, first display a channel list by clicking on a numbered data
 
 ![Figure 2: Example of a channel selection in the Tool Dialog.](../../../.gitbook/assets/spyDAToolDialogChannel.gif)
 
-Channel measurement columns can be enabled with the [Plotter Options](../data-analysis-plotter-area/data-analysis-plotter-options.md) window, Channel List tab. Open the window by selecting "Options" from the right click menu or the "Configurations" main menu. Descriptions of each channel measurement are in the [Channel Value Pane](../data-analysis-channel-value-pane.md) help topic because the same measurements can be displayed there too.\
+Channel measurement columns can be enabled with the [Plotter Options](../data-analysis-plotter-area/data-analysis-plotter-options.md) window, Channel List tab. Open the window by selecting "Program Default Options" from the "Configurations" main menu. Descriptions of each channel measurement are in the [Channel Value Pane](../data-analysis-channel-value-pane.md) help topic because the same measurements can be displayed there too.\
 \
 Each column header in the channel list can be clicked to sort the column A-Z or Z-A. Also, the measurement columns can be rearranged by dragging and dropping their column headers to desired locations.\
 \
 The entry field just above the channel column headers is used to filter the channel list. For example, enter the text "speed" to only show channel labels containing the text "speed". Leave the filter field blank to see all channels in the data file.\
 \
-There is an extensive right mouse menu while hovering over the channel selection list. The right mouse menu selections are straightforward, but more help is available for the [Create calculated channel](data-analysis-calculated-channels.md) selection.
+There is an extensive right mouse menu while hovering over the channel selection list. The right mouse menu selections are straightforward, but more help is available for the [Manage calculated channels](data-analysis-calculated-channels.md) selection.

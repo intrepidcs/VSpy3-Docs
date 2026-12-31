@@ -6,7 +6,7 @@ The [Data Analysis](data-analysis/) Channel Value Pane can toggle plotter channe
 
 The Channel Value Pane lists all channels selected from the [Tool Dialog](data-analysis-tool-dialog/). Click a channel checkbox to toggle the plotter display of that channel on and off.\
 \
-The channel measurement columns (Table 1) can be enabled on the Graph Legend tab on the [Plotter Options](data-analysis-plotter-area/data-analysis-plotter-options.md) window. Open the window by selecting "Options" from the right click menu or the "Configurations" main menu.\
+The channel measurement columns (Table 1) can be enabled on the Graph Legend tab on the [Plotter Options](data-analysis-plotter-area/data-analysis-plotter-options.md) window. Open the window by selecting "Program Default Options" from the "Configurations" main menu.\
 \
 Each column header in the channel list can be clicked to sort the column A-Z or Z-A. Also, the measurement columns can be rearranged by dragging and dropping their column headers to desired locations.
 
@@ -36,4 +36,4 @@ Each column header in the channel list can be clicked to sort the column A-Z or 
 | XValue@C1           | X-axis value of cursor #1.                                                                                                                             |
 | XValue@C2           | X-axis value of cursor #2.                                                                                                                             |
 
-There is an extensive right mouse menu while hovering over the Channel Value Pane. The right mouse menu selections are straightforward, but more help is available for the [Create calculated channel](data-analysis-tool-dialog/data-analysis-calculated-channels.md) selection.
+There is an extensive right mouse menu while hovering over the Channel Value Pane. The right mouse menu selections are straightforward, but more help is available for the [Manage calculated channels](data-analysis-tool-dialog/data-analysis-calculated-channels.md) selection.

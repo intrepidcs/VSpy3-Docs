@@ -26,10 +26,10 @@ The graph has a default name assigned to it. The x-axis is labeled with the data
 \
 The x-axis label cannot be edited. To change the graph or y-axis labels, double click on them and use the Edit Text Dialog. To add custom text or arrow labels, use the [Main Toolbar](../data-analysis/data-analysis-main-menus-and-toolbar.md).\
 \
-Display features such as colors, line styles, and font styles can be changed using the [Plotter Options](data-analysis-plotter-options.md) window. This window is opened by selecting "Options" from the right click menu or the "Configurations" main menu.\
+Display features such as colors, line styles, and font styles can be changed using the [Plotter Options](data-analysis-plotter-options.md) window. This window is opened by selecting "Selected Graph Options" from the right click menu or "Program Default Options" from the "Configurations" main menu.\
 \
 Once you have the plot looking like you want you can copy it to the clipboard using the "Edit" main menu.
 
 ### Advanced Plotting Methods
 
-The plotter can do much more than graph just one data file and one channel versus time. Please refer to [advanced plotting methods](data-analysis-advanced-plotting-methods.md) for more details.
+The plotter can do much more than graph just one channel versus time. Please refer to [advanced plotting methods](data-analysis-advanced-plotting-methods.md) for more details.
