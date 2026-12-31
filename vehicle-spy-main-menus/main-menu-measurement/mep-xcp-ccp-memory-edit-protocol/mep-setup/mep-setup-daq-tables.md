@@ -8,7 +8,7 @@ Each ODT can have multiple [A2L file data items](./#a2l-file-data-item-tree-refe
 
 ![Figure 1: The MEP Setup DAQ Tables tab displays information regarding event based DAQ'ing.](../../../../.gitbook/assets/spyMEPSetupDAQTables.gif)
 
-The DAQ Tables tab will show information after Vehicle Spy goes online in MEP mode with an ECU while VehicleScape DAQ has at least one A2L file data item assigned to an event. Refer to Table 1 to help understand the information shown in the DAQ Tables area.
+The DAQ Tables tab shows the DAQ lists of the ECU. An item appears here after it is assigned to an event in VehicleScape DAQ. Refer to Table 1 to help understand the information shown in the DAQ Tables area.
 
 **Table 1: MEP Setup DAQ Tables Items**
 
@@ -18,7 +18,6 @@ The DAQ Tables tab will show information after Vehicle Spy goes online in MEP mo
 | \_FirstPID        | Number assigned to the first ODT in this DAQ list.                   |
 | \_Event           | Event number that this DAQ list is part of. (-1 if not assigned)     |
 | \_Full            | 0 false/1 true. True if this DAQ list is full.                       |
-| \_HasItems        | 0 false/1 true. True if this DAQ list has any data items.            |
 | \_Size            | Maximum number of ODTs in this DAQ list.                             |
 |                   |                                                                      |
 | ODT\_#            | Object Descriptor Table number within this DAQ list.                 |

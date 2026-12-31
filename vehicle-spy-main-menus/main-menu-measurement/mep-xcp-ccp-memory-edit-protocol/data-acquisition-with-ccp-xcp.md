@@ -17,17 +17,17 @@ To perform standard data acquisition over CCP/XCP:\\
 1. On MEP/Setup view:
 2.
    * [Add an A2L file](mep-setup/#a2l-file-data-item-tree-refer-to-figure-1).
-   * Verify the [DAQ Delays](mep-setup/mep-setup-properties.md#daq-delays) on the Properties tab.
 3. On [VehicleScape DAQ - Channels tab](../vehiclescape-daq/vehiclescape-daq-channels-tab.md):
 4.
    * Add desired A2L file items to the "Selected Channels For Test" area.
-   * Double click or use the right mouse menu on A2L items to assign High/Normal/Low priority.
+   * Use the **Rate** selection on the right mouse menu to assign a High, Normal, or Low polling rate to A2L items.
+   * Verify the times for each rate in the **Polling / Decimation Setup** area.
 5. Take Vehicle Spy online with the ECU in "[Run with MEP](mep-setup/)" mode.
 6. View or store results in many places such as the [Value Editor](mep-value-editor.md), [VehicleScape DAQ - Online tab](../vehiclescape-daq/vehiclescape-daq-online-tab.md), [Signal Plot](../signal-views/signal-plot.md), [Signal List](../signal-views/signal-list.md), or [Graphical Panels](../graphical-panels/).
 
-As shown in Figure 1, the DAQ Delays in MEP determine the update rates of A2L items in VehicleScape DAQ depending on their chosen priorities. Lower delay times will make measurements appear closer to "real time", but also take up more network bandwidth and ECU resources.
+As shown in Figure 1, the Low, Normal, and High times in the **Polling / Decimation Setup** area determine the update rates of A2L items in VehicleScape DAQ depending on their chosen rates. Lower times will make measurements appear closer to "real time", but also take up more network bandwidth and ECU resources.
 
-![Figure 1: Standard DAQ'ing with CCP/XCP is established with DAQ Delays in MEP being assigned to A2L item priorities in VehicleScape DAQ.](../../../.gitbook/assets/spyMEP_DAQing_Standard.gif)
+![Figure 1: Standard DAQ'ing with CCP/XCP is established by assigning a polling rate to A2L items in VehicleScape DAQ.](../../../.gitbook/assets/spyMEP_DAQing_Standard.gif)
 
 ### Event Based DAQ Method
 
@@ -36,11 +36,11 @@ To perform event based data acquisition over CCP/XCP:
 1. On MEP/Setup view:
 2.
    * [Add an A2L file](mep-setup/#a2l-file-data-item-tree-refer-to-figure-1).
-   * Verify the [CCP Event Setup](mep-setup/mep-setup-properties.md#ccp-event-setup) on the Properties tab.
+   * Verify the [Event Setup](mep-setup/mep-setup-properties.md#event-setup) on the Properties tab.
 3. On [VehicleScape DAQ](../vehiclescape-daq/vehiclescape-daq-channels-tab.md) - Channels tab:
 4.
    * Add desired A2L file items to the "Selected Channels For Test" area.
-   * Double click or use the right mouse menu on A2L items to assign them to CCP Events.
+   * Use **Rate > CCP/XCP DAQ Events** on the right mouse menu to assign A2L items to an event.
 5. Take Vehicle Spy online with the ECU in "[Run with MEP](mep-setup/#a2l-file-data-item-tree-refer-to-figure-1)" mode.
 6. View or store results in many places such as the [Value Editor](mep-value-editor.md), [VehicleScape DAQ - Online tab](../vehiclescape-daq/vehiclescape-daq-online-tab.md), [Signal Plot](../signal-views/signal-plot.md), [Signal List](../signal-views/signal-list.md), or [Graphical Panels](../graphical-panels/).
 
