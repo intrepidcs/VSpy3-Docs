@@ -7,7 +7,7 @@ The **Set Value If** command combines the [If](script-type-function-block-comman
 * **Expression is True:** The **Set Value** statement is executed, and then the commands following the **Set Value If** are _also_ executed, just as would have occurred if this had been a normal **If** statement that evaluated as **True**.
 * **Expression is False:** The **Set Value** statement is _not_ executed, and all the following commands are skipped until the next **Else**, **Else If** or **End If** statement is seen, just as if this had been a normal **If** statement that evaluated as **False**.
 
-From a logical standpoint, then, there is no difference between one **Set Value If** command and separate **If** and **Set Value** commands. In Figure 1, Steps 1 to 5 and Steps 7 to 10 do basically the same thing.
+One **Set Value If** command does the same job as separate **If** and **Set Value** commands. In Figure 1, Steps 1 to 5 and Steps 7 to 10 give the same result.
 
 ![Figure 1: The same script using separate If and Set Value commands (steps 1 to 5) and the Set Value If command (steps 7 to 10).](../../../../../.gitbook/assets/fb_set_value_if_1.gif)
 
