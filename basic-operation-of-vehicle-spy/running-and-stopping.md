@@ -1,12 +1,12 @@
 # Running and Stopping
 
-Vehicle Spy can run in a several different modes: Run with Transmit, Run with MEP, Run Monitor Only, Run Simulation, Run Analysis, and Run with remote neoVI. These options are selected by clicking the drop down arrow (Figure 1) next to the blue Start/Stop button.
+Vehicle Spy can run in several different modes: Run with Transmit, Run with MEP, Run Monitor Only, Run Simulation, and Run Analysis. These options are selected by clicking the drop down arrow (Figure 1) next to the blue Start/Stop button.
 
 ![Figure 1: Run and Stop Vehicle Spy by clicking the blue Start/Stop button.](../.gitbook/assets/spyrunningandstopping1.gif)
 
 **Run with Transmit mode (Online)**: Use this mode to connect and start communicating and monitoring a network. This mode will allow messages to be received and transmitted on the bus.
 
-**Run with MEP mode (Online MEP)**: Use [Memory Edit Protocol](../vehicle-spy-main-menus/main-menu-measurement/mep-xcp-ccp-memory-edit-protocol/) to connect with ECUs that support CCP/XCP while also getting all features from Transmit mode.
+**Run with MEP mode (Online MEP)**: Use [Memory Edit Protocol](../vehicle-spy-main-menus/main-menu-measurement/mep-xcp-ccp-memory-edit-protocol/) to connect with ECUs that support CCP/XCP while also getting all features from Transmit mode. This choice is in the list only when the setup has an ECU that uses MEP.
 
 **Run Monitor Only mode**: Use this mode to only see messages on the bus and not transmit anything.
 
@@ -18,21 +18,19 @@ Simulating with a file includes some tools for controlling the replay as shown i
 
 The **Continuous Replay** button (Figure 2: ![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smOne.gif)) sets the replay to be either a continuous loop or to replay once. The **Play/Pause** button (Figure 2: ![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smTwo.gif)) starts and stops the replay while keeping Vehicle Spy online in simulation mode. If the replay is paused, a **Single Step** button (Figure 2: ![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smThree.gif)) appears and each click on it triggers the next message in the buffer to be replayed.
 
-A **progress bar** (Figure 2: ![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smFour.gif)) shows how far along the replay is at compared to the full buffer file length. Drag and drop the green slider bar to change the current replay location within the buffer file. To add a break point, double left click anywhere along the progress bar and it will be shown as a vertical red line. To clear one break point, double left click on the red line. To clear ALL break points, double RIGHT click anywhere on the progress bar or stop and start simulation mode with the blue Start/Stop button.
+A **progress bar** (Figure 2: ![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smFour.gif)) shows how far along the replay is at compared to the full buffer file length. Drag and drop the blue slider bar to change the current replay location within the buffer file. To add a break point, double left click anywhere along the progress bar and it will be shown as a red mark. To clear one break point, double left click on the red mark. To clear ALL break points, double RIGHT click anywhere on the progress bar or stop and start simulation mode with the blue Start/Stop button.
 
-The replay speed multiplier is shown inside the progress bar. A value of 1x represents "real time" with no multiplying effect. Adjust the **speed slide**r (Figure 2: ![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smFive.gif)) left or right to decrease or increase the replay speed.
+The replay speed multiplier is shown inside the progress bar. A value of 1x represents "real time" with no multiplying effect. Adjust the **speed slider** (Figure 2: ![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smFive.gif)) left or right to decrease or increase the replay speed, or enter an exact multiplier in the box next to it.
 
-Replaying files in simulation mode will NOT send data on a physical network; to actually playback a file onto a physical network, setup a [Playback function block](../vehicle-spy-tutorials/tutorial-1-basics-of-vehicle-spy/) and use Run with Transmit mode.
+Replaying files in simulation mode will NOT send data on a physical network; to actually playback a file onto a physical network, setup a [Playback function block](../vehicle-spy-main-menus/main-menu-scripting-and-automation/function-blocks/function-blocks-types/playback-type-function-block.md) and use Run with Transmit mode.
 
 **Run Analysis**: Use this mode to run analysis on a file. All of the setups including function blocks will be ran through Vehicle Spy as fast as possible to collect and analyze data faster. The file will only be played once instead of continuously playing.
-
-**Run with remote neoVI:** Use this to mode to locate and connect a neoVI at a different location and run it on Vehicle Spy through a wireless connection via the device's IP address.
 
 ### Blue Button Has Dual Start/Stop Action
 
 Notice the blue Start/Stop button is a dual action button. This means that after Vehicle Spy starts the button changes into a stop button. When Vehicle Spy is stopped the button changes back into a start button.
 
-Clicking the **Start** button ![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/play.gif) causes Vehicle Spy to do all of the following:
+Clicking the **Start** button ![](../.gitbook/assets/play.gif) causes Vehicle Spy to do all of the following:
 
 * Run the last online mode selected.
 * Initialize communication with the hardware.
@@ -45,7 +43,7 @@ Clicking the **Start** button ![](https://cdn.intrepidcs.net/support/VehicleSpy/
 
 **Note:** If there are problems starting Vehicle Spy, the cause of the problem will most likely be the hardware. Hardware problems can occur because hardware is either not connected or properly configured. Please see the section on [setting up hardware](../vehicle-spy-main-menus/main-menu-tools/tools-options/options-spy-networks-tab/) to correct this type of problem.
 
-Clicking the **Stop** button ![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/playstop.gif) stops Vehicle Spy and causes the software to do all of the following:
+Clicking the **Stop** button ![](../.gitbook/assets/playstop.gif) stops Vehicle Spy and causes the software to do all of the following:
 
 * Allow editing of networks and nodes.
 * Enable deletion of receive and transmit messages.
