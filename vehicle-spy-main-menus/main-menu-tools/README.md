@@ -13,5 +13,5 @@ The Vehicle Spy Tools main menu contains setup options, utilities, and hardware 
 | [Problem Log](tools-problem-log.md)                 | Displays Vehicle Spy software or hardware related problem logs.     |
 | [File Conversions](utilities-file-conversions/) >   | Various file conversion utilities.                                  |
 | [Utilities](tools-utilities/) >                     | Various file and hardware related utilities.                        |
-| PLASMA / ION Setup                                  | Displays VNC window to access Android on neoVI PLASMA and neoVI ION |
+| [PLASMA / ION Setup](plasma-ion-setup.md)           | Displays VNC window to access Android on neoVI PLASMA and neoVI ION |
 | [Options](tools-options/)                           | Displays software options for Vehicle Spy.                          |
