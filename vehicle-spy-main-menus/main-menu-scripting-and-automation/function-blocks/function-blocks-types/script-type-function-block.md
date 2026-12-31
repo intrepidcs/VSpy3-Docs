@@ -12,6 +12,8 @@ To help with more complex scripts, Vehicle Spy provides [debugging features](scr
 
 Potential uses for script function blocks include simulation, diagnostics and automated testing.
 
+Scripts need a Professional license or higher.
+
 ### Creating a Function Block Script
 
 Scripts are created in the [Function Blocks](../) view by clicking the ![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/function_block_toolbar_add.gif) button on the far left of the [function block toolbar](../function-blocks-toolbar.md), and then choosing **Script** from the popup menu. Vehicle Spy will create a default function block script for you as shown in Figure 1.
@@ -22,11 +24,11 @@ Scripts are created in the [Function Blocks](../) view by clicking the ![](https
 
 Creating a function block script will cause it to appear in the [function block list](../function-block-list.md) near the top of the function blocks area (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smOne.gif)). You can rename the function block by double-clicking on the default (**Function Block 1** here) and adding a more descriptive name. This is especially important in complex setups that use multiple function blocks.
 
-The name entered in the function block list also appears in blue in the function block setup area for greater clarity (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smTwo.gif)).
+The name entered in the function block list also appears at the top of the function block setup area for greater clarity (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smTwo.gif)).
 
 ### Script Tab
 
-Script commands, parameters and descriptions are entered in the **Script Tab**, which is shown by default. A script type function block also has a [Start Tab](../function-block-start-tab.md), like all function blocks (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smThree.gif)).
+Script commands, parameters and descriptions are entered in the **Script Tab**, which is shown by default. Like all function blocks, a script type function block also has a [Start Tab](../function-block-start-tab.md) and a **Notes** tab for your own notes (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smThree.gif)).
 
 Below the tabs is a [toolbar](script-type-function-block-script-toolbar.md) that contains commands for working with scripts (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smFour.gif)). The toolbar also shows an indicator of the error status of the script (saying at present **No Errors**).
 
@@ -42,10 +44,10 @@ Blank steps are skipped with no effect, but you can remove them for clarity if y
 
 There are four columns in the setup area for a function block script (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smSix.gif)):
 
-* **Step:** The step number for the command. Steps are always shown in numerical order.
+* **Step:** The step number for the command. Steps are always shown in numerical order. Double-click a step number to set or remove a [breakpoint](script-type-function-block-debugging-tools.md#breakpoints).
 * **Description:** The description of the command, which is actually a code word for the command itself. Double-click in this column for a particular step to choose from the [available script commands](script-type-function-block-commands/).
 * **Value:** Parameters for the selected command. Double-clicking here allows the selection of parameters for the command, which will be shown in the field after they are chosen. The entry in the **Value** column depends on the command, and may be blank if no parameters are required.
-* **Comment:** Documentation of the step's function or purpose. This is only for reference and does not impact script operation.
+* **Comment:** Documentation of the step's function or purpose. This is only for reference and does not impact script operation. While the step runs, its comment is shown in the **Status** column of the [Function Block List](../function-block-list.md).
 
 You can drag the dividers between the columns to change their size.
 
@@ -59,7 +61,7 @@ Scripts loop automatically by default; when the last step is executed, the scrip
 
 If you have defined multiple function block scripts, each runs independently of the other, with the status of each script shown in the [Function Block List](../function-block-list.md).
 
-A thin colored line to the left of the step numbers (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smSeven.gif)) indicates which steps have been edited (green) or have been run (red).
+A thin colored line to the left of the step numbers (Figure 1:![](https://cdn.intrepidcs.net/support/VehicleSpy/assets/smSeven.gif)) indicates which steps have been edited since the setup was last saved (green) or have been run (dark red).
 
 As an example, Figure 2 shows a script that waits for a certain signal value, transmits a message, clears stats, and then repeats.
 
