@@ -37,3 +37,9 @@ The transmit message to receive the data:
 ### Using the Command in a CoreMini
 
 The file is copied into the CoreMini when you compile it. If you change the file, compile the CoreMini again.
+
+### Example
+
+The script in Figure 2 uses the settings in Figure 1. Steps 1 and 2 set the two application signals before the **Load Message Data** command uses them. Step 4 then sends the message with the new data.
+
+![Figure 2: Example script using the Load Message Data command.](../../../../../.gitbook/assets/fb_load_message_data_example.png)

@@ -59,3 +59,9 @@ If the list has more signals than the line has elements, Vehicle Spy adds a warn
 * The file is copied into the CoreMini when you compile it. If you change the file, compile the CoreMini again.
 * All elements are read as numbers.
 * **Read Data Step : Max Values Per File Line** on the CoreMini [Advanced Settings](../../../../main-menu-tools/utilities-coremini-console/utilities-coremini-advanced-settings.md) tab limits how many signals the command can fill.
+
+### Example
+
+The script in Figure 4 reads the first 10 lines of a file, one line at a time. Step 3 stores three values from the line in three application signals. Steps 4 and 5 then go to the next line and repeat the command. To use the values of each line, add your commands after step 3.
+
+![Figure 4: Example script that reads a file line by line.](../../../../../.gitbook/assets/fb_read_data_example.png)

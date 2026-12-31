@@ -32,3 +32,9 @@ Select the application signal to receive the result using the drop-down box here
 ### Rx message
 
 Select the receive message to search for the specified DTCs.
+
+### Example
+
+The script in Figure 2 uses the settings in Figure 1. Each time the message arrives, step 3 looks for the DTC and stores the result in the application signal **DTC Data**. If the DTC is found, the script sends a message.
+
+![Figure 2: Example script using the Test DTC command.](../../../../../.gitbook/assets/fb_test_dtc_example.png)

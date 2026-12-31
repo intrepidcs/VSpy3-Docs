@@ -45,3 +45,9 @@ This setting controls what happens to an existing file when the script runs in V
 ### Make logged data persistent
 
 This setting is for scripts that run in a CoreMini. When checked, the logged data is kept in persistent storage on the device's SD card. **Num Records Persistent Logging** on the CoreMini [Advanced Settings](../../../../main-menu-tools/utilities-coremini-console/utilities-coremini-advanced-settings.md) tab sets how many records are kept.
+
+### Example
+
+The script in Figure 2 adds a line with the engine speed to **LogFile.txt** each time a message arrives. The text to log combines static text and the value of a signal.
+
+![Figure 2: Example script that logs a signal value for each message.](../../../../../.gitbook/assets/fb_log_data_example.png)
