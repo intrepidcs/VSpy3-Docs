@@ -32,3 +32,4 @@ The table below describes each column in the Virtual Networks view.
 | Status                  | <ul><li>No - VN is not active.</li></ul><ul><li>High Volt Init - VN was initialized by HVWF.</li></ul><ul><li>Active Init - VN was initialized by an ECU.</li></ul><ul><li>Active Continue - VN was continued by an ECU.</li></ul> |
 | Timeout                 | Bar that shows the time left before the VN times out. A VN times out 8 seconds after its last frame. The bar turns red in the last 2 seconds. |
 | Interval                | Time between the last two frames received for the VN or ECU. |
+| Tx VNMF | A check box on the row of each VN. VNMF stands for Virtual Network Management Frame (see the overview above). |
