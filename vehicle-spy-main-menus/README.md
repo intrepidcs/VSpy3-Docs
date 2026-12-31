@@ -15,7 +15,7 @@ Each menu item holds a different group of tasks that can be done with the softwa
 | [Spy Networks](main-menu-spy-networks/)                         | Common Vehicle Spy tasks are found in this menu.                                                                          |
 | [Measurement](main-menu-measurement/)                           | Tools for looking at and recording signal values are found here.                                                          |
 | [Embedded Tools](main-menu-embedded-tools/)                     | Holds other tools to help with development.                                                                               |
-| [GMLAN](main-menu-gmlan/)                                       | Helpful tools for GMLAN users. Note: GMLAN must be enabled on the Tools> Options, Spy Networks tab to see this selection. |
+| [GM](main-menu-gmlan/)                                          | Helpful tools for GMLAN users. Note: **General Motors** must be enabled on the Tools> Options, Spy Networks tab to see this selection. |
 | [Scripting and Automation](main-menu-scripting-and-automation/) | Tools to automate Vehicle Spy tasks.                                                                                      |
 | [Run](main-menu-run.md)                                         | Another way to start and stop Vehicle Spy.                                                                                |
 | [Tools](main-menu-tools/)                                       | Contains setup options, utilities, and hardware specific tools.                                                           |
