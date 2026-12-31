@@ -18,8 +18,8 @@ You can also use Set Value If in a similar fashion, when that would be more usef
 
 ### Resetting the Present Flag using the Clear Stats command
 
-A secondary method is to use the [Clear Stats](script-type-function-block-commands/script-type-function-block-command-clear-stats.md) command targeting a message. An example of this can be seen in Figure 1.
+A secondary method is to use the [Clear Stats](script-type-function-block-commands/script-type-function-block-command-clear-stats.md) command targeting a message. An example of this can be seen in Figure 2.
 
 **Important Note:** Using **Clear Stats** in this manner resets not only the **Present** flag, but also all other information related to the message, including its data. If you will need to work with other properties or data in the message, it is recommended that you instead use **Set Value** as described above.
 
-![Figure 1: Using the Clear Stats command to reset the Present flag of a receive message.](../../../../.gitbook/assets/spyFBCmdClearStats2.gif)
+![Figure 2: Using the Clear Stats command to reset the Present flag of a receive message.](../../../../.gitbook/assets/spyFBCmdClearStats2.gif)
