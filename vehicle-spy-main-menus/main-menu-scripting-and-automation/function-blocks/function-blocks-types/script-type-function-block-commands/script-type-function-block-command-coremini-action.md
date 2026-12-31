@@ -6,7 +6,7 @@ This command allows various actions to be taken with [CoreMini](../../../../main
 
 ### Value Field Parameters
 
-Double-clicking in the **Value** field brings up a special dialog box where parameters for this command can be selected. The initial appearance of this dialog box is shown in Figure 1.
+Double-clicking in the **Value** field brings up a special dialog box where parameters for this command can be selected. Figure 1 shows this dialog box with **Download (USB)** selected.
 
 ![Figure 1: Parameter dialog box for the CoreMini Action function block script command.](../../../../../.gitbook/assets/spyFBCoreMiniAction.gif)
 
