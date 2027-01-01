@@ -1,6 +1,6 @@
 # Virtual Networks
 
-The GMLAN -> Virtual Networks view in Vehicle Spy provides a unique and useful perspective for working with GMLAN virtual networks. Note: GMLAN must be enabled on the Tools -> Options, [Vehicle Networks tab](../main-menu-tools/tools-options/options-spy-networks-tab/) to see the GMLAN menu.
+The Virtual Networks view shows which GMLAN virtual networks are active and which ECUs keep them active. To open it, choose **GM > Virtual Networks**. It needs a Professional license. The GM menu appears when **General Motors** is selected on the [Spy Networks tab](../main-menu-tools/tools-options/options-spy-networks-tab/) of **Tools > Options**.
 
 ### Overview of VNs and VNMFs
 
@@ -18,18 +18,18 @@ Use the [Messages](../main-menu-spy-networks/messages-view/) view to see VNMFs s
 
 ### Virtual Networks view
 
-The Virtual Networks view (Figure 2) uses a table to give perspective from a VN point of view, instead of the messages/ECU point of view shown in Figure 1. Each VN is shown with its status, timeout, and interval information. ECU details for each VN can be toggled using the Expand/Contract All buttons. Click the Tx HV Wakeup button to transmit a high voltage wakeup frame on the SWCAN network.
+The Virtual Networks view (Figure 2) uses a table to give perspective from a VN point of view, instead of the messages/ECU point of view shown in Figure 1. Each VN is shown with its status, timeout, and interval information. Use the **Expand All** and **Contract All** buttons to show or hide the ECU details of every VN. Click the **Tx HV Wakeup** button to transmit a high voltage wakeup frame on the SW CAN network.
 
 ![Figure 2: Example of the Virtual Networks tool in action.](../../.gitbook/assets/spyVirtualNetworks.gif)
 
-Refer to Table 1 for a description of each column in the Virtual Networks view.
+The table below describes each column in the Virtual Networks view.
 
 | Virtual Networks Column | Description                                                                                                                                                                                                                        |
 | ----------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | ID                      | ID number of each VN. Click the +/- button to see more/less details regarding ECUs controlling the VN.                                                                                                                             |
 | Description             | Name of each VN and ECU along with VNMF ID.                                                                                                                                                                                        |
-| Init Active             | When enabled, information about any received high voltage wakeup frames (HVWF) will be included in the display.                                                                                                                    |
+| Init Active             | Select this if a high voltage wakeup frame (HVWF) starts the VN. The VN then becomes active when Vehicle Spy receives an HVWF. |
 | Status                  | <ul><li>No - VN is not active.</li></ul><ul><li>High Volt Init - VN was initialized by HVWF.</li></ul><ul><li>Active Init - VN was initialized by an ECU.</li></ul><ul><li>Active Continue - VN was continued by an ECU.</li></ul> |
-| Timeout                 | Bargraph indication of time remaining before VN expires from timeout.                                                                                                                                                              |
-| Interval                | Time interval since last VNMF was received.                                                                                                                                                                                        |
-| Tx VNMF                 | TBD                                                                                                                                                                                                                                |
+| Timeout                 | Bar that shows the time left before the VN times out. A VN times out 8 seconds after its last frame. The bar turns red in the last 2 seconds. |
+| Interval                | Time between the last two frames received for the VN or ECU. |
+| Tx VNMF | A check box on the row of each VN. VNMF stands for Virtual Network Management Frame (see the overview above). |
