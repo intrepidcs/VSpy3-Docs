@@ -1,19 +1,44 @@
 # Utilities: Hardware Acceleration
 
-If you only need to periodically transmit messages as efficiently as possible then Hardware Acceleration can help by improving periodic transmit message timing accuracy and removing the need to use the [CoreMini Console](../utilities-coremini-console/).\
-\
-The ICS hardware is accelerated by automatically running specific\* periodic transmit function block scripts internally as CoreMini. This is more efficient than running those same scripts externally with Vehicle Spy through a USB connection.\
-\
-The Hardware Acceleration dialog in Figure 1 (found under [Tools ](../)-> [Utilities](./)) shows which function blocks have Hardware Acceleration enabled. The **Update** button just refreshes the dialog display, it does NOT update the CoreMini logic in the ICS hardware.\
-\
-ALL of these conditions must be met to make Hardware Acceleration work:
+Hardware Acceleration runs [function block scripts](../../main-menu-scripting-and-automation/function-blocks/function-blocks-types/script-type-function-block.md) inside the ICS hardware as CoreMini, instead of on the PC. This makes the timing of periodic transmit messages more accurate, and you do not need to use the [CoreMini Console](../utilities-coremini-console/).
 
-* [Tools/Options/Spy Networks tab](../tools-options/options-spy-networks-tab/) has Hardware Acceleration enabled.
-* \*Each [function block script](../../main-menu-scripting-and-automation/function-blocks/function-blocks-types/script-type-function-block.md) can only have Wait, Jump, and Transmit steps.
-* Each function block script [Start tab](../../main-menu-scripting-and-automation/function-blocks/function-block-start-tab.md) has Hardware Acceleration enabled.
-* CoreMini capable [ICS hardware](../../../vehicle-network-interface-hardware/) is powered and connected to the PC.
-* Vehicle Spy is taken online in [transmit mode](../../../basic-operation-of-vehicle-spy/running-and-stopping.md) with the ICS hardware.
+### Before You Start
 
-If ALL of the above conditions are met then the scripts are automatically run as CoreMini without needing to use the CoreMini Console. The hardware will show this with a flashing red LED indicating that CoreMini is running.
+You need one of these devices, connected to the PC, with an SD card installed:
 
-![Figure 1: Use the Hardware Acceleration dialog to see which function blocks have it enabled.](../../../.gitbook/assets/spyHWAccel.gif)
+* neoVI PLASMA or neoVI ION
+* neoVI FIRE 2 or neoVI FIRE 3
+* neoVI RED 2
+* neoVI CONNECT
+
+If more than one device is connected, Vehicle Spy uses only the first one.
+
+**Important:** Hardware Acceleration replaces the CoreMini script that is stored on the SD card. The script is cleared again when Vehicle Spy goes offline.
+
+### Use Hardware Acceleration
+
+1. On the [Tools -> Options -> Spy Networks tab](../tools-options/options-spy-networks-tab/), turn on **Enable Hardware Acceleration**.
+2. On the [Start tab](../../main-menu-scripting-and-automation/function-blocks/function-block-start-tab.md) of each script that you want to accelerate, turn on **Enable Hardware Acceleration**. The script can use only steps that CoreMini supports.
+3. Take Vehicle Spy [online](../../../basic-operation-of-vehicle-spy/running-and-stopping.md) in transmit mode.
+
+The scripts are then sent to the hardware and run there. If they cannot be sent, they run on the PC instead. Check the [Problem Log](../tools-problem-log.md) for the reason.
+
+If a CoreMini script is already running in the hardware, Vehicle Spy asks whether to clear it:
+
+* **Yes** - clears it. Your scripts run on the PC this time. Go offline and online again to use Hardware Acceleration.
+* **No** - replaces it with the accelerated scripts.
+
+Both choices remove the script that was there.
+
+### Check the Status
+
+While Vehicle Spy is online, the status next to the start/stop button shows **Online (HA CoreMini)** when Hardware Acceleration is running.
+
+To see which function blocks are included, select [Tools](../) -> [Utilities](./) -> Hardware Acceleration while Vehicle Spy is online (Figure 1). **Status/Error** shows:
+
+* **Compiled successfully** - the function block was accepted for Hardware Acceleration.
+* **Not enabled in Start Tab** or **Hardware acceleration disabled** - Hardware Acceleration is off on the Start tab of the function block.
+
+Click **Update** at the bottom of the view to refresh the list.
+
+![Figure 1: Use the Hardware Acceleration view to see which function blocks have it enabled.](../../../.gitbook/assets/spyHWAccel.gif)
